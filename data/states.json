@@ -1320,5 +1320,84 @@
   ],
   "summary": "Connecticut apostilles come from the Secretary of the State's Authentications and Apostilles unit in Hartford: you order online at sots.service.ct.gov/apostille, then mail or hand-deliver the documents (or upload them for an e-Apostille). The fee set by state law is $40 per document ($15 for child adoption documents), plus $50 for expedited service. Regular orders are processed within 5-7 business days of receipt; expedited orders and e-Apostilles within 24 hours.",
   "last_reviewed": "2026-11-27"
+ },
+ {
+  "slug": "south-carolina",
+  "name": "South Carolina",
+  "abbr": "SC",
+  "authority": "South Carolina Secretary of State's Office, Authentications",
+  "fee": 5,
+  "fee_note": "$5.00 per document, not per page (Secretary of State's Apostilles page and the Authentication Cover Letter revised July 2026). The same office issues apostilles (Hague countries) and authentication certificates (non-Hague countries); the official pages list one $5 fee and don't publish an expedite option or fee. State law (S.C. Code \u00a726-1-220) only says the Secretary may charge \"a reasonable fee\"; the amount comes from the office's own page and form.",
+  "mail": true,
+  "walk_in": true,
+  "mail_time": "Not published: neither the Secretary of State's Apostilles page nor the July 2026 cover letter gives a processing time for mailed requests. Send the documents by mail, UPS or FedEx to the Authentications office at 1205 Pendleton Street, Suite 525, Columbia, with a self-addressed, postage-paid return envelope; mailing time both ways is extra. Call 803-734-2512 to ask about current timing.",
+  "walkin_time": "You can hand-deliver documents between 8:30 a.m. and 4:30 p.m. to 1205 Pendleton Street, Suite 525 (Edgar Brown Building), Columbia, and the cover letter offers a pick-up return option (give a daytime phone number and an email address). The official pages don't say whether documents are finished the same day or while you wait, and no appointment requirement is published. The Apostilles page asks you to check your documents for correctness again before leaving the office.",
+  "payment": "Cash, personal or company (business) check, cashier's check or money order, in U.S. currency. The Apostilles page says to make checks payable to the \"Secretary of State's Office\"; the July 2026 cover letter says payable to \"South Carolina Secretary of State\". Card payment is not listed.",
+  "addresses": [
+   "Mail, UPS/FedEx or hand delivery (8:30 a.m.-4:30 p.m.): SC Secretary of State's Office, Attn: Authentications, 1205 Pendleton Street, Suite 525, Columbia, SC 29201"
+  ],
+  "phone": "(803) 734-2512 (on the Authentication Cover Letter; the office directory lists the same number for Notaries); the Secretary's Contact page has a \"Notaries, Apostilles, and Authentications\" message form",
+  "what_to_send": [
+   "The South Carolina Authentication Cover Letter (PDF, revised July 2026) with your name, mailing address, daytime phone, email (required if you are outside the U.S.), the destination country and the number of documents",
+   "Each document to be authenticated: signed by a South Carolina elected or appointed official (or authorized staff) whose signature is on file with the Secretary of State, or notarized by a commissioned South Carolina notary public with a complete notarial certificate (for example, \"sworn and subscribed before me on this __ day of __, 20__\")",
+   "$5.00 per document by cash, check or money order (see payment for the payee name)",
+   "A self-addressed, stamped (postage-paid) return envelope, or choose pick-up on the cover letter",
+   "For documents in a foreign language: an English translation signed by the translator, with the translator's signature notarized (required by statute even if you don't want the translation authenticated)"
+  ],
+  "tips": [
+   "How do I request an apostille for a South Carolina birth or death certificate? The Department of Public Health (DPH) Vital Records office says apostilles are issued by the S.C. Secretary of State's Office, not by DPH. Get a certified copy first: photocopies are not accepted, birth and death certificates come only from state Vital Records, and certified marriage licenses can also come from the county Probate Court and divorce decrees from the county Clerk of Court.",
+   "Will my record have a raised seal? No. DPH says South Carolina stopped issuing raised-seal certificates in March 1999; certificates are printed on security paper (blue border since August 2016) and are acceptable for all legal purposes.",
+   "Always name the destination country: the office only certifies documents going to a foreign country and uses the country to decide between an apostille and an authentication certificate. For non-Hague countries, the state certificate is not enough; the document then goes to the U.S. Department of State Office of Authentications.",
+   "School transcripts, report cards or letters must be signed by a school official whose signature is notarized; SLED, sheriff or police record checks must be signed by an official of that office and notarized. The office can't authenticate a records check printed from the internet, documents it considers contrary to state or federal law or policy, photocopies of signatures or seals, or signatures of foreign officials.",
+   "Official sources differ or are silent on a few details: the Apostilles page and the cover letter give different payee names (\"Secretary of State's Office\" vs \"South Carolina Secretary of State\"), and only the cover letter lists cashier's checks; the Secretary's vital-records page still refers to DHEC's Division of Vital Records, while those records are now issued by the Department of Public Health. No official page publishes a processing time, a same-day or expedite option, or whether remotely notarized documents are accepted. Call 803-734-2512 to confirm."
+  ],
+  "sources": [
+   [
+    "South Carolina Secretary of State: Apostilles (what to submit, $5 fee, payment, address, hand-delivery hours)",
+    "https://sos.sc.gov/services-and-filings/apostilles"
+   ],
+   [
+    "South Carolina Secretary of State: Authentication Cover Letter (PDF, revised July 2026; $5 per document, payee, payment methods, mail or pick-up return, phone)",
+    "https://sos.sc.gov/sites/sos/files/Documents/Mail%20In%20Service/Apostilles/AuthenticationCoverLetter2026.pdf"
+   ],
+   [
+    "South Carolina Secretary of State: Certifications by Commissioned South Carolina Notaries Public",
+    "https://sos.sc.gov/services-and-filings/apostilles/certifications-commissioned-south-carolina-notaries-public"
+   ],
+   [
+    "South Carolina Secretary of State: Certifications by Elected or Appointed Officials",
+    "https://sos.sc.gov/services-and-filings/apostilles/certifications-elected-or-appointed-officials"
+   ],
+   [
+    "South Carolina Secretary of State: Certification of Vital Records",
+    "https://sos.sc.gov/services-and-filings/apostilles/certification-vital-records"
+   ],
+   [
+    "South Carolina Secretary of State: Certifications for Non-Hague Convention Countries",
+    "https://sos.sc.gov/services-and-filings/apostilles/certifications-non-hague-convention-countries"
+   ],
+   [
+    "South Carolina Department of Public Health: Will My Record Have a Raised Seal? / How Do I Request an Apostille?",
+    "https://dph.sc.gov/public/vital-records/about-vital-records/raised-seal-apostilles"
+   ],
+   [
+    "South Carolina Department of Public Health: Vital Records",
+    "https://dph.sc.gov/public/vital-records"
+   ],
+   [
+    "South Carolina Code of Laws, Title 26 Chapter 1 (\u00a7\u00a726-1-200 to 26-1-230: certificate of authority, Apostille, fee, refusal grounds)",
+    "https://www.scstatehouse.gov/code/t26c001.php"
+   ],
+   [
+    "South Carolina Secretary of State: Office Directory (Notaries 803-734-2512)",
+    "https://sos.sc.gov/office-directory"
+   ],
+   [
+    "South Carolina Secretary of State: Contact and Feedback (Edgar Brown Building address, Notaries, Apostilles, and Authentications message form)",
+    "https://sos.sc.gov/contact-and-feedback"
+   ]
+  ],
+  "summary": "South Carolina apostilles come from the Secretary of State's Office (Attn: Authentications), 1205 Pendleton Street, Suite 525, Columbia: $5.00 per document, paid by cash, check or money order. You can mail the documents with the July 2026 cover letter and a stamped return envelope, or hand-deliver them between 8:30 a.m. and 4:30 p.m. The office doesn't publish a processing time.",
+  "last_reviewed": "2026-11-28"
  }
 ]
