@@ -1399,5 +1399,86 @@
   ],
   "summary": "South Carolina apostilles come from the Secretary of State's Office (Attn: Authentications), 1205 Pendleton Street, Suite 525, Columbia: $5.00 per document, paid by cash, check or money order. You can mail the documents with the July 2026 cover letter and a stamped return envelope, or hand-deliver them between 8:30 a.m. and 4:30 p.m. The office doesn't publish a processing time.",
   "last_reviewed": "2026-11-28"
+ },
+ {
+  "slug": "louisiana",
+  "name": "Louisiana",
+  "abbr": "LA",
+  "authority": "Louisiana Secretary of State, Commissions Division",
+  "fee": 20,
+  "fee_note": "$20 per document; $10 per document if the content is related to an adoption (the office may ask for corroborating evidence that the documents are adoption-related). The same $20 applies to an apostille (Hague countries) and a certificate of authentication (all other countries), per the Secretary of State's Apostilles & Authentications page, the authentication request form and the Department of State's non-statutory fee schedule (LAC 4:I.401), which the Secretary sets under La. R.S. 49:222(A). Apostilles of business documents on file with the Commercial Division are also $20. No expedite fee is published. Card payments: the request form adds a $5.00 \"State Fee\" for credit card users; the fee rule says there is no card charge in person and that the charge for mail, phone, fax or internet card payments is posted on the website and may vary. The Commercial Division fee increase of October 1, 2026 (Act 921 of 2026) does not list apostille or authentication fees.",
+  "mail": true,
+  "walk_in": true,
+  "mail_time": "Allow 2 to 3 business days for processing once the office has your documents, per the Authentication Request Form (an older PDF, created in 2013); the current Apostilles & Authentications page gives no processing time. Mailing time both ways is extra, and the form says sending overnight return supplies does not guarantee overnight processing. For immediate service, the form says to call the Commissions Division at 225.922.0330.",
+  "walkin_time": "Walk-in service Monday to Friday, 8:00 a.m. to 4:00 p.m. (except state holidays and office closures) at 8585 Archives Ave., Baton Rouge. No appointment requirement is published, and the official pages don't say how long a walk-in request takes or whether it is done while you wait; the request form only says to call 225.922.0330 if you need immediate service. The Secretary of State's general office hours are 8 a.m. to 4:30 p.m., but apostille walk-in processing ends at 4:00 p.m.",
+  "payment": "Check or money order payable to \"Secretary of State\" (request form), or Visa, Mastercard, American Express or Discover by writing the card number on the form (plus a $5.00 \"State Fee\" for card users, per the form). The Department of State's fee rule also lists cash for in-person payments, with checks and money orders made to the \"Department of State\", and says paying by card in person carries no service charge. The current Apostilles & Authentications page doesn't list payment methods.",
+  "addresses": [
+   "USPS mail: Louisiana Secretary of State, Commissions Division, P.O. Box 94125, Baton Rouge, LA 70804-9125",
+   "FedEx, UPS, DHL and walk-in (Mon-Fri 8:00 a.m.-4:00 p.m.): Louisiana Secretary of State, Commissions Division, 8585 Archives Ave., Baton Rouge, LA 70809",
+   "Business documents on file with the Secretary of State (corporations, LLCs, partnerships, trade names): written request to Secretary of State, Commercial Division, P.O. Box 94125, Baton Rouge, LA 70804, or fax 225.932.5313"
+  ],
+  "phone": "Commissions Division 225.922.0330, fax 225.922.0945 (business documents: Commercial Division 225.925.4704); the Apostilles & Authentications page also has a message form",
+  "what_to_send": [
+   "The original document. Records issued by a Louisiana Clerk of Court or by Louisiana Vital Records (birth and death certificates) don't need notarizing, but photocopies of them are not accepted",
+   "Any other document notarized by a Louisiana notary public in full compliance with Louisiana notary law, with the notary's printed name and notary identification number beneath the signature (otherwise it is returned for correction)",
+   "By mail: a written request naming the country where the document will be used and a daytime phone number; the one-page Authentication Request Form covers this",
+   "$20 per document ($10 per document for adoptions) by check, money order or card",
+   "By mail: a prepaid return envelope or a completed courier return label (FedEx, UPS or DHL with account number). The office does not pay for return courier service, and the Secretary of State's address must not be on the return label"
+  ],
+  "tips": [
+   "How do I get an apostille on a Louisiana birth or death certificate? The Louisiana Department of Health says the apostille package is a certified copy of a Louisiana birth certificate, death certificate or Orleans Parish marriage certificate signed by the State Registrar, plus a certification signed by the Secretary of State. Order the certified copy from Vital Records first (1450 Poydras Street, Suite 400, New Orleans, walk-in 8:00 a.m.-3:30 p.m.; mail to Vital Records Registry, PO Box 60630, New Orleans, LA 70160, allow about 4 to 6 weeks; or online through VitalChek), then send it to the Secretary of State with the fee.",
+   "What are the effects of an apostille? The Secretary of State says an apostille only certifies the signature or seal and capacity of the official who signed the document; it does not certify the content, and it is never issued for documents to be used inside the United States. The office decides whether you get an apostille or a certificate of authentication from the destination country you name.",
+   "The office certifies signatures of Louisiana officials on file with it (notaries, clerks and deputy clerks of court, ex-officio notaries, sheriffs and deputies, judges, justices of the peace and the registrar of vital records) on State of Louisiana documents only, plus official transcripts and diplomas signed by registrars, presidents or deans of Louisiana state-accredited universities. Documents certified by someone not on record with the Secretary of State must be notarized by a Louisiana notary first.",
+   "Business filings (articles, certificates for corporations, LLCs, partnerships, trade names) are apostilled by the Secretary of State's Commercial Division (phone 225.925.4704), not the Commissions Division: send a written request to P.O. Box 94125, Baton Rouge, LA 70804, or fax it to 225.932.5313; the fee is $20.",
+   "Official sources differ or are silent on a few details: the request form (an older PDF, created in 2013) says to send everything to 8585 Archives Ave., while the current page says USPS mail goes to P.O. Box 94125 and only FedEx/UPS/DHL to Archives Ave.; the form makes checks payable to \"Secretary of State\" and the fee rule to \"Department of State\"; the form's $5 card fee vs the rule's \"may vary\" card charge; walk-in processing ends at 4:00 p.m. while office hours run to 4:30 p.m.; and the Apostilles page lists 225.922.0330 for the Commissions Division but 225.922.2880 (the main office line) in its contact box. An older page on the same site (/notary/apostilles-authentications-and-proclamations) is still online with the same text. No official page says whether remotely (online) notarized documents are accepted or offers a same-day guarantee. Call 225.922.0330 to confirm."
+  ],
+  "sources": [
+   [
+    "Louisiana Secretary of State: Apostilles & Authentications (what to submit, $20/$10 fee, walk-in hours, mail-in requirements, USPS and courier addresses)",
+    "https://www.sos.la.gov/certifications/apostilles-authentications"
+   ],
+   [
+    "Louisiana Secretary of State: Authentication Request Form (PDF; fees, payee, card payment and $5 card fee, return mailers, 2-3 business days)",
+    "https://www.sos.la.gov/media/vdag5if3/authentication-request-form.pdf"
+   ],
+   [
+    "Louisiana Department of State: Non-Statutory Fee Schedule rule, LAC 4:I.401 (PDF; apostille and authentication $20, adoptions $10, payment methods and card service charge)",
+    "https://www.sos.la.gov/media/txzk4b2z/fee-schedule-2024.pdf"
+   ],
+   [
+    "Louisiana Secretary of State: Certifications Contact Us (Commissions Division phone and fax)",
+    "https://www.sos.la.gov/certifications/contact-us"
+   ],
+   [
+    "Louisiana Secretary of State: Business Document Authentication (Commercial Division, $20, mail/fax request)",
+    "https://www.sos.la.gov/certifications/business-document-authentication"
+   ],
+   [
+    "Louisiana Secretary of State: Apostilles, Authentications, and Proclamations (older page, same text, with the October 1, 2026 Commercial Division fee notice)",
+    "https://www.sos.la.gov/notary/apostilles-authentications-and-proclamations"
+   ],
+   [
+    "Louisiana Secretary of State: Fee Schedule Effective 10/1/26 (PDF; Act 921 of 2026, Commercial Division fees, no apostille fees listed)",
+    "https://static.sos.la.gov/shared/fee_changes_2026.pdf"
+   ],
+   [
+    "Louisiana Revised Statutes 49:222 (fees chargeable by the secretary of state)",
+    "https://www.legis.la.gov/Legis/Law.aspx?d=103670"
+   ],
+   [
+    "Louisiana Secretary of State: Our Office, Contact Us (office hours 8 a.m.-4:30 p.m., addresses, main phone)",
+    "https://www.sos.la.gov/our-office/contact-us"
+   ],
+   [
+    "Louisiana Department of Health: Vital Records, Apostille",
+    "https://ldh.la.gov/vital-records/apostille"
+   ],
+   [
+    "Louisiana Department of Health: How To Order Birth Records",
+    "https://ldh.la.gov/vital-records/how-to-order-birth-records"
+   ]
+  ],
+  "summary": "Louisiana apostilles come from the Secretary of State's Commissions Division, 8585 Archives Ave., Baton Rouge: $20 per document, or $10 for adoption documents. Walk in Monday to Friday, 8:00 a.m. to 4:00 p.m., or mail the original with the request form, payment and a prepaid return envelope; the request form says to allow 2 to 3 business days for processing.",
+  "last_reviewed": "2026-11-29"
  }
 ]
