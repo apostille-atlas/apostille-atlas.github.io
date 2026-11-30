@@ -272,7 +272,9 @@ def state_body(s, states):
     if pop: nearby += '<h2>Most-requested state apostille offices</h2><div class="cards">' + "".join(card(o) for o in pop) + "</div>"
     n = e(s["name"])
     nearby += '<h2>Popular apostille guides</h2><ul>' + "".join(f'<li><a href="{u}">{t}</a></li>' for t, u in POPULAR_GUIDES) + '</ul>'
-    return (f'<p class="lede">How to get an apostille on {AN(n)} document: which office issues it, the official fee (${s["fee"]} per document), how long it takes, and what to send. Every fact comes from the official {n} source listed at the bottom.</p>'
+    lede = e(s["seo_lede"]) if s.get("seo_lede") else (
+            f'How to get an apostille on {AN(n)} document: which office issues it, the official fee (${s["fee"]} per document), how long it takes, and what to send. Every fact comes from the official {n} source listed at the bottom.')
+    return (f'<p class="lede">{lede}</p>'
             + aff_box(s["slug"], s["authority"], s["fee"], s["sources"][0][1]) +
             f'<h2>Where do I send {AN(n)} apostille request, what does it cost, and how long does it take?</h2><table class="facts">{t}</table>'
             f'<h2>What do I need to send for {AN(n)} apostille?</h2><ol>{li(s["what_to_send"])}</ol>'
@@ -401,14 +403,14 @@ def main():
     states.sort(key=lambda s: s["name"])
     state_published = git_json_slug_first_dates(R / "data/states.json")
     for s in states:
-        title = f'{s["name"]} Apostille: Where to Go, ${s["fee"]} Fee & Steps'
+        title = s.get("seo_title") or f'{s["name"]} Apostille: Where to Go, ${s["fee"]} Fee & Steps'
         rel = [(n, p) for n, p in GUIDE_LINKS if p != "/directory/"]
         auth = s["authority"].split(",")[0]
-        desc = f'How to get {AN(s["name"])} apostille: {auth}, ${s["fee"]} per document, mail{" and walk-in" if s["walk_in"] else ""} options and what to send. Official sources.'
-        if len(desc) > 155: desc = f'{s["name"]} apostille: {auth}, ${s["fee"]} per document, how to apply and what to send. Official sources.'
+        desc = s.get("seo_description") or f'How to get {AN(s["name"])} apostille: {auth}, ${s["fee"]} per document, mail{" and walk-in" if s["walk_in"] else ""} options and what to send. Official sources.'
+        if not s.get("seo_description") and len(desc) > 155: desc = f'{s["name"]} apostille: {auth}, ${s["fee"]} per document, how to apply and what to send. Official sources.'
         pub = s.get("date_published") or s.get("datePublished") or s.get("published") or s.get("date") or state_published.get(s["slug"])
         page(f'/states/{s["slug"]}/', title, desc,
-             state_body(s, states), h1=f'{s["name"]} apostille: where to go, fee and steps', sources=s["sources"],
+             state_body(s, states), h1=s.get("seo_h1") or f'{s["name"]} apostille: where to go, fee and steps', sources=s["sources"],
              summary=s.get("summary"), faqs=state_faqs(s), crumbs=[("States", "/directory/")], reviewed=s.get("last_reviewed", LV), published=pub, related=rel,
              schema={"@type":"HowTo","name":f'Get an apostille in {s["name"]}',"step":[{"@type":"HowToStep","text":x} for x in s["what_to_send"]]})
     data_page(states)
