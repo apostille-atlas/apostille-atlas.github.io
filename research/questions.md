@@ -93,6 +93,7 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 78. "How Do I Request an \"Apostille\"?" (official FAQ, South Carolina Department of Public Health Vital Records; added 2026-11-28) — https://dph.sc.gov/public/vital-records/about-vital-records/raised-seal-apostilles
 79. "Will My Record Have a Raised Seal?" (official FAQ, South Carolina Department of Public Health Vital Records; added 2026-11-28) — https://dph.sc.gov/public/vital-records/about-vital-records/raised-seal-apostilles
 80. "What are the effects of an apostille?" (official page heading, Louisiana Secretary of State; added 2026-11-29) — https://www.sos.la.gov/certifications/apostilles-authentications
+81. "How to Submit a Request for Apostille or Authentication" (official page heading, Kentucky Secretary of State; added 2026-11-30) — https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx
 
 ## Mapping to pages
 - FAQ hub (/guides/apostille-faq/): 1–4, 7, 10, 13, 16–18, 20, 23, 26, 34, 36, 42, 43, 39
@@ -130,3 +131,4 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 - Connecticut state page (/states/connecticut/): the per-state set above, plus 76 (authenticating a copy) and 77 (how documents are returned), answered in tips
 - South Carolina state page (/states/south-carolina/): the per-state set above, plus 78 (requesting an apostille for a vital record) and 79 (raised seal), answered in tips
 - Louisiana state page (/states/louisiana/): the per-state set above, plus 80 (effects of an apostille, answered in tips)
+- Kentucky state page (/states/kentucky/): the per-state set above, plus 81 (how to submit a request, answered in tips)
