@@ -35,7 +35,7 @@
    ]
   ],
   "summary": "California apostilles are issued by the Secretary of State's Notary Public Section for $20 per apostille. You can mail your request to Sacramento, or get same-day service in person in Sacramento or Los Angeles, where a $6 special handling fee per official's signature also applies. Mail processing times vary, and the office posts its current processing dates online.",
-  "last_reviewed": "2026-11-02"
+  "last_reviewed": "2026-12-01"
  },
  {
   "slug": "new-york",
@@ -455,7 +455,7 @@
    ]
   ],
   "summary": "Ohio apostilles are issued by the Secretary of State's Client Service Center at 180 Civic Center Dr., Columbus, for $5 per document. Mailed requests are processed within two to three days of receipt, and you can deliver documents in person if you need faster service. Only documents issued by an Ohio official or notarized by an Ohio notary qualify.",
-  "last_reviewed": "2026-10-26"
+  "last_reviewed": "2026-12-01"
  },
  {
   "slug": "michigan",
@@ -1574,5 +1574,85 @@
   ],
   "summary": "Kentucky apostilles come from the Secretary of State in Frankfort for $5 per document. Walk in to 1025 Capital Center Drive, Suite 201, Monday to Friday 8 a.m. to 4 p.m., and it is done while you wait; mail-in requests to P.O. Box 718 are completed within 3 business days, and electronically notarized or county clerk certified PDFs can be sent through the e-Apostille portal.",
   "last_reviewed": "2026-11-30"
+ },
+ {
+  "slug": "district-of-columbia",
+  "name": "District of Columbia",
+  "abbr": "DC",
+  "authority": "Office of the Secretary of the District of Columbia, Office of Notary Commissions and Authentications (ONCA)",
+  "fee": 15,
+  "fee_note": "$15 per document authenticated, the same at the Mail In and Walk In Service Centers, whether the certificate is an apostille (Hague countries), a Department Head Certificate or a Foreign Certificate (non-Hague countries). 17 DCMR \u00a7 2432.3 sets the fee at $15.00 per certificate. No expedite fee or expedited mail service is published; same-day service is the walk-in counter. ONCA does not accept cash.",
+  "mail": true,
+  "walk_in": true,
+  "mail_time": "Mail In Service Center requests are reviewed, assigned and returned to the mail within five (5) business days from receipt of a completed request (the Notary and Authentication Services page says \"typically in five (5) business days or less\"). Mailing time both ways is extra. An older mail-in request form still posted on the Office of the Secretary site says requests are generally answered in 2 to 3 business days; the current pages and the FY26 Mail In guide say five business days.",
+  "walkin_time": "Same day, no appointment, at the ONCA Walk In Service Center, 899 North Capitol Street NE, Suite 8100, Monday to Friday 9:00 a.m. to 1:00 p.m., except holidays. The walk-in guide says it is for 9 documents or fewer and is completed within 30 minutes or less depending on volume (most customers served in 15 to 30 minutes). ONCA has posted that it will be closed Friday, December 11, 2026.",
+  "payment": "Credit card (American Express, Mastercard, Visa), check or money order, payable to \"DC Treasurer\", from a U.S. financial institution, in U.S. dollars, for the exact amount. Mail requests: enclose a check or money order, or pay by card through a payment link ONCA emails after it reviews your documents (the preferred, fastest method). Walk-in: the walk-in guide lists cards and checks. No cash for any transaction.",
+  "addresses": [
+   "Mail and walk-in: DC Office of Notary Commissions and Authentications (ONCA), 899 North Capitol Street NE, Suite 8100, Washington, DC 20002",
+   "Documents sent directly by a third party (e.g. a DC birth certificate or GED): ATTN: ONCA Stakeholder Engagement and Solutions Analyst, same address (the official pages print this one with \"NW\"; see tips)",
+   "Office of the Secretary (not the apostille counter): 1350 Pennsylvania Avenue NW, Suite 419, Washington, DC 20004"
+  ],
+  "phone": "ONCA (202) 727-3117, fax (202) 727-8457, notary@dc.gov",
+  "what_to_send": [
+   "First, submit the online ONCA Mail In Services Request Notification Form (linked on the Authentications page); it must be submitted before you mail the request",
+   "The documents: notarized by a District of Columbia notary public, or certified documents issued and/or signed by a DC government agency (originals, not photocopies)",
+   "A hard copy of the Mail In Authentication Service Request Form (country of use, number of documents, name on each document, and the type: apostille, Department Head, Foreign Certificate or Not Sure)",
+   "Payment of $15 per document if paying by check or money order, payable to \"DC Treasurer\" (card payers wait for the emailed payment link)",
+   "A self-addressed, stamped return envelope (FedEx or USPS preferred because they pick up from ONCA daily; with DHL or UPS you must arrange pick-up after ONCA tells you it is done)",
+   "Mail it all to DC Office of Notary Commissions and Authentications (ONCA), 899 North Capitol Street NE, Suite 8100, Washington, DC 20002"
+  ],
+  "tips": [
+   "Can a document I have to order, like a DC birth certificate or GED, be sent directly to ONCA? Yes, per ONCA's Mail In FAQ: say so in a comment on the online Mail In Services Request Notification Form, and have the provider send it to ATTN: ONCA Stakeholder Engagement and Solutions Analyst, DC Office of Notary Commissions and Authentications, 899 North Capitol Street, Suite 8100, Washington, DC 20002. ONCA emails you when it arrives. ONCA also emails when a mail request is received, assigned and placed in outgoing mail; if you get no confirmation, email notary@dc.gov.",
+   "Do I need identification or an appointment at the walk-in counter? No: the walk-in guide says no appointment and no ID are required, and a third party may bring documents for you. Complete the Authentication Request Form and bring the original document signed by a DC notary or issued in the District.",
+   "Birth and death certificates must be certified copies from DC Health's Vital Records Division (2201 Shannon Place SE; walk-up Monday, Tuesday, Thursday and Friday 9:00 a.m. to 1:00 p.m. and Wednesday 9:00 a.m. to 3:30 p.m.; order by mail, phone or online through VitalChek, where the DC certificate fee is $23 for a birth or $18 for a death certificate plus VitalChek's processing fee). Marriage records, divorce decrees, name-change orders and probate records must be certified copies from the DC Superior Court; the older mail-in form asks for the certified copy \"with the triple seal\". College degrees and transcripts: ONCA authenticates the original or a copy notarized by a DC notary. ONCA does not authenticate photocopies of vital records.",
+   "ONCA authenticates only DC notaries and DC officials. Documents notarized in another state go to that state; FBI background checks, citizenship documents and other federal documents go to the U.S. Department of State; documents for Puerto Rico or Guam need no authentication. For non-Hague countries ONCA issues a Foreign Certificate that must then be authenticated by the U.S. Department of State. The authentication only confirms the signer's commission, not the document's contents. ONCA does not notarize documents.",
+   "Official sources differ on a few details: the Authentications page and the Mail In guide print ONCA's address as 899 North Capitol Street NE, but the Mail In guide's mailing step and the third-party delivery address say \"NW\" (the building is listed as NE everywhere else, including the request forms); the FY26 guide says five business days by mail while an older mail-in form still on the site says 2-3 business days and card-free (check or money order only) mail payment; general office hours are 8:15 a.m. to 4:45 p.m. on the ONCA pages but 8:30 a.m. to 4:30 p.m. in the Authentications page's contact box, and the Notary and Authentication Services page says ONCA is open 9 a.m. to 1 p.m. The walk-in guide lists cards and checks but not money orders, and does not say how requests of 10 or more documents are handled at the counter. No page says whether documents notarized remotely or electronically by a DC notary are accepted. Call (202) 727-3117 or email notary@dc.gov to confirm."
+  ],
+  "sources": [
+   [
+    "DC Office of the Secretary: Authentications (what ONCA authenticates, $15 fee, payment, 5 business days by mail, walk-in 9-1 same day, mail steps and address, closure dates)",
+    "https://os.dc.gov/service/authentications"
+   ],
+   [
+    "DC ONCA: Mail In Service Center Guide FY26 (PDF, 4.1.26; cost, process, card payment link, return carriers, FAQ, frequently requested documents)",
+    "https://os.dc.gov/sites/default/files/dc/sites/os/service_content/attachments/ONCA_Mail_In_Service_Request_Guide_2026_0.pdf"
+   ],
+   [
+    "DC ONCA: Walk In Service Center Guide (PDF; 9 documents or fewer, no appointment or ID, 30 minutes or less, cards and checks)",
+    "https://os.dc.gov/sites/default/files/dc/sites/os/service_content/attachments/ONCA_WalkInService%20Center_2025%20%281%29.pdf"
+   ],
+   [
+    "DC ONCA: Authentication Request Form FY26 (PDF)",
+    "https://os.dc.gov/sites/default/files/dc/sites/os/service_content/attachments/ONCA_Authentication%20Request%20Form_FY26.pdf"
+   ],
+   [
+    "DC Office of the Secretary: Office of Notary Commissions and Authentications (contact, hours, no cash)",
+    "https://os.dc.gov/page/office-notary-commissions-and-authentications"
+   ],
+   [
+    "DC Office of the Secretary: Notary and Authentication Services (walk-in typically 30 minutes or less, mail typically five business days or less)",
+    "https://os.dc.gov/service/notary-and-authentication-services"
+   ],
+   [
+    "17 DCMR \u00a7 2432, Certification (Authentications) of Notaries Public and Certification of Records ($15.00 per certificate; effective 11/3/2023), DC Register",
+    "https://www.dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=17-2432"
+   ],
+   [
+    "DC ONCA: older Request for Authentication of Documents, Mail-In Requests form (PDF, last modified 10/2024; 2-3 business days, check or money order by mail, triple-seal court copies)",
+    "https://os.dc.gov/sites/default/files/dc/sites/os/page_content/attachments/Mail-In%20Request%20for%20Authentications_Updated.pdf"
+   ],
+   [
+    "DC Health: Vital Records (certified birth and death certificates, walk-up hours, fees, apostille referral to ONCA)",
+    "https://dchealth.dc.gov/vital-records"
+   ],
+   [
+    "HCCH: United States competent authorities under the Apostille Convention (District of Columbia: Secretary of the District of Columbia)",
+    "https://www.hcch.net/en/states/authorities/details3/?aid=353"
+   ]
+  ],
+  "summary": "District of Columbia apostilles come from the Office of the Secretary's Office of Notary Commissions and Authentications (ONCA) for $15 per document. Walk in to 899 North Capitol Street NE, Suite 8100, Monday to Friday 9 a.m. to 1 p.m. for same-day service with no appointment, or mail your request, which is returned to the mail within five business days of receipt.",
+  "seo_title": "DC Apostille: Where to Go, $15 Fee & Steps",
+  "seo_description": "District of Columbia apostille from ONCA: $15 per document, same-day walk-in 9 a.m. to 1 p.m., or mail (5 business days). Address, payment, what to send.",
+  "last_reviewed": "2026-12-01"
  }
 ]
