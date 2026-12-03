@@ -96,6 +96,11 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 81. "How to Submit a Request for Apostille or Authentication" (official page heading, Kentucky Secretary of State; added 2026-11-30) — https://www.sos.ky.gov/bus/apostilles/Pages/default.aspx
 82. "If I have to order documents to be authenticated, like a DC Birth Certificate or GED, can they be sent directly to ONCA?" (official FAQ, DC Office of Notary Commissions and Authentications; added 2026-12-01) — https://os.dc.gov/service/authentications
 83. "Do I need identification?" (official FAQ, DC ONCA Walk In Service Center Guide; added 2026-12-01) — https://os.dc.gov/sites/default/files/dc/sites/os/service_content/attachments/ONCA_WalkInService%20Center_2025%20%281%29.pdf
+84. "How do I obtain an Apostille/Certificate of Authentication on a Death Certificate?" (official FAQ, Washington; added 2026-12-02) — https://www.sos.wa.gov/corporations-charities/apostilles-program/apostille-frequently-asked-questions
+85. "I have a birth or death certificate issued in California. For which public official's signatures can the California Secretary of State issue an Apostille?" (official FAQ; local registrar vs county clerk/recorder/State Registrar; added 2026-12-02) — https://www.sos.ca.gov/notary/apostille-faqs
+86. "US Embassy doesn't Apostille death certificate and said that it had to be done for the office that issued the certificate. So how we know what office issued the certificate? Can we ask them to Apostille the document online or by mail?" (Arkansas death certificate for Colombia; added 2026-12-02) — https://www.reddit.com/r/legaladviceofftopic/comments/9zjdmu/ar_us_embasies_dont_apostille_death_certificates/
+87. "I have an old birth/death certificate, marriage certificate, divorce decree. Can you apostille that?" (official FAQ, Georgia; added 2026-12-02) — https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information
+88. "I know I don't need notary on the death certificate, but do I need one on the documents from the funeral home?" (death certificate apostille to send ashes abroad; added 2026-12-02) — https://www.reddit.com/r/Notary/comments/1csqulr/do_i_need_to_notarize_certificate_from_funeral/
 
 ## Mapping to pages
 - FAQ hub (/guides/apostille-faq/): 1–4, 7, 10, 13, 16–18, 20, 23, 26, 34, 36, 42, 43, 39
@@ -121,6 +126,7 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 - Mexico country guide (/guides/apostille-for-mexico/): 5, 42, 59, 60
 - Backlog ideas this suggests: RON (23) (done 2026-11-11)
 - Philippines country guide (/guides/apostille-for-philippines/): 44, 61, 62, 63, 64
+- Death certificate guide (/guides/death-certificate-apostille/): 84, 85, 86, 87, 88 (also touches 22: old certificates)
 - Maryland state page (/states/maryland/): the per-state set above, plus 65 (school records, answered in tips)
 - Minnesota state page (/states/minnesota/): the per-state set above, plus 66 (remote/electronic notarization, answered in tips)
 - Tennessee state page (/states/tennessee/): the per-state set above, plus 67 (accepted documents, answered in tips)
