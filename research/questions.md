@@ -101,6 +101,10 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 86. "US Embassy doesn't Apostille death certificate and said that it had to be done for the office that issued the certificate. So how we know what office issued the certificate? Can we ask them to Apostille the document online or by mail?" (Arkansas death certificate for Colombia; added 2026-12-02) — https://www.reddit.com/r/legaladviceofftopic/comments/9zjdmu/ar_us_embasies_dont_apostille_death_certificates/
 87. "I have an old birth/death certificate, marriage certificate, divorce decree. Can you apostille that?" (official FAQ, Georgia; added 2026-12-02) — https://www.gsccca.org/notary-and-apostilles/apostilles/general-apostille-information
 88. "I know I don't need notary on the death certificate, but do I need one on the documents from the funeral home?" (death certificate apostille to send ashes abroad; added 2026-12-02) — https://www.reddit.com/r/Notary/comments/1csqulr/do_i_need_to_notarize_certificate_from_funeral/
+89. "Is this for an international adoption?" (official request-flow question, Texas Secretary of State; the answer decides Form 2103 and the $10 adoption fee; added 2026-12-03) — https://www.sos.texas.gov/notary-and-apostille/request-an-apostille
+90. "How do I get information about international adoptions?" (official FAQ, Indiana Secretary of State; added 2026-12-03) — https://www.in.gov/sos/business/apostilleauthentication/
+91. "Can the Texas Secretary of State certify documents from the federal government, another U.S. state, or another country?" (official FAQ; FBI checks and other federal records in a dossier; added 2026-12-03) — https://www.sos.texas.gov/notary-and-apostille/request-an-apostille
+92. "What documents may be certified?" (official FAQ heading, West Virginia Secretary of State; lists adoption documents: home studies, references, doctor's statements, financial statements; added 2026-12-03) — https://sos.wv.gov/business/apostilles-and-authentications/authentication-documents-international-use
 
 ## Mapping to pages
 - FAQ hub (/guides/apostille-faq/): 1–4, 7, 10, 13, 16–18, 20, 23, 26, 34, 36, 42, 43, 39
@@ -141,3 +145,4 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 - Louisiana state page (/states/louisiana/): the per-state set above, plus 80 (effects of an apostille, answered in tips)
 - Kentucky state page (/states/kentucky/): the per-state set above, plus 81 (how to submit a request, answered in tips)
 - District of Columbia state page (/states/district-of-columbia/): the per-state set above, plus 82 (sending ordered documents directly to ONCA) and 83 (identification/appointment at the walk-in counter), answered in tips
+- Adoption dossier guide (/guides/adoption-dossier-apostilles/): 89, 90, 91, 92
