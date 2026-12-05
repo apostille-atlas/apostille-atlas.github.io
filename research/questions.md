@@ -105,6 +105,10 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 90. "How do I get information about international adoptions?" (official FAQ, Indiana Secretary of State; added 2026-12-03) — https://www.in.gov/sos/business/apostilleauthentication/
 91. "Can the Texas Secretary of State certify documents from the federal government, another U.S. state, or another country?" (official FAQ; FBI checks and other federal records in a dossier; added 2026-12-03) — https://www.sos.texas.gov/notary-and-apostille/request-an-apostille
 92. "What documents may be certified?" (official FAQ heading, West Virginia Secretary of State; lists adoption documents: home studies, references, doctor's statements, financial statements; added 2026-12-03) — https://sos.wv.gov/business/apostilles-and-authentications/authentication-documents-international-use
+93. "Will documents that were previously authenticated under the old system (when the embassy staff could testify to your document's authenticity) still able to be used?" (American moving back to Viet Nam for a work permit; added 2026-12-04) — https://www.reddit.com/r/VietNam/comments/1rz7cjx/american_moving_back_to_vn_navigating_new/
+94. "Regarding the FBI background check/ criminal record history... once I receive the 'rap sheet' I will have it 'apostilled' by the U.S. Dept. of State. Does it also need to be notarized?" (Vietnam TEFL documents; added 2026-12-04) — https://www.reddit.com/r/TEFL/comments/1iisjfg/vietnam_tefl_document_authentication_process_us/
+95. "I am a U.S. citizen being asked by a company to submit a U.S. background check (FBI)... I saw on the consulate website that there is a place to get fingerprints done in HCMC and Hanoi. I'm still confused about the process." (added 2026-12-04) — https://www.reddit.com/r/VietNam/comments/1utd88p/fingerprinting_for_us_background_checks/
+96. "Authenticate Documents for Use in Vietnam" (official page heading, U.S. Embassy & Consulate in Vietnam: the Embassy cannot authenticate or apostille U.S. civil documents; added 2026-12-04) — https://vn.usembassy.gov/services/notarials/
 
 ## Mapping to pages
 - FAQ hub (/guides/apostille-faq/): 1–4, 7, 10, 13, 16–18, 20, 23, 26, 34, 36, 42, 43, 39
@@ -146,3 +150,4 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 - Kentucky state page (/states/kentucky/): the per-state set above, plus 81 (how to submit a request, answered in tips)
 - District of Columbia state page (/states/district-of-columbia/): the per-state set above, plus 82 (sending ordered documents directly to ONCA) and 83 (identification/appointment at the walk-in counter), answered in tips
 - Adoption dossier guide (/guides/adoption-dossier-apostilles/): 89, 90, 91, 92
+- Viet Nam country guide (/guides/apostille-for-viet-nam/): 42, 93, 94, 95, 96
