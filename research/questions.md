@@ -109,6 +109,9 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 94. "Regarding the FBI background check/ criminal record history... once I receive the 'rap sheet' I will have it 'apostilled' by the U.S. Dept. of State. Does it also need to be notarized?" (Vietnam TEFL documents; added 2026-12-04) — https://www.reddit.com/r/TEFL/comments/1iisjfg/vietnam_tefl_document_authentication_process_us/
 95. "I am a U.S. citizen being asked by a company to submit a U.S. background check (FBI)... I saw on the consulate website that there is a place to get fingerprints done in HCMC and Hanoi. I'm still confused about the process." (added 2026-12-04) — https://www.reddit.com/r/VietNam/comments/1utd88p/fingerprinting_for_us_background_checks/
 96. "Authenticate Documents for Use in Vietnam" (official page heading, U.S. Embassy & Consulate in Vietnam: the Embassy cannot authenticate or apostille U.S. civil documents; added 2026-12-04) — https://vn.usembassy.gov/services/notarials/
+97. "Does anyone have confirmation if the Thai Embassy requires you're country's background check to be apostilled." (FBI check for a Thai DTV visa; poster knows about Thailand joining in 2027; added 2026-12-05) — https://www.reddit.com/r/Thailand/comments/1w7vadt/fbi_check/
+98. "US citizen applying for non-O for spouse, marriage certificate legalization process" (thread title, r/Thailand; added 2026-12-05) — https://www.reddit.com/r/Thailand/comments/1vlh4i3/us_citizen_applying_for_nono_for_spouse_marriage/
+99. "Can I get a document from the U.S. authenticated?" (official FAQ, U.S. Embassy & Consulate in Thailand; answer: no, U.S. consular officers cannot authenticate U.S.-issued public documents; added 2026-12-05) — https://th.usembassy.gov/notarials-frequently-asked-questions/
 
 ## Mapping to pages
 - FAQ hub (/guides/apostille-faq/): 1–4, 7, 10, 13, 16–18, 20, 23, 26, 34, 36, 42, 43, 39
@@ -151,3 +154,4 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 - District of Columbia state page (/states/district-of-columbia/): the per-state set above, plus 82 (sending ordered documents directly to ONCA) and 83 (identification/appointment at the walk-in counter), answered in tips
 - Adoption dossier guide (/guides/adoption-dossier-apostilles/): 89, 90, 91, 92
 - Viet Nam country guide (/guides/apostille-for-viet-nam/): 42, 93, 94, 95, 96
+- Thailand country guide (/guides/apostille-for-thailand/): 34, 97, 98, 99
