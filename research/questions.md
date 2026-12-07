@@ -112,6 +112,12 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 97. "Does anyone have confirmation if the Thai Embassy requires you're country's background check to be apostilled." (FBI check for a Thai DTV visa; poster knows about Thailand joining in 2027; added 2026-12-05) — https://www.reddit.com/r/Thailand/comments/1w7vadt/fbi_check/
 98. "US citizen applying for non-O for spouse, marriage certificate legalization process" (thread title, r/Thailand; added 2026-12-05) — https://www.reddit.com/r/Thailand/comments/1vlh4i3/us_citizen_applying_for_nono_for_spouse_marriage/
 99. "Can I get a document from the U.S. authenticated?" (official FAQ, U.S. Embassy & Consulate in Thailand; answer: no, U.S. consular officers cannot authenticate U.S.-issued public documents; added 2026-12-05) — https://th.usembassy.gov/notarials-frequently-asked-questions/
+100. "California doesn't put the date the issued the birth certificate, so no way to prove that the document is less than 3 or 6 months old. Have you experienced such an ordeal ?" (thread "Help Marriage Dossier for france", r/Expats_In_France: the mairie needs the American partner's birth certificate; added 2026-12-06) — https://www.reddit.com/r/Expats_In_France/comments/1pbimkx/help_marriage_dossier_for_france/
+101. "Below is a chart of what I believe to be the correct documents and the processes each document has to go through... Please correct me if I'm mistaken anywhere." (American marrying a French citizen; the chart assumes notarization, apostille, translation AND legalization at the French consulate for the birth certificate and divorce decree; added 2026-12-06) — https://www.reddit.com/r/Expats_In_France/comments/1lomb9q/help_needed_preparing_marriage_dossier_american/
+102. "how to apostille FBI background check (for French citizenship application)?" (thread title, Expat Forum; surfaced through web search, the site does not answer direct fetches; added 2026-12-06) — https://www.expatforum.com/threads/how-to-apostille-fbi-background-check-for-french-citizenship-application.1535209/
+103. "How to get an apostille on U.S. State issued documents for use in France?" (official FAQ, U.S. Embassy & Consulates in France; added 2026-12-06) — https://fr.usembassy.gov/services/marriage-and-civil-partnerships-pacs-in-france/
+104. "How can I authenticate a French marriage certificate to be valid in the United States?" (official FAQ, U.S. Embassy & Consulates in France; it still names the Court of Appeal, while service-public.fr says notaries have issued French apostilles since May 1, 2025; added 2026-12-06) — https://fr.usembassy.gov/services/marriage-and-civil-partnerships-pacs-in-france/
+105. "La traduction des actes d'état civil rédigés en anglais est-elle obligatoire ?" (official FAQ, Embassy of France in the United States, consular transcriptions; answer: no, English-language records must not be translated; added 2026-12-06) — https://us.diplomatie.gouv.fr/fr/etat-civil/mariage-local
 
 ## Mapping to pages
 - FAQ hub (/guides/apostille-faq/): 1–4, 7, 10, 13, 16–18, 20, 23, 26, 34, 36, 42, 43, 39
@@ -155,3 +161,4 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 - Adoption dossier guide (/guides/adoption-dossier-apostilles/): 89, 90, 91, 92
 - Viet Nam country guide (/guides/apostille-for-viet-nam/): 42, 93, 94, 95, 96
 - Thailand country guide (/guides/apostille-for-thailand/): 34, 97, 98, 99
+- France country guide (/guides/apostille-for-france/): 100, 101, 102, 103, 104 (FAQs), 105 (answered in body)
