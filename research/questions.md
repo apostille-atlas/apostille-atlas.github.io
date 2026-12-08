@@ -118,6 +118,10 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 103. "How to get an apostille on U.S. State issued documents for use in France?" (official FAQ, U.S. Embassy & Consulates in France; added 2026-12-06) — https://fr.usembassy.gov/services/marriage-and-civil-partnerships-pacs-in-france/
 104. "How can I authenticate a French marriage certificate to be valid in the United States?" (official FAQ, U.S. Embassy & Consulates in France; it still names the Court of Appeal, while service-public.fr says notaries have issued French apostilles since May 1, 2025; added 2026-12-06) — https://fr.usembassy.gov/services/marriage-and-civil-partnerships-pacs-in-france/
 105. "La traduction des actes d'état civil rédigés en anglais est-elle obligatoire ?" (official FAQ, Embassy of France in the United States, consular transcriptions; answer: no, English-language records must not be translated; added 2026-12-06) — https://us.diplomatie.gouv.fr/fr/etat-civil/mariage-local
+106. "My question: What is this Apostilled mean? Do I get it Apostilled somewhere? Where exactly? Do I really need to Apostilled my marriage certificate?" (thread "OCI -- Apostilled documents.", r/nri: applying for OCI from the USA with a U.S. marriage certificate; added 2026-12-07) — https://www.reddit.com/r/nri/comments/1k1szn1/oci_apostilled_documents/
+107. "I thought 'apostilled' meant originals, so I sent an original marriage certificate and obtained birth certificates from the state government. OCI sent all documents... saying they weren't apostilled. What do they want me to send?" (thread "OCI question about apostille", r/nri; added 2026-12-07) — https://www.reddit.com/r/nri/comments/1ox20tx/oci_question_about_apostille/
+108. "And how to send scan copy of Apostille of MC and BC ? As we have stamp and all on separate page ?" (thread "OCI card for kid ( US Born)", r/nri; added 2026-12-07) — https://www.reddit.com/r/nri/comments/1mfc024/oci_card_for_kid_us_born/
+109. "What documents have to be submitted with the application?" (official FAQ, Ministry of Home Affairs OCI Services portal; answer covers apostilled foreign birth and marriage certificates; added 2026-12-07) — https://ociservices.gov.in/onlineOCI/onlineOCI/faq
 
 ## Mapping to pages
 - FAQ hub (/guides/apostille-faq/): 1–4, 7, 10, 13, 16–18, 20, 23, 26, 34, 36, 42, 43, 39
@@ -162,3 +166,4 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 - Viet Nam country guide (/guides/apostille-for-viet-nam/): 42, 93, 94, 95, 96
 - Thailand country guide (/guides/apostille-for-thailand/): 34, 97, 98, 99
 - France country guide (/guides/apostille-for-france/): 100, 101, 102, 103, 104 (FAQs), 105 (answered in body)
+- India country guide (/guides/apostille-for-india/): 106, 107, 108, 109
