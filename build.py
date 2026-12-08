@@ -530,7 +530,7 @@ function run(){o.textContent='$'+f.value;document.querySelectorAll('#tbl tbody t
     (OUT / "sitemap_index.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><sitemap><loc>{SITE}/sitemap-pages.xml</loc><lastmod>{newest}</lastmod></sitemap></sitemapindex>\n')
     (OUT / "sitemap.txt").write_text("".join(f"{SITE}{p['path']}\n" for p in PAGES))
     bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "PerplexityBot", "Google-Extended", "Googlebot", "Bingbot", "Applebot", "Applebot-Extended", "CCBot", "Perplexity-User", "Amazonbot", "DuckAssistBot", "Meta-ExternalAgent", "MistralAI-User", "YouBot"]
-    (OUT / "robots.txt").write_text("".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/sitemap_index.xml\nSitemap: {SITE}/sitemap-pages.xml\nSitemap: {SITE}/sitemap.txt\n")
+    (OUT / "robots.txt").write_text("".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     byp = {p["path"]: p for p in PAGES}
     L = lambda p: f"- [{byp[p]['title']}]({SITE}{p}): {byp[p]['desc']}"
     llms = (f"# {NAME}\n\n> Independent, plain-language directory of U.S. apostille offices: which office apostilles a document, the official fee, processing time and what to send, "
