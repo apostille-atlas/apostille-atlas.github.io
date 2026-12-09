@@ -122,6 +122,11 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 107. "I thought 'apostilled' meant originals, so I sent an original marriage certificate and obtained birth certificates from the state government. OCI sent all documents... saying they weren't apostilled. What do they want me to send?" (thread "OCI question about apostille", r/nri; added 2026-12-07) — https://www.reddit.com/r/nri/comments/1ox20tx/oci_question_about_apostille/
 108. "And how to send scan copy of Apostille of MC and BC ? As we have stamp and all on separate page ?" (thread "OCI card for kid ( US Born)", r/nri; added 2026-12-07) — https://www.reddit.com/r/nri/comments/1mfc024/oci_card_for_kid_us_born/
 109. "What documents have to be submitted with the application?" (official FAQ, Ministry of Home Affairs OCI Services portal; answer covers apostilled foreign birth and marriage certificates; added 2026-12-07) — https://ociservices.gov.in/onlineOCI/onlineOCI/faq
+110. "Their site is saying 5+ weeks to get them back to me... Submit them (electronically and by Fedex) via VFS for the UAE embassy step. Then...? Next bit happens in country?" (thread "Time for US State Dept attestation? Know a faster way?", r/UAE; surfaced through web search, reddit answers direct fetches with 403; added 2026-12-08) — https://www.reddit.com/r/UAE/comments/1ubbmt2/time_for_us_state_dept_attestation_know_a_faster/
+111. "I applied for dependent residence visa for my 2 year old son who was born in USA. Do I need to have his birth certificate attested by MoFA, UAE? If so, what's the process?" (thread "MoFA attestation for USA birth certificate", r/DubaiCentral; surfaced through web search; added 2026-12-08) — https://www.reddit.com/r/DubaiCentral/comments/1q7bpkz/mofa_attestation_for_usa_birth_certificate/
+112. "Anyone knows where can I get my US degree attested. How much do they charge" (thread title, r/dubai; surfaced through web search; added 2026-12-08) — https://www.reddit.com/r/dubai/comments/bjpgyv/anyone_knows_where_can_i_get_my_us_degree/
+113. "What are the attestation service fees?" (official FAQ, UAE Ministry of Foreign Affairs; answer: AED 150 individual documents, AED 2,000 commercial documents; added 2026-12-08) — https://www.mofa.gov.ae/en/faqs
+114. "What if my documents don't meet the requirements?" (official FAQ, UAE Consulate General in New York attestation page; answer: attestation fee refunded, service fee incl. delivery not refunded, originals returned; added 2026-12-08) — https://www.mofa.gov.ae/en/Missions/new-york/Services/Services-for-Individuals/Attestation-Information
 
 ## Mapping to pages
 - FAQ hub (/guides/apostille-faq/): 1–4, 7, 10, 13, 16–18, 20, 23, 26, 34, 36, 42, 43, 39
@@ -167,3 +172,4 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 - Thailand country guide (/guides/apostille-for-thailand/): 34, 97, 98, 99
 - France country guide (/guides/apostille-for-france/): 100, 101, 102, 103, 104 (FAQs), 105 (answered in body)
 - India country guide (/guides/apostille-for-india/): 106, 107, 108, 109
+- UAE country guide (/guides/apostille-for-uae/): 110, 111, 112, 113, 114 (FAQs), 35 (answered in body)
