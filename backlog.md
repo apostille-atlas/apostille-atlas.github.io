@@ -59,5 +59,28 @@ Reordered 2026-10-26: pages for people likely to need a paid service (cost, turn
 - [x] country: India (2026-12-07: /guides/apostille-for-india/; Q106–Q109 logged; HCCH status table (India in force Jul 14, 2005) + objections notice (U.S. not an objector) + India competent authority (MEA, Rs 50) + U.S. competent authorities ($20 DoS), MEA Attestation/Apostille page + Nov 18, 2020 office memorandum (no further attestation of apostilled documents), MHA OCI FAQ (apostilled Hague-country birth/marriage certificates accepted; foreign spouse needs apostilled birth certificate), CGI Chicago OCI page (self-attested copies, not originals, to VFS), Embassy of India Washington misc. services (VFS since Aug 1, 2025; $10 + $2 ICWF + $19 VFS; jurisdiction) + attestation page, CGI New York misc. services (apostilled documents need no consulate attestation; jurisdiction), U.S. Embassy & Consulates in India authenticate page + can/cannot notarize page, all fetched today; travel.state.gov 403 so DoS fee cited from HCCH and processing time left to the DoS guide; no processing time published for VFS-era consular attestation or MEA apostilles, page says so; CGI Houston attestation page 404; one Apostille USA + one Fingerprints & Apostilles paid link, disclosure updated)
 - [x] country: UAE (non-Hague: authentication + embassy legalization) (2026-12-08: /guides/apostille-for-uae/; Q110–Q114 logged; HCCH status table (Jun 30, 2026 update, 130 parties, UAE not listed) + U.S. competent authorities ($20 DoS); UAE Embassy Washington personal/educational + corporate documents pages (VFS Global since Aug 21, 2025; DoS step for personal/educational, Secretary of State only for corporate; regional accreditation + CHEA printout for diplomas); UAE MOFA Documents Attestation page + FAQs (AED 150 individual / AED 2,000 commercial; English/Arabic, not laminated; payment; 14-working-day refunds); UAE Consulates General New York + Houston attestation pages (one MOFA online application via UAE Pass covers consulate + MOFA, approved courier pickup within 24 h, delivery 24-48 h after release, attestation fee refunded / service fee not on rejection) + Los Angeles attestation page (VFS LA) + mission home pages (addresses, phones, hours); U.S. Embassy & Consulate in the UAE notarials page (cannot authenticate U.S. documents; FBI/police clearance chain; $50 notary seal), all fetched today; travel.state.gov 403 so DoS fee cited from HCCH and processing time left to the DoS guide; no total UAE processing time, mission jurisdiction or VFS service fee published, page says so; old 2018 U.S. Embassy authentication page ($8 DoS fee) not used as outdated; VFS portal 403; one Apostille USA paid link (its UAE legalization prices cited from its own page), disclosure updated)
 
+## Remaining states (added 2026-12-15, roughly largest population first)
+- [ ] state: Alabama [needs official data: Alabama Secretary of State or equivalent apostille office]
+- [ ] state: Oklahoma [needs official data: Oklahoma Secretary of State or equivalent apostille office]
+- [ ] state: Iowa [needs official data: Iowa Secretary of State or equivalent apostille office]
+- [ ] state: Arkansas [needs official data: Arkansas Secretary of State or equivalent apostille office]
+- [ ] state: Mississippi [needs official data: Mississippi Secretary of State or equivalent apostille office]
+- [ ] state: Kansas [needs official data: Kansas Secretary of State or equivalent apostille office]
+- [ ] state: New Mexico [needs official data: New Mexico Secretary of State or equivalent apostille office]
+- [ ] state: Nebraska [needs official data: Nebraska Secretary of State or equivalent apostille office]
+- [ ] state: Idaho [needs official data: Idaho Secretary of State or equivalent apostille office]
+- [ ] state: West Virginia [needs official data: West Virginia Secretary of State or equivalent apostille office]
+- [ ] state: Hawaii [needs official data: Hawaii Secretary of State or equivalent apostille office]
+- [ ] state: New Hampshire [needs official data: New Hampshire Secretary of State or equivalent apostille office]
+- [ ] state: Maine [needs official data: Maine Secretary of State or equivalent apostille office]
+- [ ] state: Montana [needs official data: Montana Secretary of State or equivalent apostille office]
+- [ ] state: Rhode Island [needs official data: Rhode Island Secretary of State or equivalent apostille office]
+- [ ] state: Delaware [needs official data: Delaware Secretary of State or equivalent apostille office]
+- [ ] state: South Dakota [needs official data: South Dakota Secretary of State or equivalent apostille office]
+- [ ] state: North Dakota [needs official data: North Dakota Secretary of State or equivalent apostille office]
+- [ ] state: Alaska [needs official data: Alaska Secretary of State or equivalent apostille office]
+- [ ] state: Vermont [needs official data: Vermont Secretary of State or equivalent apostille office]
+- [ ] state: Wyoming [needs official data: Wyoming Secretary of State or equivalent apostille office]
+
 ## Later
-- [ ] (remaining states, then Puerto Rico / territories notes)
+- [ ] (Puerto Rico / territories notes, then new country and document guides chosen from Search Console queries and research/questions.md)
