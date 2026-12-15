@@ -83,4 +83,4 @@ Reordered 2026-10-26: pages for people likely to need a paid service (cost, turn
 - [ ] state: Wyoming [needs official data: Wyoming Secretary of State or equivalent apostille office]
 
 ## Later
-- [ ] (Puerto Rico / territories notes, then new country and document guides chosen from Search Console queries and research/questions.md)
+- [ ] (Puerto Rico / territories notes, then urgent how-to guides in the style of the same-day/walk-in guide, which Bing rewards (user agreed 2026-12-15), e.g. expedited/rush, deadline and from-abroad intent, then new country and document guides chosen from Search Console/Bing queries and research/questions.md)
