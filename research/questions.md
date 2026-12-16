@@ -127,6 +127,8 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 112. "Anyone knows where can I get my US degree attested. How much do they charge" (thread title, r/dubai; surfaced through web search; added 2026-12-08) — https://www.reddit.com/r/dubai/comments/bjpgyv/anyone_knows_where_can_i_get_my_us_degree/
 113. "What are the attestation service fees?" (official FAQ, UAE Ministry of Foreign Affairs; answer: AED 150 individual documents, AED 2,000 commercial documents; added 2026-12-08) — https://www.mofa.gov.ae/en/faqs
 114. "What if my documents don't meet the requirements?" (official FAQ, UAE Consulate General in New York attestation page; answer: attestation fee refunded, service fee incl. delivery not refunded, originals returned; added 2026-12-08) — https://www.mofa.gov.ae/en/Missions/new-york/Services/Services-for-Individuals/Attestation-Information
+115. "Should my school documents be notarized before I mail them to your office to be authenticated?" (official FAQ, Alabama Secretary of State Authentications page; answer: yes, by an Alabama notary, plus probate judge county authentication for a Certification; added 2026-12-15) — https://www.sos.alabama.gov/administrative-services/authentications
+116. "Can my document be sent to a third party by your office after it has been authenticated?" (official FAQ, Alabama Secretary of State Authentications page; answer: yes, with a pre-addressed prepaid carrier envelope; added 2026-12-15) — https://www.sos.alabama.gov/administrative-services/authentications
 
 ## Mapping to pages
 - FAQ hub (/guides/apostille-faq/): 1–4, 7, 10, 13, 16–18, 20, 23, 26, 34, 36, 42, 43, 39
@@ -173,3 +175,4 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 - France country guide (/guides/apostille-for-france/): 100, 101, 102, 103, 104 (FAQs), 105 (answered in body)
 - India country guide (/guides/apostille-for-india/): 106, 107, 108, 109
 - UAE country guide (/guides/apostille-for-uae/): 110, 111, 112, 113, 114 (FAQs), 35 (answered in body)
+- Alabama state page (/states/alabama/): the per-state set above, plus 115 (notarizing school documents) and 116 (sending the authenticated document to a third party), answered in tips

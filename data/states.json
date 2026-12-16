@@ -1654,5 +1654,79 @@
   "seo_title": "DC Apostille: Where to Go, $15 Fee & Steps",
   "seo_description": "District of Columbia apostille from ONCA: $15 per document, same-day walk-in 9 a.m. to 1 p.m., or mail (5 business days). Address, payment, what to send.",
   "last_reviewed": "2026-12-01"
+ },
+ {
+  "slug": "alabama",
+  "name": "Alabama",
+  "abbr": "AL",
+  "authority": "Alabama Secretary of State, Authentication Division",
+  "fee": 5,
+  "fee_note": "$5 per document, whether you need an Apostille (Hague countries) or a Certification (all other countries); you need one document for each Apostille or Certification. The submittal form accepts check or money order payable to the Secretary of State, cash, or Visa, Mastercard, American Express or Discover (convenience fees apply to cards; the amount isn't published). No expedite fee or expedited service is published.",
+  "mail": true,
+  "walk_in": true,
+  "mail_time": "The submittal form says to \"allow five (5) business days for mail time.\" No other processing time is published. Documents are returned to a U.S. sender by regular USPS unless you enclose a prepaid envelope or courier label; documents going to a foreign country must include a prepaid envelope or shipping label.",
+  "walkin_time": "Walk-in service is available Monday to Friday at the Authentication Division, 770 Washington Ave, RSA Plaza Suite 580, Montgomery: 8:00 a.m. to 4:30 p.m. according to the submittal form (8:00 a.m. to 5:00 p.m. in the 2020 Authentications Handbook). The official pages don't say whether documents are finished while you wait or require an appointment.",
+  "payment": "Check or money order payable to the \"Secretary of State\", cash, or credit card (Visa, Mastercard, American Express, Discover; convenience fees apply, amount not published), per the Authentication Submittal Form. The official pages don't say which of these are accepted at the walk-in counter.",
+  "addresses": [
+   "Mail and walk-in: Office of the Secretary of State, Authentication Division, 770 Washington Ave, RSA Plaza Ste 580, Montgomery, Alabama 36130 (ZIP as printed on the submittal form; the Secretary of State's Contact Us page lists RSA Plaza Suite 580 as Montgomery, AL 36104)",
+   "Walk-in hours: Monday to Friday, 8:00 a.m. to 4:30 p.m. (submittal form)"
+  ],
+  "phone": "(334) 242-5325; email Sport.Code@sos.alabama.gov (listed for Authentications on the Contact Us page and the Hague country list)",
+  "what_to_send": [
+   "The original document with an original signature and an embossed (raised) or ink-stamped seal of a currently commissioned Alabama official: for an Apostille, a notary public, probate judge or the current State Registrar; for a Certification (non-Hague countries), a probate judge, circuit clerk or the current State Registrar",
+   "Birth and death certificates must bear the signature of the current Alabama State Registrar",
+   "For a Certification, notarized documents also need a county authentication of the notary's commission from the probate judge of the county where the notary is commissioned",
+   "The Authentication Submittal Form (one form per order): your contact details, Apostille or Certification, the destination country, number of documents x $5.00, and payment",
+   "A notarized English translation for any document in a foreign language (otherwise the request is rejected)",
+   "Optional: a self-addressed stamped envelope or prepaid courier envelope/label (FedEx, UPS, DHL) for return or delivery to a third party; required if the documents are going to a foreign country"
+  ],
+  "tips": [
+   "Should school documents be notarized before you mail them? Yes. The Secretary of State won't accept diplomas or transcripts carrying only the school official's signature and school seal; they must be notarized by an Alabama notary public first. If the destination country needs a Certification instead of an Apostille, the notarized document must also be county authenticated by the probate judge before you send it.",
+   "Can the office send your authenticated document to someone else? Yes: enclose a pre-addressed, prepaid carrier envelope and the documents go to that third party. Anything received without a paid return envelope is mailed back to the original sender by U.S. Postal Service, and the form says the office is not responsible for documents lost by USPS.",
+   "Birth, death, marriage and divorce certificates: the Alabama Department of Public Health (Center for Health Statistics) sells an \"Apostille copy\" (Hague countries) or \"Exemplified copy\" (other countries) that already carries the Secretary of State's certification, for $25 each plus $15 to expedite. Order by mail with the Mail-in Application (write Apostille or Exemplified and the country next to \"Reason for Request\"; check or money order to \"Center for Health Statistics\", P.O. Box 5625, Montgomery, AL 36103-5625), by phone at (334) 206-5418 with a card (extra fees), or in person at the RSA Tower, 201 Monroe Street, Suite 1150, Montgomery. They can't be ordered online or at county health departments, and birth certificates under 125 years old and death certificates under 25 years old are restricted to the person named, close family or a legal representative.",
+   "Federal documents such as FBI background checks are not authenticated by the state; send them to the U.S. Department of State. The Secretary of State lists Alabama Bureau of Investigation (ABI) background checks among the documents it authenticates.",
+   "Check the Secretary of State's Hague country list for whether your country gets an Apostille or a Certification, but compare it with the Hague Conference status table: on the page checked, the list showed both \"China\" (Apostille) and \"P R China, Mainland\" (Certification), and Thailand as Certification (Thailand's apostille membership enters into force Feb 28, 2027). If your country isn't listed, the office asks you to email or call (334) 242-5325.",
+   "Official sources differ or are silent on a few details: walk-in hours are 8:00 a.m. to 4:30 p.m. on the current submittal form but 8:00 a.m. to 5:00 p.m. in the 2020 handbook; the form gives ZIP 36130 while the Contact Us page gives 36104 for RSA Plaza Suite 580; the \"five (5) business days for mail time\" line doesn't say whether that is processing time or shipping. The pages don't publish a same-day or expedite option, the credit card convenience fee, or any rule on remotely notarized documents. Call (334) 242-5325 to confirm."
+  ],
+  "sources": [
+   [
+    "Alabama Secretary of State: Authentications (Apostille vs Certification, required signatures, $5 fee, school records, federal documents, third-party return)",
+    "https://www.sos.alabama.gov/administrative-services/authentications"
+   ],
+   [
+    "Alabama Secretary of State: Authentication Submittal Form (PDF; $5.00 per document, payment options, return envelopes, mailing address, five business days, walk-in 8:00-4:30 Mon-Fri)",
+    "https://www.sos.alabama.gov/sites/default/files/form-files/trademark-files/AUTHENTICATION-SUBMITTAL-FORM.pdf"
+   ],
+   [
+    "Alabama Secretary of State: Authentications: The Handbook (PDF, first edition 2020; FAQs, translation rule, walk-in 8:00-5:00)",
+    "https://www.sos.alabama.gov/sites/default/files/Authentications_Handbook.pdf"
+   ],
+   [
+    "Alabama Secretary of State: Hague Country Listing (Apostille or Certification by country)",
+    "http://arc-sos.state.al.us/cgi/haguelist.mbr/output"
+   ],
+   [
+    "Alabama Secretary of State: Contact Us (Authentications, RSA Plaza Suite 580, 770 Washington Avenue, Montgomery, AL 36104, 334-242-5325)",
+    "https://www.sos.alabama.gov/contact"
+   ],
+   [
+    "Alabama Secretary of State: Probate Judges lookup (county authentication of notaries for Certifications)",
+    "https://www.sos.alabama.gov/city-county-lookup/probate-judges"
+   ],
+   [
+    "Alabama Department of Public Health: Apostille and Exemplified Copies of vital records ($25 each, $15 expedite, who may order, how to order)",
+    "https://www.alabamapublichealth.gov/vitalrecords/apostille-and-exemplified-copies.html"
+   ],
+   [
+    "Alabama Department of Public Health: Vital Records Contact Us (RSA Tower address, P.O. Box 5625, phone numbers)",
+    "https://www.alabamapublichealth.gov/vitalrecords/contact.html"
+   ],
+   [
+    "HCCH: Apostille Convention status table (Thailand entry into force)",
+    "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+   ]
+  ],
+  "summary": "Alabama apostilles come from the Secretary of State's Authentication Division in Montgomery for $5 per document. Mail the document with the Authentication Submittal Form to 770 Washington Ave, RSA Plaza Suite 580 (the form says to allow five business days), or walk in Monday to Friday; notarized school records and Registrar-signed birth and death certificates are accepted.",
+  "last_reviewed": "2026-12-15"
  }
 ]
