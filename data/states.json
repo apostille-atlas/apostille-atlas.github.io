@@ -1728,5 +1728,76 @@
   ],
   "summary": "Alabama apostilles come from the Secretary of State's Authentication Division in Montgomery for $5 per document. Mail the document with the Authentication Submittal Form to 770 Washington Ave, RSA Plaza Suite 580 (the form says to allow five business days), or walk in Monday to Friday; notarized school records and Registrar-signed birth and death certificates are accepted.",
   "last_reviewed": "2026-12-15"
+ },
+ {
+  "slug": "oklahoma",
+  "name": "Oklahoma",
+  "abbr": "OK",
+  "authority": "Oklahoma Secretary of State, Certification Department",
+  "fee": 25,
+  "fee_note": "$25 per notarial act or certified document for an Apostille (Hague countries); $20 for an Authentication (all other countries); $10 per Apostille for international adoption proceedings (state law caps adoption apostilles at $100 per child). Mail payment: cashier's check, money order or business check to \"Oklahoma Secretary of State\"; no personal checks. In person you can also pay cash or by credit card (4% convenience fee, cardholder ID required). No expedite fee is published for apostilles.",
+  "mail": true,
+  "walk_in": true,
+  "mail_time": "The FAQ says mailed requests are typically processed in 1-2 business days and then returned by mail; it may vary with the number of documents and where they are going. Without a prepaid self-addressed envelope, documents come back by USPS with no tracking.",
+  "walkin_time": "Walk-in, no appointment, processed while you wait: about 15 minutes per document (apostilles page) or 10-15 minutes per document (FAQ), longer when the line is busy. Monday to Friday 8:00 a.m. to 5:00 p.m., documents in by 4:30 p.m., at 421 NW 13th St., Suite 210, Oklahoma City.",
+  "payment": "By mail: certified cashier's check, money order or business check payable to \"Oklahoma Secretary of State\". In person: cash, cashier's check, money order, business check or credit card (4% convenience fee; the cardholder must show ID). Personal checks are not accepted, and checks and money orders must be completely filled out.",
+  "addresses": [
+   "Mail: Oklahoma Secretary of State, Attn: Certification Department, 421 NW 13th St., Suite 210, Oklahoma City, OK 73103",
+   "Walk-in: Oklahoma Secretary of State, 421 NW 13th St., Suite 210, Oklahoma City, OK 73103 (Apostille window in the lobby; Monday to Friday 8:00 a.m. to 5:00 p.m., documents in by 4:30 p.m.)"
+  ],
+  "phone": "(405) 521-4211 (Certification Department; listed for Authentications/Apostille on the Business Services Contact page)",
+  "what_to_send": [
+   "The original Oklahoma document signed, notarized or issued by an Oklahoma public official. Birth and death certificates must be a certified copy or original issued by the Oklahoma State Department of Health; marriage licenses, divorce decrees and other court-certified documents must be certified within the past year by the county court clerk",
+   "Diplomas, transcripts, powers of attorney, affidavits, unfiled business records (e.g. an operating agreement) and background checks (state or federal) must first be notarized by an Oklahoma notary public; the Secretary of State's office can't notarize",
+   "Records filed with the Secretary of State are issued as a new certified copy by the office when the Apostille/Authentication is issued",
+   "A cover letter (the office's Apostille/Authentication Service template or your own) listing the country, number of documents, your name, return address, email and phone number",
+   "Payment ($25 per Apostille, $20 per Authentication) by cashier's check, money order or business check",
+   "A complete English translation for any Authentication request on a document not already in English",
+   "Optional: a prepaid, self-addressed return envelope (otherwise returned by USPS without tracking)"
+  ],
+  "tips": [
+   "Can you bring in documents for someone else? Yes. The FAQ says you can bring another person's documents to the counter, and they don't have to be present.",
+   "Can Oklahoma apostille a birth certificate, notarization or court document from another state? No. The office only handles documents issued in Oklahoma. It turns away birth certificates, court-certified documents and documents notarized by another state's notary, and it can't apostille business records filed in another state or country. Contact the state that issued the document.",
+   "Oklahoma birth and death certificates come from the Oklahoma State Department of Health (Vital Records). Its lobbies don't take walk-ins. Online orders (through VitalChek) and phone orders at (405) 426-8880 take about two business days and can be picked up at Will Call in Oklahoma City, Tulsa or McAlester (12:00-4:45 p.m. weekdays, photo ID and order confirmation required). Mail orders take about 4-6 weeks. The Vital Records FAQ gives $20 for the first copy and $15 for each additional copy for online and phone orders. Marriage and divorce records come from the court clerk in the county of the event.",
+   "Background checks: the Secretary of State says state and federal background checks must be notarized by an Oklahoma notary before it can apostille them. FBI checks can also go to the U.S. Department of State for a federal apostille (see our FBI guide). These pages don't say which version a particular country accepts, so ask the receiving authority.",
+   "Apostille or Authentication? Check the Hague Conference status table: member countries get an Apostille ($25), all others an Authentication ($20). For example, Thailand joined the Convention but it doesn't take effect there until Feb 28, 2027.",
+   "Official sources differ or are silent on a few details: walk-in processing is \"approximately 15 minutes per document\" on the apostilles page but \"10-15 minutes per document\" in the FAQ. The apostilles page charges $10 per apostille for international adoption, and only the statute (28 O.S. \u00a7 111) caps that at $100 per child. The apostilles page and the FAQ link two different copies of the cover-letter template with the same fields. The Business Services Contact page lists a $25-per-document Same Day Service for documents presented in person, but it is described with business filings, and the apostille pages mention no expedite fee. No mail-to-foreign-address return rule, online submission or rule on remotely notarized documents is published. Call (405) 521-4211 to confirm."
+  ],
+  "sources": [
+   [
+    "Oklahoma Secretary of State: Apostilles and Authentications (fees, payment, 4% card fee, walk-in hours and processing, mail and walk-in address, eligible documents; last modified Sep 28, 2026)",
+    "https://oklahoma.gov/sos/businesses/business-services/apostilles.html"
+   ],
+   [
+    "Oklahoma Secretary of State: Business Services FAQs, Apostille/Authentication (no appointment, 10-15 minutes per document walk-in, 1-2 business days by mail, prepaid return envelope, other-state documents)",
+    "https://oklahoma.gov/sos/businesses/business-services/faqs.html#apostille"
+   ],
+   [
+    "Oklahoma Secretary of State: Apostille/Authentication Service cover letter template (PDF)",
+    "https://oklahoma.gov/content/dam/ok/en/sos/documents/businesses/forms/ApostileSignin.pdf"
+   ],
+   [
+    "Oklahoma Secretary of State: Business Services Contact (421 N.W. 13th, Suite 210; Authentications/Apostille (405) 521-4211; Same Day Service fee for in-person documents)",
+    "https://oklahoma.gov/sos/businesses/business-services/contact.html"
+   ],
+   [
+    "Oklahoma Statutes, 28 O.S. \u00a7 111 (OSCN): $25 per apostille, $10 for international adoption up to $100 per child",
+    "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=439200"
+   ],
+   [
+    "Oklahoma State Department of Health: Birth and Death Certificates (order options, Will Call pickup, turnaround, Vital Records contact, marriage/divorce records from county court clerk)",
+    "https://oklahoma.gov/health/services/birth-and-death-certificates.html"
+   ],
+   [
+    "Oklahoma State Department of Health: Vital Records FAQs ($20 first copy, $15 each additional copy)",
+    "https://oklahoma.gov/health/services/birth-and-death-certificates/faqs.html"
+   ],
+   [
+    "HCCH: Apostille Convention status table (Thailand entry into force)",
+    "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+   ]
+  ],
+  "summary": "Oklahoma apostilles come from the Secretary of State's Certification Department at 421 NW 13th St., Suite 210, Oklahoma City: $25 per document ($20 for an Authentication for non-Hague countries). Walk in Monday to Friday by 4:30 p.m. with no appointment (about 10-15 minutes per document), or mail it; the FAQ says mailed requests usually take 1-2 business days.",
+  "last_reviewed": "2026-12-16"
  }
 ]
