@@ -132,6 +132,10 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 117. "If I come into the office, can I bring in documents for another individual?" (official FAQ, Oklahoma Secretary of State Business Services FAQs; answer: yes, they do not have to be present; added 2026-12-16) — https://oklahoma.gov/sos/businesses/business-services/faqs.html#apostille
 118. "Can the Oklahoma Secretary of State issue an Apostille/Authentication for a Birth Certificate, Notary, or Court document issued by another state?" (official FAQ, Oklahoma Secretary of State Business Services FAQs; answer: no, contact the issuing state; added 2026-12-16) — https://oklahoma.gov/sos/businesses/business-services/faqs.html#apostille
 
+119. "Why did you keep my document?" (official FAQ, Iowa Secretary of State Apostilles and Certifications page; answer: SOS does not keep original documents, keeps a photocopy as reference, and issues the apostille on a separate sheet to attach to the original; added 2026-12-17) — https://sos.iowa.gov/notaries/apostilles-and-certifications
+120. "I asked for four certificates and only received one back - where are the rest?" (official FAQ, Iowa Secretary of State Apostilles and Certifications page; answer: you must provide the same number of copies of the document as certificates requested; added 2026-12-17) — https://sos.iowa.gov/notaries/apostilles-and-certifications
+121. "Can you certify my Federal Background Check?" (official FAQ, Iowa Secretary of State Apostilles and Certifications page; answer: no, Iowa only certifies Iowa notaries or elected officials; federal documents go to the U.S. Department of State; added 2026-12-17) — https://sos.iowa.gov/notaries/apostilles-and-certifications
+
 ## Mapping to pages
 - FAQ hub (/guides/apostille-faq/): 1–4, 7, 10, 13, 16–18, 20, 23, 26, 34, 36, 42, 43, 39
 - State pages: 1–3, 6, 12, 15, 28–32 (per state)
@@ -179,3 +183,4 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 - UAE country guide (/guides/apostille-for-uae/): 110, 111, 112, 113, 114 (FAQs), 35 (answered in body)
 - Alabama state page (/states/alabama/): the per-state set above, plus 115 (notarizing school documents) and 116 (sending the authenticated document to a third party), answered in tips
 - Oklahoma state page (/states/oklahoma/): the per-state set above, plus 117 (bringing in documents for another person) and 118 (documents from another state), answered in tips
+- Iowa state page (/states/iowa/): the per-state set above, plus 119 (photocopy vs original), 120 (multiple certificates), and 121 (federal background checks), answered in tips
