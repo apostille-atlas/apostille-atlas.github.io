@@ -139,6 +139,9 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 123. "Should I include a self-addressed, stamped envelope?" (official FAQ, Arkansas Secretary of State Apostille & Certification brochure, 2025; answer: not necessary unless you need express return by DHL, UPS or FedEx, which requires a pre-paid, pre-addressed air bill and envelope; added 2026-12-18) — https://www.sos.arkansas.gov/uploads/bcs/2025_Apostille_brochure-folds.pdf
 124. "I am sending multiple documents. Some are notarized and others are signed by an elected official. Should I send them separately to the proper divisions?" (official FAQ, Arkansas Secretary of State Apostille & Certification brochure, 2025; answer: no, either office may assist with the request; added 2026-12-18) — https://www.sos.arkansas.gov/uploads/bcs/2025_Apostille_brochure-folds.pdf
 
+125. "Are the certificates certified?" (official FAQ, Mississippi State Department of Health Vital Records page; answer: yes, certificates carry a raised seal and are long-form certified by MSDH Vital Records; short-form or abstract birth certificates are no longer issued; added 2026-12-19) — https://msdh.ms.gov/programs-services/public-health-services/vital-records
+126. "Can I get my birth or death certificate the same day when I apply in person?" (official FAQ, Mississippi State Department of Health Vital Records page; answer: birth certificates are issued the same day unless a search is required; death and marriage certificates are mailed within 7-10 business days; added 2026-12-19) — https://msdh.ms.gov/programs-services/public-health-services/vital-records
+
 ## Mapping to pages
 - FAQ hub (/guides/apostille-faq/): 1–4, 7, 10, 13, 16–18, 20, 23, 26, 34, 36, 42, 43, 39
 - State pages: 1–3, 6, 12, 15, 28–32 (per state)
@@ -188,3 +191,4 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 - Oklahoma state page (/states/oklahoma/): the per-state set above, plus 117 (bringing in documents for another person) and 118 (documents from another state), answered in tips
 - Iowa state page (/states/iowa/): the per-state set above, plus 119 (photocopy vs original), 120 (multiple certificates), and 121 (federal background checks), answered in tips
 - Arkansas state page (/states/arkansas/): the per-state set above, plus 86 (Arkansas death certificate apostille by mail), 122 (notarized photocopy of a birth certificate), 123 (self-addressed envelope), and 124 (mixing notarized and elected-official documents), answered in tips
+- Mississippi state page (/states/mississippi/): the per-state set above, plus 125 (long-form raised-seal certified vital records) and 126 (same-day in-person birth certificates vs 7-10 business days for death/marriage), answered in tips

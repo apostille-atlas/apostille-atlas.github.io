@@ -1944,5 +1944,74 @@
     ],
     "summary": "Arkansas apostilles come from the Arkansas Secretary of State's Business & Commercial Services Division at 1401 W. Capitol Avenue, Suite 250, Little Rock (the request form also lists a Fayetteville office), for $10 per document, or $5 per document for a Certification for non-Hague countries. You can submit by mail or in person, and the office says it strives to process all authentication requests within 24-48 hours of receipt, with no extra fee to expedite; it does not publish a same-day walk-in service.",
     "last_reviewed": "2026-12-18"
+  },
+  {
+    "slug": "mississippi",
+    "name": "Mississippi",
+    "abbr": "MS",
+    "authority": "Mississippi Secretary of State, Business Services Division (Notary Division)",
+    "fee": 5,
+    "fee_note": "$5.00 per document for an Apostille or Authentication. Pay by check or money order payable to Secretary of State. No expedited service or extra expedite fee is published.",
+    "mail": true,
+    "walk_in": true,
+    "mail_time": "Not published on the Mississippi Secretary of State's Apostilles & Authentications page or Form 11 request form. No expedited service is published; call the Notary Division at (601) 359-1615 for current turnaround times.",
+    "walkin_time": "The Secretary of State's office at 660 North Street, Jackson opened for walk-in customers on March 16, 2026 (replacing the permanently closed 125 S. Congress Street Capital Towers location), but the Apostilles & Authentications page does not publish apostille walk-in hours, appointment rules, per-visit limits, or whether same-day counter processing is offered. Call (601) 359-1615 before visiting.",
+    "payment": "Check or money order payable to Secretary of State. Credit cards and cash are not listed on the Apostilles & Authentications page or Form 11.",
+    "addresses": [
+      "Mail (USPS): Secretary of State, P.O. Box 136, Jackson, MS 39205-0136, Attention: Notary / Apostille / Authentication",
+      "FedEx, UPS, and walk-in location: Secretary of State, 660 North Street, Jackson, MS 39202, Attention: Notary/Apostille/Authentication (replaces the permanently closed Capital Towers office at 125 S. Congress Street; note that the Business Services & External Affairs page lists ZIP 39201 for 660 North Street while the Apostilles & Authentications page and relocation press releases list 39202)"
+    ],
+    "phone": "(601) 359-1615 (Notary Division for apostilles and document preparation); (601) 359-1633 (Business Services main line; fax 601-359-1607)",
+    "what_to_send": [
+      "A completed Request for Apostille / Certification (Form 11 Apostille, Rev. 10/08), typed or printed in ink, with your name, return mailing address, country where the document will be used, request type (Apostille or Authentication), and daytime telephone number",
+      "Original documents notarized by a Mississippi Notary Public or bearing the signature of a Mississippi public official",
+      "Payment: $5.00 per document by check or money order payable to Secretary of State",
+      "Only if you send by FedEx or UPS and want FedEx or UPS return: an additional prepaid, completed FedEx or UPS return envelope enclosed inside your shipment; otherwise documents are returned by regular mail"
+    ],
+    "tips": [
+      "Office relocated in March 2026: on March 16, 2026, the Mississippi Secretary of State opened its new walk-in office at 660 North Street, Jackson, MS 39202 and permanently closed the former Capital Towers location at 125 S. Congress Street. Use 660 North Street for FedEx, UPS, or walk-in visits, and P.O. Box 136, Jackson, MS 39205-0136 for regular U.S. mail.",
+      "Notaries cannot certify copies of official government documents: the Secretary of State explicitly warns that a notary who is not an employee of the issuing governmental agency may neither certify nor authenticate a copy of any official government document, including birth certificates, death certificates, driver's licenses, passports, Social Security cards, or any official security card.",
+      "Mississippi vital records (birth, death, and marriage certificates): obtain certified copies directly from the Mississippi State Department of Health (MSDH) Bureau of Vital Records (222 Marketridge Dr., Ridgeland, MS 39157; mail: P.O. Box 1700, Jackson, MS 39215-1700; phone 601-206-8200; open Monday-Friday 8:00 a.m.-4:00 p.m.). Certified birth, death, and marriage certificates cost $17 ($6 for additional copies of the same record ordered at the same time), carry a raised seal, and are long-form (MSDH no longer issues short-form or abstract birth certificates). Birth and death records date from November 1912 to present; marriage statistical records date from January 1, 1926 (except July 1, 1938-December 31, 1941, held only by the county Circuit Court Clerk).",
+      "Same-day vital records in person: MSDH says customers who apply in person at the Ridgeland office and pay the fee receive a certified birth certificate the same day unless a search is required, while death and marriage certificates are mailed within 7-10 business days. MSDH does not maintain divorce decrees; contact the Chancery Clerk in the county where the divorce was granted (MSDH offers a $17 five-year divorce index search to locate the county).",
+      "FedEx or UPS return rule: if you ship your documents via FedEx or UPS and want courier return, you must include a prepaid, completed FedEx or UPS return envelope inside the original package. Without one, the Secretary of State returns your documents by regular mail.",
+      "Refusal for improper purpose: under Mississippi Secretary of State Notary Rules (Part 5, Chapter 1, Rule 12.4), the Secretary of State may refuse certification if it has good reason to believe the certification is desired for an unlawful or improper purpose, and the Authentication Officer examines each document accordingly.",
+      "Official sources leave some details unpublished or inconsistent: neither the Apostilles & Authentications page nor Form 11 publishes a mail or walk-in processing time, an expedite option, apostille-counter walk-in hours or appointment rules, or credit card/cash payment options; and the Business Services & External Affairs page lists ZIP 39201 for 660 North Street while the Apostilles & Authentications page and March 2026 relocation notices list 39202. Call the Notary Division at (601) 359-1615 before visiting or sending time-sensitive documents."
+    ],
+    "sources": [
+      [
+        "Mississippi Secretary of State: Apostilles & Authentications ($5.00 per document, original documents, check or money order payable to Secretary of State, prohibited notarized copies of government records, 660 North Street physical/FedEx address, prepaid FedEx/UPS return envelope rule, Notary Division phone 601-359-1615)",
+        "https://www.sos.ms.gov/regulation-enforcement/notaries-apostilles/apostilles-authentications"
+      ],
+      [
+        "Mississippi Secretary of State: Request for Apostille / Certification, Form 11 Apostille Rev. 10/08 ($5.00 per copy, P.O. Box 136 Jackson MS 39205-0136 mailing address, required fields, 601-359-1615)",
+        "https://www.sos.ms.gov/sites/default/files/regulation-enforcement/Apostille_Certification_Request_form.pdf"
+      ],
+      [
+        "Mississippi Secretary of State: Notaries & Apostilles (Business Services Division issues apostilles under the Hague Convention)",
+        "https://www.sos.ms.gov/regulation-enforcement/notaries-apostilles"
+      ],
+      [
+        "Mississippi Secretary of State: New Secretary of State's Office Location: Now Open, March 16, 2026 (660 North Street, Jackson, MS 39202 open for walk-in customers; previous 125 S. Congress Street Capital Towers location permanently closed)",
+        "https://www.sos.ms.gov/news/new-secretary-states-office-location-now-open"
+      ],
+      [
+        "Mississippi Secretary of State: Business Services & External Affairs (Business Services phone 601-359-1633, fax 601-359-1607, P.O. Box 136 and 660 North Street listing)",
+        "https://www.sos.ms.gov/business-services-external-affairs"
+      ],
+      [
+        "Mississippi Secretary of State: Notary Rules, Part 5 Chapter 1, Rules 12.1-12.4 (Certificate of Authority, Hague Apostille form, refusal for unlawful or improper purpose)",
+        "https://www.sos.ms.gov/content/documents/reg_enf/Notary%20Rules%20-%20PDF.pdf"
+      ],
+      [
+        "Mississippi State Department of Health: Vital Records Q&A (222 Marketridge Dr., Ridgeland, hours M-F 8:00 a.m.-4:00 p.m., $17 certified birth/death/marriage certificates, $6 additional copies, raised-seal long-form certificates, same-day in-person birth certificate, 7-10 business days for death/marriage, divorce decrees via Chancery Clerk)",
+        "https://msdh.ms.gov/programs-services/public-health-services/vital-records"
+      ],
+      [
+        "Mississippi State Department of Health: Order Mississippi Birth Certificates ($17 fee, $6 additional copies, mail/in-person/phone/online options, P.O. Box 1700 Jackson MS 39215-1700, 601-206-8200)",
+        "https://msdh.ms.gov/programs-services/public-health-services/vital-records/birth-certificates"
+      ]
+    ],
+    "summary": "Mississippi apostilles and authentications come from the Mississippi Secretary of State's Business Services (Notary) Division for $5.00 per document, paid by check or money order payable to Secretary of State. Mail requests go to P.O. Box 136, Jackson, MS 39205-0136, while FedEx, UPS, and walk-in visits use the office at 660 North Street, Jackson, MS 39202; the Secretary of State does not publish mail or walk-in processing times or an expedite option.",
+    "last_reviewed": "2026-12-19"
   }
 ]

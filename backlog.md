@@ -64,7 +64,7 @@ Reordered 2026-10-26: pages for people likely to need a paid service (cost, turn
 - [x] state: Oklahoma (2026-12-16: /states/oklahoma/; OK Secretary of State Apostilles and Authentications page (last modified Sep 28, 2026), Business Services FAQs (Oct 26, 2026), cover-letter template PDF, Business Services Contact page, 28 O.S. § 111 on OSCN, OSDH Birth and Death Certificates + Vital Records FAQs, HCCH status table fetched today; $25 per Apostille, $20 per Authentication, $10 per adoption apostille (statute caps at $100 per child, not mentioned by SOS); walk-in no appointment Mon-Fri 8-5, documents by 4:30, ~15 min/doc (apostilles page) vs 10-15 min/doc (FAQ); mail 1-2 business days (FAQ); no personal checks, 4% card fee in person; court/marriage/divorce copies certified within past year; background checks (state or federal) must be notarized by an OK notary; Contact page $25 Same Day Service is in business-filing context, no apostille expedite published; two cover-letter PDFs with same fields; Q117-Q118 logged)
 - [x] state: Iowa [needs official data: Iowa Secretary of State or equivalent apostille office]
 - [x] state: Arkansas [needs official data: Arkansas Secretary of State or equivalent apostille office]
-- [ ] state: Mississippi [needs official data: Mississippi Secretary of State or equivalent apostille office]
+- [x] state: Mississippi [needs official data: Mississippi Secretary of State or equivalent apostille office]
 - [ ] state: Kansas [needs official data: Kansas Secretary of State or equivalent apostille office]
 - [ ] state: New Mexico [needs official data: New Mexico Secretary of State or equivalent apostille office]
 - [ ] state: Nebraska [needs official data: Nebraska Secretary of State or equivalent apostille office]
