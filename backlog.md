@@ -65,7 +65,7 @@ Reordered 2026-10-26: pages for people likely to need a paid service (cost, turn
 - [x] state: Iowa [needs official data: Iowa Secretary of State or equivalent apostille office]
 - [x] state: Arkansas [needs official data: Arkansas Secretary of State or equivalent apostille office]
 - [x] state: Mississippi [needs official data: Mississippi Secretary of State or equivalent apostille office]
-- [ ] state: Kansas [needs official data: Kansas Secretary of State or equivalent apostille office]
+- [x] state: Kansas [needs official data: Kansas Secretary of State or equivalent apostille office]
 - [ ] state: New Mexico [needs official data: New Mexico Secretary of State or equivalent apostille office]
 - [ ] state: Nebraska [needs official data: Nebraska Secretary of State or equivalent apostille office]
 - [ ] state: Idaho [needs official data: Idaho Secretary of State or equivalent apostille office]

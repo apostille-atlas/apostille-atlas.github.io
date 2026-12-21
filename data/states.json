@@ -2013,5 +2013,74 @@
     ],
     "summary": "Mississippi apostilles and authentications come from the Mississippi Secretary of State's Business Services (Notary) Division for $5.00 per document, paid by check or money order payable to Secretary of State. Mail requests go to P.O. Box 136, Jackson, MS 39205-0136, while FedEx, UPS, and walk-in visits use the office at 660 North Street, Jackson, MS 39202; the Secretary of State does not publish mail or walk-in processing times or an expedite option.",
     "last_reviewed": "2026-12-19"
+  },
+  {
+    "slug": "kansas",
+    "name": "Kansas",
+    "abbr": "KS",
+    "authority": "Kansas Secretary of State",
+    "fee": 10,
+    "fee_note": "$10.00 per document for an Apostille or Authentication (the Kansas Secretary of State increased the processing fee to $10 per document effective March 2, 2026; K.S.A. 53-401 still prints an older $5 statutory text, while the Secretary of State's current Apostilles & Authentications page and Form DC Rev. 6/17/26 require $10.00 per document). Pay by check, money order, or credit card; do not send cash. No expedite fee is published.",
+    "mail": true,
+    "walk_in": true,
+    "mail_time": "Form DC (Rev. 6/17/26) states certification requests are generally processed within 3–5 business days from the date they are received in the office, plus mail or FedEx return transit time. No expedited processing tier is published.",
+    "walkin_time": "Documents may be delivered in person to the Docking State Office Building, 915 SW Harrison Street, Topeka, Monday through Friday, 8:00 a.m. to 5:00 p.m. (excluding state holidays). Neither the Apostilles & Authentications page nor Form DC publishes whether same-day counter processing is offered (Form DC states requests are generally processed within 3–5 business days of receipt); call (785) 296-4564 before visiting if you need same-day turnaround.",
+    "payment": "Check or money order payable to the Kansas Secretary of State, or credit card (Card Number, Expiration Date, and CVV in Section 5 of Form DC). Do not send cash.",
+    "addresses": [
+      "Mail or in-person delivery: Kansas Secretary of State, Docking State Office Building, 915 SW Harrison Street, Topeka, KS 66612 (southwest corner of the Capitol square; metered visitor parking in front and free two-hour parking half a block east on Kansas Avenue)"
+    ],
+    "phone": "(785) 296-4564 (Business Services / Apostilles); (785) 296-4575 (Main Office); email kssos@ks.gov",
+    "what_to_send": [
+      "Completed Form DC (Request for Document Certification — Apostille/Authentication, Rev. 6/17/26; a Spanish version is also published), including requestor contact info, return address, destination foreign country, total number of documents, and for court documents the printed name of the court official in Section 2",
+      "The original document or a certified copy issued by the relevant Kansas public office or notarized by a Kansas notary",
+      "Payment of $10.00 per document by check or money order payable to the Kansas Secretary of State, or credit card details in Section 5 of Form DC (do not send cash)",
+      "Return shipping instructions (Section 6 of Form DC): the web page notes documents are returned by U.S. mail by default, while Form DC offers Option 1 (enclose a self-addressed prepaid envelope or a domestic/international shipping label) or Option 2 (FedEx Standard Overnight or FedEx 2Day to a U.S. physical address only, billed to your credit card or FedEx account number in Section 7; international shipping is not allowed for Option 2)"
+    ],
+    "tips": [
+      "Fee increased to $10 per document on March 2, 2026: older guides and K.S.A. 53-401 still print $5 or $7.50, but the Kansas Secretary of State's Apostilles & Authentications page and Form DC (Rev. 6/17/26) require $10.00 per document. Do not send cash.",
+      "Current address is the Docking State Office Building (915 SW Harrison Street): older Kansas materials and third-party sites still list Memorial Hall (120 SW 10th Ave). Send all mail and in-person deliveries to Kansas Secretary of State, Docking State Office Building, 915 SW Harrison Street, Topeka, KS 66612.",
+      "Form DC section-number discrepancy: the Secretary of State's web page says to enter credit card details in Section 4 and FedEx return instructions in Section 6, whereas current Form DC (Rev. 6/17/26) puts payment in Section 5, return-method choice in Section 6, and FedEx service/account details in Section 7. Follow the numbered labels printed on Form DC.",
+      "FedEx Option 2 is limited to U.S. physical addresses: Form DC explicitly states international shipping is not allowed for Option 2 (FedEx billed to your credit card or FedEx account). For international return shipping, choose Option 1 and enclose your own prepaid international shipping label.",
+      "Court judgments require the official's signature on file and printed name: for Kansas court judgments, the court official's signature must already be on file with the Kansas Secretary of State, and you must write the printed name of the court official (e.g., trial court clerk or deputy clerk) in Section 2 of Form DC.",
+      "Foreign-language documents and school diplomas: Kansas accepts documents written in a foreign language as long as the Kansas notarization is in English. Diplomas and transcripts from Kansas schools may require notarization by a Kansas notary, and the Kansas Notary Handbook warns that the Secretary of State cannot issue an apostille or authentication for a document with an incorrect or incomplete notarial certificate.",
+      "Vital records must come from KDHE, not a notary: the Kansas Notary Handbook states that public records (birth, marriage, death, and divorce certificates) must be certified by the issuing public office or agency and that a notary may be sanctioned for providing a certified copy of a document bearing a no-copy warning. Order certified copies from the KDHE Office of Vital Statistics (1000 SW Jackson, Suite 120, Topeka, KS 66612-2221; 785-296-1400; KDHE announces an office move in early 2027 — check its site before visiting): $20 per certified copy by walk-in (M–F 9 a.m.–4 p.m., about 15–20 minutes) or regular/priority mail (7–10 business days), $20 plus $5 via the IKan mobile app (will-call or mail), or $20 plus $15 expedited fee via VitalChek online or phone (877-305-8315, 3–5 business days).",
+      "No federal re-certification for Hague countries: the Kansas Secretary of State notes that a Kansas state-issued document with a Kansas apostille does not require additional certification by the U.S. Department of State or legalization by a U.S. embassy or consulate for Hague Convention countries, and the U.S. Department of State will not apostille state-issued documents."
+    ],
+    "sources": [
+      [
+        "Kansas Secretary of State: Apostilles & Authentications ($10.00 fee as of March 2, 2026, eligible documents, foreign-language notarization rule, court official signature/name rule, Docking State Office Building address, U.S. mail and FedEx return, no cash, 785-296-4564)",
+        "https://sos.ks.gov/general-services/apostilles-authentications.html"
+      ],
+      [
+        "Kansas Secretary of State: Form DC, Request for Document Certification (Apostille/Authentication), Rev. 6/17/26 ($10.00 per document, 3-5 business days general processing time, check/money order/credit card payment, Option 1 prepaid envelope/label vs Option 2 FedEx U.S.-only return)",
+        "https://sos.ks.gov/forms/administration/DC.pdf"
+      ],
+      [
+        "Kansas Secretary of State: Contact Us (Docking State Office Building, 915 SW Harrison Street, Topeka, KS 66612; Monday-Friday 8:00 a.m.-5:00 p.m. excluding state holidays; visitor parking; Main Office 785-296-4575, Business Services 785-296-4564)",
+        "https://sos.ks.gov/about/contact-us.html"
+      ],
+      [
+        "Kansas Secretary of State: Kansas Notary Handbook, pp. 21-22 (Apostilles and Authentications section, complete notarial certificate requirement, prohibition on notaries certifying copies of public/vital records)",
+        "https://www.sos.ks.gov/general-services/notary_public/NotaryHandbook.pdf"
+      ],
+      [
+        "Kansas Statutes Annotated K.S.A. 53-401 (Hague Convention certification authority; retains older $5 statutory text superseded by the Secretary of State's March 2, 2026 $10 fee)",
+        "https://kslegislature.gov/b2025_26/laws/053_000_0000_chapter/053_004_0000_article/053_004_0001_section/053_004_0001_k/"
+      ],
+      [
+        "Kansas Department of Health and Environment (KDHE): Office of Vital Statistics (Kansas vital records only, early 2027 office relocation notice)",
+        "https://www.kdhe.ks.gov/1165/Office-of-Vital-Statistics/"
+      ],
+      [
+        "Kansas Department of Health and Environment (KDHE): Birth Certificate ($20 per certified copy; walk-in M-F 9 a.m.-4 p.m. 15-20 min; mail 7-10 business days; IKan app +$5; VitalChek/phone 877-305-8315 +$15 expedited 3-5 business days)",
+        "https://www.kdhe.ks.gov/1186/Birth-Certificate"
+      ],
+      [
+        "Kansas Department of Health and Environment (KDHE): Certificates (Office of Vital Statistics physical address 1000 SW Jackson Suite 120, Topeka, KS 66612-2221; phone 785-296-1400; walk-in hours 9 a.m.-4 p.m., phone hours 8 a.m.-5 p.m.)",
+        "https://www.kdhe.ks.gov/1666/Certificates"
+      ]
+    ],
+    "summary": "Kansas apostilles and authentications come from the Kansas Secretary of State at the Docking State Office Building (915 SW Harrison Street, Topeka, KS 66612) for $10.00 per document (effective March 2, 2026), paid by check, money order, or credit card. Form DC states certification requests are generally processed within 3–5 business days of receipt, with no expedite tier or same-day walk-in turnaround published.",
+    "last_reviewed": "2026-12-20"
   }
 ]
