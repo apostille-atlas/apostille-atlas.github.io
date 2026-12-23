@@ -91,15 +91,15 @@
     "mail": true,
     "walk_in": true,
     "mail_time": "Up to two weeks from the day of receipt, per the official page; actual times vary with volume.",
-    "walkin_time": "Same-day service, max 10 documents. Walk-in Monday and Friday only; appointment required Tuesday–Thursday. Drop box for more than 10 documents: about 72 hours.",
+    "walkin_time": "Same-day service, max 10 documents. Walk-in Monday and Friday only; appointment required Tuesday\u2013Thursday. Drop box for more than 10 documents: about 72 hours.",
     "payment": "Mail: check or money order drawn on a U.S. bank and payable to the Office of the Texas Secretary of State, or a funded SOS Client Account. In person: check, money order, credit/debit card, or cash (exact change only).",
     "addresses": [
       "Mail: The Office of the Texas Secretary of State, Authentications Unit, P.O. Box 13550, Austin, TX 78711-3550",
-      "In person: Authentications Unit, 400 West 15th Street, Austin, TX 78701 (8:00am–5:00pm, Mon–Fri)"
+      "In person: Authentications Unit, 400 West 15th Street, Austin, TX 78701 (8:00am\u20135:00pm, Mon\u2013Fri)"
     ],
     "phone": "(512) 463-5705",
     "what_to_send": [
-      "Completed Form 2102 – Request for Universal Apostille",
+      "Completed Form 2102 \u2013 Request for Universal Apostille",
       "The original Texas-notarized document or certified copy of the public record",
       "Payment ($15 per document)",
       "A prepaid, pre-addressed return envelope or printed carrier label (no 'Bill Sender' or handwritten air bills)"
@@ -225,7 +225,7 @@
     "mail": true,
     "walk_in": true,
     "mail_time": "5 to 7 business days after receipt (not including mailing time).",
-    "walkin_time": "Processed while you wait; walk-ins 8 a.m.–4:30 p.m. Mon–Fri. The office asks you to arrive by 4 p.m., and notes the public entrance to the North Office Building closes at 3 p.m.",
+    "walkin_time": "Processed while you wait; walk-ins 8 a.m.\u20134:30 p.m. Mon\u2013Fri. The office asks you to arrive by 4 p.m., and notes the public entrance to the North Office Building closes at 3 p.m.",
     "payment": "Personal check, money order or cashier's check payable to 'Commonwealth of Pennsylvania' (U.S. institution, or U.S. dollars with routing number). No cash by mail.",
     "addresses": [
       "North Office Building, 401 North Street, Room 201, Harrisburg, PA 17120"
@@ -302,7 +302,7 @@
     "mail": true,
     "walk_in": true,
     "mail_time": "Normally one to two business days.",
-    "walkin_time": "Typically under twenty minutes; 9:00 a.m.–4:00 p.m. Mon–Fri, no appointment.",
+    "walkin_time": "Typically under twenty minutes; 9:00 a.m.\u20134:00 p.m. Mon\u2013Fri, no appointment.",
     "payment": "By mail: check or money order payable to GSCCCA, or credit card through the GSCCCA Credit Card Pre-Payment Voucher System. Walk-in: cash, check, money order or credit card.",
     "addresses": [
       "GSCCCA, Attn: Notary Division, 1875 Century Blvd., Ste. 100, Atlanta, GA 30345"
@@ -375,7 +375,7 @@
     "fee_note": "$3 per document. In-person expedite fee: $25 (limit 6 documents). Documents going to Puerto Rico or a U.S. territory need an $18 notarial capacity certificate.",
     "mail": true,
     "walk_in": true,
-    "mail_time": "10–20 business days by mail.",
+    "mail_time": "10\u201320 business days by mail.",
     "walkin_time": "In person (walk-in) with the $25 expedite fee, limit 6 documents. Effective November 2, 2026, Phoenix Business Services is by appointment only (book online); in-person service will no longer be at the 1700 W. Washington St. Executive Tower, and the appointment location is given when you book. Tucson office: 400 West Congress, Suite 221.",
     "payment": "Check or money order payable to \"Arizona Secretary of State.\" Do not send cash by mail.",
     "addresses": [
@@ -880,7 +880,7 @@
     "fee_note": "$2.00 per apostille authentication (nonrefundable). No fee for birth and death certificates, adoption documents, and student transcripts and diplomas; the request form (State Form 56720) also exempts documents prepared by the Secretary of State and words the first item as Indiana birth and death certificates.",
     "mail": true,
     "walk_in": true,
-    "mail_time": "Mailed requests are processed daily; the office's FAQ says processing normally takes 1–2 business days from the date of receipt, plus return shipping. The office cannot provide expedited shipping, so include a prepaid expedited return label if the documents are time-sensitive.",
+    "mail_time": "Mailed requests are processed daily; the office's FAQ says processing normally takes 1\u20132 business days from the date of receipt, plus return shipping. The office cannot provide expedited shipping, so include a prepaid expedited return label if the documents are time-sensitive.",
     "walkin_time": "Walk-ins are accepted at 302 W. Washington Street, Room E-018, Indianapolis, Monday to Friday 8:00 a.m. to 4:30 p.m.: without an appointment the office processes up to 5 documents while you wait; with an appointment (priority service, booked online) up to 10. Larger requests need a self-addressed, stamped envelope: documents received by noon are mailed the next business day, after noon within two business days.",
     "payment": "Mail: check or money order payable to \"Secretary of State\". In person: credit card, debit card, check or money order, paid on arrival.",
     "addresses": [
@@ -918,7 +918,7 @@
         "https://www.in.gov/sos/business/contact-us/"
       ]
     ],
-    "summary": "Indiana apostilles come from the Secretary of State's Business Services Division, Room E-018, 302 W. Washington Street, Indianapolis, for $2 per document (birth and death certificates, adoption documents and transcripts/diplomas are free). Mail requests normally take 1–2 business days from receipt, and walk-ins get up to 5 documents done while they wait (10 with an appointment).",
+    "summary": "Indiana apostilles come from the Secretary of State's Business Services Division, Room E-018, 302 W. Washington Street, Indianapolis, for $2 per document (birth and death certificates, adoption documents and transcripts/diplomas are free). Mail requests normally take 1\u20132 business days from receipt, and walk-ins get up to 5 documents done while they wait (10 with an appointment).",
     "last_reviewed": "2026-11-21"
   },
   {
@@ -965,7 +965,7 @@
         "https://www.sos.mo.gov/Business/Notary/notary/contact"
       ],
       [
-        "Missouri Secretary of State: Missouri Notary Handbook (PDF; Document Certification Information, pp. 87–89)",
+        "Missouri Secretary of State: Missouri Notary Handbook (PDF; Document Certification Information, pp. 87\u201389)",
         "https://www.sos.mo.gov/CMSImages/Business/Notary/NotaryHandbook.pdf"
       ],
       [
@@ -1283,7 +1283,7 @@
     "abbr": "CT",
     "authority": "Connecticut Secretary of the State, Authentications and Apostilles",
     "fee": 40,
-    "fee_note": "$40 per document, or $15 per document when it is for the adoption of a child (Connecticut General Statutes §3-99a, confirmed by Public Act 26-81 for both apostilles and authentications). Expedited service adds $50 (the statute's expedite fee; the Secretary's 2022 order form lists expedited as $90 per document, i.e. $40 + $50). Adoption documents can't be expedited, and a rejected document forfeits the expedite fee (order forms). Under Public Act 26-81 an e-Apostille costs the same as a paper one. The Secretary's current apostille page doesn't list fees; the amounts above come from the statute, the Legislature's summary of PA 26-81 and the Secretary's order forms, which can no longer be used to order.",
+    "fee_note": "$40 per document, or $15 per document when it is for the adoption of a child (Connecticut General Statutes \u00a73-99a, confirmed by Public Act 26-81 for both apostilles and authentications). Expedited service adds $50 (the statute's expedite fee; the Secretary's 2022 order form lists expedited as $90 per document, i.e. $40 + $50). Adoption documents can't be expedited, and a rejected document forfeits the expedite fee (order forms). Under Public Act 26-81 an e-Apostille costs the same as a paper one. The Secretary's current apostille page doesn't list fees; the amounts above come from the statute, the Legislature's summary of PA 26-81 and the Secretary's order forms, which can no longer be used to order.",
     "mail": true,
     "walk_in": true,
     "mail_time": "Regular orders are processed within 5-7 business days of the Authentications and Apostilles unit receiving the documents; expedited orders and e-Apostilles within 24 hours of receipt (the page's FAQ says an e-Apostille is processed within 1 business day of a complete application). Mailing time is extra; the office calls USPS the slower method and FedEx, UPS or DHL the preferred one. Every order must first be placed online at sots.service.ct.gov/apostille (paper order forms are not accepted).",
@@ -1312,7 +1312,7 @@
     ],
     "sources": [
       [
-        "Connecticut General Assembly: General Statutes Chapter 33, §3-99a (fees: $40 per document, $15 adoption, $50 expedite)",
+        "Connecticut General Assembly: General Statutes Chapter 33, \u00a73-99a (fees: $40 per document, $15 adoption, $50 expedite)",
         "https://www.cga.ct.gov/current/pub/chap_033.htm"
       ],
       [
@@ -1349,7 +1349,7 @@
     "abbr": "SC",
     "authority": "South Carolina Secretary of State's Office, Authentications",
     "fee": 5,
-    "fee_note": "$5.00 per document, not per page (Secretary of State's Apostilles page and the Authentication Cover Letter revised July 2026). The same office issues apostilles (Hague countries) and authentication certificates (non-Hague countries); the official pages list one $5 fee and don't publish an expedite option or fee. State law (S.C. Code §26-1-220) only says the Secretary may charge \"a reasonable fee\"; the amount comes from the office's own page and form.",
+    "fee_note": "$5.00 per document, not per page (Secretary of State's Apostilles page and the Authentication Cover Letter revised July 2026). The same office issues apostilles (Hague countries) and authentication certificates (non-Hague countries); the official pages list one $5 fee and don't publish an expedite option or fee. State law (S.C. Code \u00a726-1-220) only says the Secretary may charge \"a reasonable fee\"; the amount comes from the office's own page and form.",
     "mail": true,
     "walk_in": true,
     "mail_time": "Not published: neither the Secretary of State's Apostilles page nor the July 2026 cover letter gives a processing time for mailed requests. Send the documents by mail, UPS or FedEx to the Authentications office at 1205 Pendleton Street, Suite 525, Columbia, with a self-addressed, postage-paid return envelope; mailing time both ways is extra. Call 803-734-2512 to ask about current timing.",
@@ -1407,7 +1407,7 @@
         "https://dph.sc.gov/public/vital-records"
       ],
       [
-        "South Carolina Code of Laws, Title 26 Chapter 1 (§§26-1-200 to 26-1-230: certificate of authority, Apostille, fee, refusal grounds)",
+        "South Carolina Code of Laws, Title 26 Chapter 1 (\u00a7\u00a726-1-200 to 26-1-230: certificate of authority, Apostille, fee, refusal grounds)",
         "https://www.scstatehouse.gov/code/t26c001.php"
       ],
       [
@@ -1587,7 +1587,7 @@
     "abbr": "DC",
     "authority": "Office of the Secretary of the District of Columbia, Office of Notary Commissions and Authentications (ONCA)",
     "fee": 15,
-    "fee_note": "$15 per document authenticated, the same at the Mail In and Walk In Service Centers, whether the certificate is an apostille (Hague countries), a Department Head Certificate or a Foreign Certificate (non-Hague countries). 17 DCMR § 2432.3 sets the fee at $15.00 per certificate. No expedite fee or expedited mail service is published; same-day service is the walk-in counter. ONCA does not accept cash.",
+    "fee_note": "$15 per document authenticated, the same at the Mail In and Walk In Service Centers, whether the certificate is an apostille (Hague countries), a Department Head Certificate or a Foreign Certificate (non-Hague countries). 17 DCMR \u00a7 2432.3 sets the fee at $15.00 per certificate. No expedite fee or expedited mail service is published; same-day service is the walk-in counter. ONCA does not accept cash.",
     "mail": true,
     "walk_in": true,
     "mail_time": "Mail In Service Center requests are reviewed, assigned and returned to the mail within five (5) business days from receipt of a completed request (the Notary and Authentication Services page says \"typically in five (5) business days or less\"). Mailing time both ways is extra. An older mail-in request form still posted on the Office of the Secretary site says requests are generally answered in 2 to 3 business days; the current pages and the FY26 Mail In guide say five business days.",
@@ -1640,7 +1640,7 @@
         "https://os.dc.gov/service/notary-and-authentication-services"
       ],
       [
-        "17 DCMR § 2432, Certification (Authentications) of Notaries Public and Certification of Records ($15.00 per certificate; effective 11/3/2023), DC Register",
+        "17 DCMR \u00a7 2432, Certification (Authentications) of Notaries Public and Certification of Records ($15.00 per certificate; effective 11/3/2023), DC Register",
         "https://www.dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=17-2432"
       ],
       [
@@ -1767,7 +1767,7 @@
       "Oklahoma birth and death certificates come from the Oklahoma State Department of Health (Vital Records). Its lobbies don't take walk-ins. Online orders (through VitalChek) and phone orders at (405) 426-8880 take about two business days and can be picked up at Will Call in Oklahoma City, Tulsa or McAlester (12:00-4:45 p.m. weekdays, photo ID and order confirmation required). Mail orders take about 4-6 weeks. The Vital Records FAQ gives $20 for the first copy and $15 for each additional copy for online and phone orders. Marriage and divorce records come from the court clerk in the county of the event.",
       "Background checks: the Secretary of State says state and federal background checks must be notarized by an Oklahoma notary before it can apostille them. FBI checks can also go to the U.S. Department of State for a federal apostille (see our FBI guide). These pages don't say which version a particular country accepts, so ask the receiving authority.",
       "Apostille or Authentication? Check the Hague Conference status table: member countries get an Apostille ($25), all others an Authentication ($20). For example, Thailand joined the Convention but it doesn't take effect there until Feb 28, 2027.",
-      "Official sources differ or are silent on a few details: walk-in processing is \"approximately 15 minutes per document\" on the apostilles page but \"10-15 minutes per document\" in the FAQ. The apostilles page charges $10 per apostille for international adoption, and only the statute (28 O.S. § 111) caps that at $100 per child. The apostilles page and the FAQ link two different copies of the cover-letter template with the same fields. The Business Services Contact page lists a $25-per-document Same Day Service for documents presented in person, but it is described with business filings, and the apostille pages mention no expedite fee. No mail-to-foreign-address return rule, online submission or rule on remotely notarized documents is published. Call (405) 521-4211 to confirm."
+      "Official sources differ or are silent on a few details: walk-in processing is \"approximately 15 minutes per document\" on the apostilles page but \"10-15 minutes per document\" in the FAQ. The apostilles page charges $10 per apostille for international adoption, and only the statute (28 O.S. \u00a7 111) caps that at $100 per child. The apostilles page and the FAQ link two different copies of the cover-letter template with the same fields. The Business Services Contact page lists a $25-per-document Same Day Service for documents presented in person, but it is described with business filings, and the apostille pages mention no expedite fee. No mail-to-foreign-address return rule, online submission or rule on remotely notarized documents is published. Call (405) 521-4211 to confirm."
     ],
     "sources": [
       [
@@ -1787,7 +1787,7 @@
         "https://oklahoma.gov/sos/businesses/business-services/contact.html"
       ],
       [
-        "Oklahoma Statutes, 28 O.S. § 111 (OSCN): $25 per apostille, $10 for international adoption up to $100 per child",
+        "Oklahoma Statutes, 28 O.S. \u00a7 111 (OSCN): $25 per apostille, $10 for international adoption up to $100 per child",
         "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=439200"
       ],
       [
@@ -1834,7 +1834,7 @@
       "Should you mail your original document or a photocopy? The Iowa Secretary of State strongly recommends mailing a photocopy and keeping the original at home so a lost shipment is easier to replace. The office keeps a photocopy as its reference and mails back a separate certificate sheet, which you attach to the original document itself (not to a scanned copy).",
       "Requesting multiple certificates: you must include the same number of document copies as the number of certificates you request. The office will not issue multiple certificates for a single copy.",
       "Can Iowa certify a federal background check or out-of-state document? No. The Iowa Secretary of State only certifies documents signed by an Iowa notary public or Iowa elected official. Federal documents (such as FBI background checks) go to the U.S. Department of State in Washington, D.C., and documents from another state go to that state's secretary of state.",
-      "Single Certificate format (since 2025): Iowa issues one certificate format for both Hague and non-Hague countries, with a bottom indicator clarifying its use for non-Hague destinations. Because of the added language, it is no longer printed on gold seal paper, and Iowa SOS does not stamp the underlying document itself — the certificate is a separate sheet dated on the day Iowa SOS issues it. A receiving country can call (515) 281-5204 to verify the certification number.",
+      "Single Certificate format (since 2025): Iowa issues one certificate format for both Hague and non-Hague countries, with a bottom indicator clarifying its use for non-Hague destinations. Because of the added language, it is no longer printed on gold seal paper, and Iowa SOS does not stamp the underlying document itself \u2014 the certificate is a separate sheet dated on the day Iowa SOS issues it. A receiving country can call (515) 281-5204 to verify the certification number.",
       "Iowa vital records and notary copy certification: certified copies of Iowa birth, death, and marriage records (from July 1, 1880 onward) cost $20 per copy from the Iowa Department of Health and Human Services Bureau of Health Statistics, located on the same floor of the same building (Lucas State Office Building, 1st Floor, 321 E. 12th Street, Des Moines, IA 50319-0075). Walk-in vital records hours are Monday to Friday, 7:00 a.m. to 4:30 p.m., with requests received by 2:00 p.m. processed in 2 hours; mail requests take 4-6 weeks (notarized Form 470-5451 plus photo ID copy); VitalChek handles online and phone orders ((866) 809-0290, vendor fee starting at $14 online or $9 by phone; Des Moines Will Call requires an Iowa address). County recorders also issue certified copies ($20). The Iowa Notary Handbook tells Iowa notaries to avoid certifying copies of public records such as birth/death certificates, court records, and deeds, while private documents like diplomas, passports, and business records may be copy-certified by an Iowa notary.",
       "Official sources leave a few details unpublished or slightly inconsistent: neither mail nor Fast Track Filing upload turnaround times are listed; no walk-in appointment rule, per-visit document limit, or in-person cash/money-order policy is stated; Business Services general hours are 8:00 a.m. to 4:30 p.m. while walk-in apostille orders stop at 3:30 p.m.; and the Contact Us page's clickable phone link shows (515-242-5204) next to the displayed number (515) 281-5204 (both the apostilles page and request form list (515) 281-5204). Call (515) 281-5204 to confirm before traveling."
     ],
@@ -1860,7 +1860,7 @@
         "https://sos.iowa.gov/sites/default/files/2025-03/notaryhandbook.pdf"
       ],
       [
-        "Iowa Code § 9B.21B: Fees — certification (notary commission certification fee of $5)",
+        "Iowa Code \u00a7 9B.21B: Fees \u2014 certification (notary commission certification fee of $5)",
         "https://www.legis.iowa.gov/docs/code/9B.21B.pdf"
       ],
       [
@@ -2029,15 +2029,15 @@
     "fee_note": "$10.00 per document for an Apostille or Authentication (the Kansas Secretary of State increased the processing fee to $10 per document effective March 2, 2026; K.S.A. 53-401 still prints an older $5 statutory text, while the Secretary of State's current Apostilles & Authentications page and Form DC Rev. 6/17/26 require $10.00 per document). Pay by check, money order, or credit card; do not send cash. No expedite fee is published.",
     "mail": true,
     "walk_in": true,
-    "mail_time": "Form DC (Rev. 6/17/26) states certification requests are generally processed within 3–5 business days from the date they are received in the office, plus mail or FedEx return transit time. No expedited processing tier is published.",
-    "walkin_time": "Documents may be delivered in person to the Docking State Office Building, 915 SW Harrison Street, Topeka, Monday through Friday, 8:00 a.m. to 5:00 p.m. (excluding state holidays). Neither the Apostilles & Authentications page nor Form DC publishes whether same-day counter processing is offered (Form DC states requests are generally processed within 3–5 business days of receipt); call (785) 296-4564 before visiting if you need same-day turnaround.",
+    "mail_time": "Form DC (Rev. 6/17/26) states certification requests are generally processed within 3\u20135 business days from the date they are received in the office, plus mail or FedEx return transit time. No expedited processing tier is published.",
+    "walkin_time": "Documents may be delivered in person to the Docking State Office Building, 915 SW Harrison Street, Topeka, Monday through Friday, 8:00 a.m. to 5:00 p.m. (excluding state holidays). Neither the Apostilles & Authentications page nor Form DC publishes whether same-day counter processing is offered (Form DC states requests are generally processed within 3\u20135 business days of receipt); call (785) 296-4564 before visiting if you need same-day turnaround.",
     "payment": "Check or money order payable to the Kansas Secretary of State, or credit card (Card Number, Expiration Date, and CVV in Section 5 of Form DC). Do not send cash.",
     "addresses": [
       "Mail or in-person delivery: Kansas Secretary of State, Docking State Office Building, 915 SW Harrison Street, Topeka, KS 66612 (southwest corner of the Capitol square; metered visitor parking in front and free two-hour parking half a block east on Kansas Avenue)"
     ],
     "phone": "(785) 296-4564 (Business Services / Apostilles); (785) 296-4575 (Main Office); email kssos@ks.gov",
     "what_to_send": [
-      "Completed Form DC (Request for Document Certification — Apostille/Authentication, Rev. 6/17/26; a Spanish version is also published), including requestor contact info, return address, destination foreign country, total number of documents, and for court documents the printed name of the court official in Section 2",
+      "Completed Form DC (Request for Document Certification \u2014 Apostille/Authentication, Rev. 6/17/26; a Spanish version is also published), including requestor contact info, return address, destination foreign country, total number of documents, and for court documents the printed name of the court official in Section 2",
       "The original document or a certified copy issued by the relevant Kansas public office or notarized by a Kansas notary",
       "Payment of $10.00 per document by check or money order payable to the Kansas Secretary of State, or credit card details in Section 5 of Form DC (do not send cash)",
       "Return shipping instructions (Section 6 of Form DC): the web page notes documents are returned by U.S. mail by default, while Form DC offers Option 1 (enclose a self-addressed prepaid envelope or a domestic/international shipping label) or Option 2 (FedEx Standard Overnight or FedEx 2Day to a U.S. physical address only, billed to your credit card or FedEx account number in Section 7; international shipping is not allowed for Option 2)"
@@ -2049,7 +2049,7 @@
       "FedEx Option 2 is limited to U.S. physical addresses: Form DC explicitly states international shipping is not allowed for Option 2 (FedEx billed to your credit card or FedEx account). For international return shipping, choose Option 1 and enclose your own prepaid international shipping label.",
       "Court judgments require the official's signature on file and printed name: for Kansas court judgments, the court official's signature must already be on file with the Kansas Secretary of State, and you must write the printed name of the court official (e.g., trial court clerk or deputy clerk) in Section 2 of Form DC.",
       "Foreign-language documents and school diplomas: Kansas accepts documents written in a foreign language as long as the Kansas notarization is in English. Diplomas and transcripts from Kansas schools may require notarization by a Kansas notary, and the Kansas Notary Handbook warns that the Secretary of State cannot issue an apostille or authentication for a document with an incorrect or incomplete notarial certificate.",
-      "Vital records must come from KDHE, not a notary: the Kansas Notary Handbook states that public records (birth, marriage, death, and divorce certificates) must be certified by the issuing public office or agency and that a notary may be sanctioned for providing a certified copy of a document bearing a no-copy warning. Order certified copies from the KDHE Office of Vital Statistics (1000 SW Jackson, Suite 120, Topeka, KS 66612-2221; 785-296-1400; KDHE announces an office move in early 2027 — check its site before visiting): $20 per certified copy by walk-in (M–F 9 a.m.–4 p.m., about 15–20 minutes) or regular/priority mail (7–10 business days), $20 plus $5 via the IKan mobile app (will-call or mail), or $20 plus $15 expedited fee via VitalChek online or phone (877-305-8315, 3–5 business days).",
+      "Vital records must come from KDHE, not a notary: the Kansas Notary Handbook states that public records (birth, marriage, death, and divorce certificates) must be certified by the issuing public office or agency and that a notary may be sanctioned for providing a certified copy of a document bearing a no-copy warning. Order certified copies from the KDHE Office of Vital Statistics (1000 SW Jackson, Suite 120, Topeka, KS 66612-2221; 785-296-1400; KDHE announces an office move in early 2027 \u2014 check its site before visiting): $20 per certified copy by walk-in (M\u2013F 9 a.m.\u20134 p.m., about 15\u201320 minutes) or regular/priority mail (7\u201310 business days), $20 plus $5 via the IKan mobile app (will-call or mail), or $20 plus $15 expedited fee via VitalChek online or phone (877-305-8315, 3\u20135 business days).",
       "No federal re-certification for Hague countries: the Kansas Secretary of State notes that a Kansas state-issued document with a Kansas apostille does not require additional certification by the U.S. Department of State or legalization by a U.S. embassy or consulate for Hague Convention countries, and the U.S. Department of State will not apostille state-issued documents."
     ],
     "sources": [
@@ -2086,7 +2086,7 @@
         "https://www.kdhe.ks.gov/1666/Certificates"
       ]
     ],
-    "summary": "Kansas apostilles and authentications come from the Kansas Secretary of State at the Docking State Office Building (915 SW Harrison Street, Topeka, KS 66612) for $10.00 per document (effective March 2, 2026), paid by check, money order, or credit card. Form DC states certification requests are generally processed within 3–5 business days of receipt, with no expedite tier or same-day walk-in turnaround published.",
+    "summary": "Kansas apostilles and authentications come from the Kansas Secretary of State at the Docking State Office Building (915 SW Harrison Street, Topeka, KS 66612) for $10.00 per document (effective March 2, 2026), paid by check, money order, or credit card. Form DC states certification requests are generally processed within 3\u20135 business days of receipt, with no expedite tier or same-day walk-in turnaround published.",
     "last_reviewed": "2026-12-20"
   },
   {
@@ -2171,5 +2171,76 @@
     ],
     "summary": "New Mexico apostilles and Certificates of Appointment come only from the New Mexico Secretary of State, Business Services Division, at 325 Don Gaspar, Suite 300, Santa Fe, NM 87501, for $3.00 per document. The Secretary of State says authentication requests are required to be filed online at its Business Portal, and requests can be submitted online, in person, or by mail. No processing time in days, expedite option, or same-day walk-in turnaround is published.",
     "last_reviewed": "2026-12-21"
+  },
+  {
+    "slug": "nebraska",
+    "name": "Nebraska",
+    "abbr": "NE",
+    "authority": "Nebraska Secretary of State, Notary Division",
+    "fee": 10,
+    "fee_note": "$10 per document/notarization for an Apostille or Authentication, regardless of the number of pages. If a document has multiple signatures and has been notarized by different notaries, the $10 fee is charged for each notarization. The Secretary of State warns that overpayments or underpayments delay processing and may result in documents being returned unprocessed. No expedite fee is published, and none is needed for walk-ins, which the office says are completed the same day.",
+    "mail": true,
+    "walk_in": true,
+    "mail_time": "The Nebraska Secretary of State says normal processing time is 3-5 business days from receipt. No expedited mail service is published. Requests that do not include a return envelope or mailing label are sent back using standard postage to the address on the request form.",
+    "walkin_time": "Walk-in requests for certification are handled immediately by a staff member and completed that day, at the Business Services office, 1201 N Street, Suite 120, Lincoln, NE 68508. The Secretary of State does not publish walk-in counter hours or appointment rules on its apostille pages, so call (402) 471-2558 before visiting.",
+    "payment": "Online (business.nebraska.gov): credit or debit card. With the printed Certification Request Form: check or money order payable to Nebraska Secretary of State. The printed form (Revised 09/05/2023) also lists Cash as a payment option but suggests you do not mail documents with cash, while the web page mentions only check or money order for the printed form.",
+    "addresses": [
+      "USPS mail: Nebraska Secretary of State, Notary Division, PO Box 95104, Lincoln, NE 68509 (the Notary Public page writes the ZIP as 68509-5104)",
+      "FedEx and UPS shipments, and in person (walk-in): Nebraska Secretary of State, Notary Division, 1201 N Street, Suite 120, Lincoln, NE 68508 (the Certification Request Form says FedEx and UPS shipments should be addressed to the street address; the web page lists it after the PO Box with \"or\")",
+      "Online request and card payment: Nebraska Business Services Online System, https://business.nebraska.gov (documents still have to be sent by mail or brought in person, with the online receipt)"
+    ],
+    "phone": "(402) 471-2558 (Notary Division); email sos.notary@nebraska.gov",
+    "what_to_send": [
+      "The request: either the receipt from an online Certification Request and card payment made at https://business.nebraska.gov, or a printed, completed Apostille/Certificate of Authentication Request form (Certification Request Form, Revised 09/05/2023). The form asks for your name, address, phone, email, the country the document(s) will be used in or sent to, the type of document(s), and a return mail address if different",
+      "The original document signed by a Nebraska notary or a Nebraska state or county official. Documents must be issued by Nebraska officials, otherwise the Secretary of State's office cannot authenticate them",
+      "Payment of $10 per document/notarization: credit or debit card online, or a check or money order payable to Nebraska Secretary of State with the printed form (the form also lists cash but suggests not mailing cash)",
+      "Optional return envelope or mailing label: requests without one are returned using standard postage to the address on the request form. The office recommends considering a priority (tracking) service when submitting original documents and says it is not responsible for documents lost in the mail"
+    ],
+    "tips": [
+      "Paying online does not replace sending the documents: you may submit the request and payment online at business.nebraska.gov with a credit or debit card, but you must still submit the documents to be authenticated by mail or in person, and include the receipt from the online transaction with the original document.",
+      "Cash is listed only on the form: the Certification Request Form (Revised 09/05/2023) lists Check/Money Order and Cash as payment options and suggests you do not mail documents with cash. The Apostilles and Authentications web page says the printed form is paid by check or money order and does not mention cash. Use a check or money order by mail.",
+      "Each notarization counts: the fee is $10 per document/notarization regardless of the number of pages, so a document notarized by different notaries is charged $10 for each notarization. Over or underpayments delay processing and may result in documents being returned unprocessed.",
+      "Use the street address for FedEx and UPS: the Certification Request Form says original certified or notarized documents may be mailed via the post office to PO Box 95104, Lincoln, NE 68509, but FedEx and UPS shipments should be addressed to 1201 N Street, Suite 120, Lincoln, NE 68508.",
+      "Nebraska vital records come from DHHS: Nebraska DHHS Vital Records issues legal certified copies of Nebraska birth, death, marriage and divorce records, printed on multi-colored security paper with a digitally enhanced state seal, and says it has moved to the Nebraska State Office Building, 301 Centennial Mall South, First Floor, Lincoln. By mail, a certified birth certificate is $17.00 and a death, marriage or divorce certificate is $16.00, paid by check or money order to \"Vital Records\" (no credit cards by mail), with a photocopy of the requester's current government-issued photo ID, mailed to Nebraska Vital Records, P.O. Box 95065, Lincoln, Nebraska 68509-5065. Online applications can be charged to a Visa or MasterCard. DHHS lists minimum in-office processing of 15 days for regular mail, 7 days for online applications, a minimum of 30 minutes for walk-in, and 1 to 2 days for mail-in expedited service (your own prepaid USPS Priority/Express or FedEx/UPS envelope). Applications must meet the proper purpose rules, and the search fee is kept if no record is found.",
+      "School documents: the Secretary of State lists school transcripts and school diplomas or degrees among documents that may require an apostille or authentication, and requires the original document signed by a Nebraska notary or state or county official. For example, the University of Nebraska-Lincoln Office of the University Registrar provides certified copies (authenticated and notarized by the Registrar office) of UNL transcripts, diplomas (a photocopy of the original diploma) and enrollment or degree verifications, asks you to allow 5-7 business days, charges nothing for the notary service, and will, upon request, forward certified copies to the Nebraska Secretary of State, Notary Division.",
+      "Electronically or remotely notarized documents: the Secretary of State's Notary Public page describes in-person electronic notarization and online (remote) notarization by Nebraska notaries, but the Apostilles and Authentications page and the Certification Request Form ask for the original document and do not say how an electronically notarized document should be submitted for an apostille. Ask the Notary Division at (402) 471-2558 or sos.notary@nebraska.gov before sending one.",
+      "Apostille vs authentication: an apostille is the certification used for countries in the Hague Convention; an authentication is used for countries that are not. Both certify a Nebraska notary's signature or county official's signature on a document. Under Neb. Rev. Stat. 64-202, the Secretary of State or a deputy is authorized to sign the apostille."
+    ],
+    "sources": [
+      [
+        "Nebraska Secretary of State: Apostilles and Authentications ($10 per document/notarization, multiple notarizations, online request with credit/debit card plus receipt, printed form with check or money order, 3-5 business days from receipt by mail, walk-ins completed that day, PO Box 95104 and 1201 N Street Suite 120, standard-postage return, (402) 471-2558, sos.notary@nebraska.gov)",
+        "https://sos.nebraska.gov/business-services/apostilles-and-authentications"
+      ],
+      [
+        "Nebraska Secretary of State: Apostille/Certificate of Authentication Request (Certification Request Form, Revised 09/05/2023) ($10.00 per document, check/money order or cash with suggestion not to mail cash, online credit card payment, USPS to PO Box 95104, FedEx and UPS to 1201 N Street Suite 120)",
+        "https://sos.nebraska.gov/sites/default/files/doc/business-services/Notary/CertificationRequestForm.pdf"
+      ],
+      [
+        "Nebraska Secretary of State: Business Services Division (division handles apostilles and authentications; Notary Public phone (402) 471-2558, fax (402) 471-4429, mailing address P.O. Box 95104, location 1201 N Street Suite 120)",
+        "https://sos.nebraska.gov/business-services/business-services-division"
+      ],
+      [
+        "Nebraska Secretary of State: Notary Public (Notary Division contact information; in-person electronic and online notary public descriptions)",
+        "https://sos.nebraska.gov/business-services/notary-public"
+      ],
+      [
+        "Nebraska Legislature: Neb. Rev. Stat. 64-202 (apostille in the Hague Convention form; the Secretary of State or deputy authorized to sign the apostille)",
+        "https://nebraskalegislature.gov/laws/statutes.php?statute=64-202"
+      ],
+      [
+        "Nebraska DHHS: Vital Records (moved to Nebraska State Office Building, 301 Centennial Mall South, First Floor, Lincoln; certified copies of birth, death, marriage and divorce records; mail fees $17.00 birth and $16.00 death/marriage/divorce; check or money order; ID copy; P.O. Box 95065)",
+        "https://dhhs.ne.gov/Pages/Vital-Records.aspx"
+      ],
+      [
+        "Nebraska DHHS: Vital Records Service Choices (walk-in minimum 30 minutes, regular mail minimum 15 days, online minimum 7 days, mail-in expedited 1 to 2 days, fees)",
+        "https://dhhs.ne.gov/Pages/Vital-Records-Service-Options.aspx"
+      ],
+      [
+        "University of Nebraska-Lincoln Office of the University Registrar: Requesting Certified Copies (notarized certified copies of UNL transcripts, diplomas and verifications; 5-7 business days; no cost for notary service; forwarding to the Secretary of State Notary Division on request)",
+        "https://registrar.unl.edu/student-resources/degree-and-enrollment-verification/requesting-certified-copies/"
+      ]
+    ],
+    "summary": "Nebraska apostilles and authentications are issued by the Nebraska Secretary of State, Notary Division, in Lincoln, for $10 per document/notarization. You can pay online by credit or debit card and then mail or bring in the documents with the online receipt, or send the printed Certification Request Form with a check or money order; mail requests normally take 3-5 business days from receipt, and walk-ins at 1201 N Street, Suite 120, are completed the same day.",
+    "last_reviewed": "2026-12-22"
   }
 ]
