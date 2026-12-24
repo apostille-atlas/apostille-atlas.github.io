@@ -2242,5 +2242,88 @@
     ],
     "summary": "Nebraska apostilles and authentications are issued by the Nebraska Secretary of State, Notary Division, in Lincoln, for $10 per document/notarization. You can pay online by credit or debit card and then mail or bring in the documents with the online receipt, or send the printed Certification Request Form with a check or money order; mail requests normally take 3-5 business days from receipt, and walk-ins at 1201 N Street, Suite 120, are completed the same day.",
     "last_reviewed": "2026-12-22"
+  },
+  {
+    "slug": "idaho",
+    "name": "Idaho",
+    "abbr": "ID",
+    "authority": "Idaho Secretary of State, Notary and Apostille Division",
+    "fee": 10,
+    "fee_note": "$10.00 per document for an apostille or authentication (the Idaho Secretary of State calls it a statutory fee). By mail, the Request Form (Revised 12/10/2026) offers a check made payable to 'Idaho Secretary of State' or credit card: you give an email or a phone number that can receive texts, and the office sends a payment link after it receives your application. A $1 non-refundable Access Idaho fee is added to each credit card transaction. The Apostille & Authentication web page says checks or money orders must be payable to \"Secretary of State\" and that you may also pay by credit card. For in-person appointments, the appointment booking page lists cash, check, or credit card, and the web page asks cash payers not to bring large bills because the office keeps limited cash for change. No expedite fee is published.",
+    "mail": true,
+    "walk_in": true,
+    "mail_time": "Not published as a number of days. The Idaho Secretary of State says only that mailed requests are processed daily as received and returned by first-class mail, and asks anyone on a deadline to allow for mailing and processing time. No expedited processing is published; for overnight or express return, or delivery out of the country, you must enclose a prepaid airbill. Call (208) 334-2301 for current turnaround.",
+    "walkin_time": "In person by appointment only: the Idaho Secretary of State says apostilles and authentications are available by appointment or by mail, and that apostilles and authentications are by appointment only. Book online or call (208) 334-2301. Appointment hours are Monday-Friday, 8:00 a.m. to 12:00 p.m. and 2:00 p.m. to 4:00 p.m.; appointments are not available between 12:00 p.m. and 2:00 p.m. The office does not say whether documents are finished while you wait; it says that, depending on how many documents you have, you may need to leave them and return later to pick them up. No same-day guarantee is published.",
+    "payment": "By mail: check (Request Form, Revised 12/10/2026, payable to 'Idaho Secretary of State') or credit card through a payment link the office sends after receiving your application, plus a $1 non-refundable Access Idaho fee per credit card transaction. The web page says checks or money orders payable to \"Secretary of State\", or credit card. In person (appointment): cash, check, or credit card, per the appointment booking page; avoid large bills if paying cash.",
+    "addresses": [
+      "Mail (USPS): Secretary of State's Office, Attn: Notary Department, PO Box 83720, Boise ID 83720-0080 (Apostille & Authentication page). The Request Form (Revised 12/10/2026) lists \"Secretary of State, Notary and Apostille Division, 450 N 4th Street, PO Box 83720, Boise ID 83720-0080\"",
+      "Overnight mail: Secretary of State's Office, Attn: Notary Department, 450 N 4th Street, Boise ID 83702 (Apostille & Authentication page)",
+      "In person (by appointment): the Secretary of State's Business Office, where documents can be apostilled or authenticated. The Office Locations page gives its physical location as 400 N. 4th Street, Boise, ID 83702 (Library Commission Building), while the site footer on the same page lists the Business Office at 450 N. 4th Street, Boise, ID 83702, the street address the apostille page gives for overnight mail. Confirm the address when you book"
+    ],
+    "phone": "(208) 334-2301 (Notary & Apostille); the Idaho Notary Handbook also lists email ntaa@sos.idaho.gov",
+    "what_to_send": [
+      "The document to be apostilled or authenticated: a certified copy, or an original document notarized by an Idaho Notary Public. The Idaho Secretary of State can authenticate only documents issued by Idaho officials or notarized by Idaho notaries",
+      "The completed Apostille/Certificate of Authentication Request Form (English, Revised 12/10/2026, or the Spanish version), naming the country where the document(s) will be used so the office can provide the right certification format. The form asks for the number of documents, your name, address and phone, and a return mailing address if different; it states the office cannot mail documents out of the country",
+      "The fee of $10.00 per document: by mail, a check (the form says payable to 'Idaho Secretary of State'; the web page says checks or money orders payable to \"Secretary of State\"), or credit card details arranged through the payment link the office sends after receiving your application (a $1 non-refundable Access Idaho fee applies to each credit card transaction). At an appointment: cash, check, or credit card",
+      "If you want overnight or express return, or delivery out of the country: a pre-addressed, prepaid airbill enclosed with the request. Otherwise, mailed requests are returned by USPS first-class mail"
+    ],
+    "tips": [
+      "In person means by appointment: the Apostille & Authentication page says apostilles and authentications are available by appointment or by mail and that they are by appointment only. Book online at forms.sos.idaho.gov/business-appointment-request or call (208) 334-2301. Bring the completed request form, all documents to be apostilled or authenticated, and cash, check, or a credit card. Depending on how many documents you have, you may need to leave them and come back later to pick them up.",
+      "Check payee wording differs: the Request Form (Revised 12/10/2026) says checks are payable to 'Idaho Secretary of State', while the Apostille & Authentication web page says checks or money orders must be made payable to \"Secretary of State\". The web page lists money orders; the form's payment section lists only check and credit card.",
+      "Credit card by mail works through a link: on the Request Form, give an email or a phone number that can receive texts. Once the office receives your application, it sends a link for you to enter your credit card information. A $1 non-refundable Access Idaho fee is added to each credit card transaction.",
+      "Documents cannot be mailed back out of the country by the office: the Request Form says \"We cannot mail documents out of the country\" next to the return address field, and says a prepaid airbill must be provided for delivery out of the country. The form does not explain how to reconcile the two statements, so if you need documents delivered outside the U.S., call (208) 334-2301 before sending them.",
+      "Business Office street address differs on official pages: the Office Locations page says the Business Office, where you can get documents apostilled or authenticated, is at 400 N. 4th Street, Boise, ID 83702, in the Library Commission Building, but the site footer lists the Business Office at 450 N. 4th Street, Boise, ID 83702. The apostille page gives 450 N 4th Street for overnight mail. Confirm the address when booking an appointment.",
+      "Idaho vital records come from the Bureau of Vital Records and Health Statistics, which has no public counter; certified copies are ordered online through VitalChek or by mail to Idaho Bureau of Vital Records and Health Statistics, PO Box 83720, Boise, ID 83720-0036, with the request form, a copy of ID, and a signed check or money order to Idaho Vital Records. Copies are $16 each. The Processing Times and Fees page lists 3-5 weeks for standard orders and 2-3 weeks for express orders (the birth request form, Revised 06/2025, says most orders take 1-3 weeks and most rush orders 5-7 days). Vital Records can deliver your certificate and apostille application to the Secretary of State after processing: apostille routing is $10.00 per order, and the order must include the apostille application and the additional $10.00 fee payable to the Secretary of State. The request forms say to call 208-334-5980 or check the Vital Records website for instructions before sending the special handling fee. Only people with a direct and tangible interest may order certified copies.",
+      "Notaries should not copy-certify vital records: the Idaho Notary Handbook lists birth certificates, death certificates, marriage licenses, divorce decrees, court orders, adoption records and school transcripts among public documents that notaries should not copy or certify. Use a certified copy from the issuing office instead.",
+      "School documents: the apostille page says school transcripts, diplomas or degrees must be signed by a school official and notarized, and for foreign exchange students only the school can provide that notarization. The Notary Handbook explains the steps: an authorized school official (principal, registrar, etc.) certifies the document, then a notary notarizes the school official's signature.",
+      "Out-of-state notarizations: if a document was notarized by a notary in another state, the Idaho Secretary of State cannot provide the apostille or authentication; contact the Secretary of State of the state where the notarization took place.",
+      "FBI clearance letters go to the U.S. Department of State Office of Authentications, not the Idaho Secretary of State. One document or several: if you have more than one document issued by the same authority, the authorities in the destination country decide whether each needs its own apostille or authentication.",
+      "Common notary errors that cause documents to be returned, per the Notary Handbook: a missing signature, a signer who did not personally appear, or an incomplete notarial certificate. The notarial certificate must be in English even if the document is in another language."
+    ],
+    "sources": [
+      [
+        "Idaho Secretary of State: Apostille & Authentication (appointment or mail, appointment hours, $10.00 statutory fee per document, checks or money orders payable to \"Secretary of State\" or credit card, PO Box 83720 mailing address, 450 N 4th Street overnight address, processed daily as received and returned by first-class mail, prepaid airbill for overnight service, documents accepted, school documents, other-state notarizations, FBI letters, Notary & Apostille (208) 334-2301)",
+        "https://sos.idaho.gov/apostille/"
+      ],
+      [
+        "Idaho Secretary of State: Apostille/Certificate of Authentication Request Form (Revised 12/10/2026) ($10 fee per document, check payable to 'Idaho Secretary of State', credit card payment link, $1 Access Idaho card fee, Notary and Apostille Division address with 450 N 4th Street and PO Box 83720, cannot mail documents out of the country, prepaid airbill for overnight/express or out-of-country delivery)",
+        "https://archive.sos.idaho.gov/notary/apostille/apostille.pdf"
+      ],
+      [
+        "Idaho Secretary of State: Formulario de Solicitud de Apostilla/Certificado de Autenticaci\u00f3n (Spanish request form, Revised 12/10/2026; same fee, address, payment and delivery rules)",
+        "https://archive.sos.idaho.gov/notary/apostille/apostille_spanish.pdf"
+      ],
+      [
+        "Idaho Secretary of State: Apostille/Authentication Appointments booking form (bring the completed request form, all documents, and cash, check, or a credit card)",
+        "https://forms.sos.idaho.gov/business-appointment-request/"
+      ],
+      [
+        "Idaho Secretary of State: Office Locations (Business Office handles apostilles and authentications; physical location 400 N. 4th Street, Boise, ID 83702; footer lists Business Office at 450 N. 4th Street; mailing P.O. Box 83720)",
+        "https://sos.idaho.gov/office-locations/"
+      ],
+      [
+        "Idaho Secretary of State: Idaho Notary Handbook (pp. 21-22 copy certification prohibitions for public documents; pp. 24-26 apostilles and authentications, common errors, school records; notarial certificate in English; ntaa@sos.idaho.gov)",
+        "https://archive.sos.idaho.gov/notary/idaho_notary_handbook.pdf"
+      ],
+      [
+        "Idaho Department of Health and Welfare: Ordering a Birth Certificate (no public counter; online via VitalChek or by mail; direct and tangible interest; PO Box 83720, Boise, ID 83720-0036)",
+        "https://healthandwelfare.idaho.gov/services-programs/birth-marriage-death-records/ordering-birth-certificate"
+      ],
+      [
+        "Idaho Department of Health and Welfare: Processing Times and Fees (copies $16 each; 3-5 weeks standard, 2-3 weeks express; VitalChek fees)",
+        "https://healthandwelfare.idaho.gov/services-programs/birth-marriage-death-records/processing-times-and-fees"
+      ],
+      [
+        "Idaho Vital Records: Certificate Request Form - Birth (Revised 06/2025) ($16.00 per certified copy, special handling fee for apostille $10.00, call 208-334-5980 before sending it, form processing estimates)",
+        "https://publicdocuments.dhw.idaho.gov/WebLink/ElectronicFile.aspx?docid=25541&dbid=0&repo=PUBLIC-DOCUMENTS"
+      ],
+      [
+        "Idaho Vital Records: Vital Records Fees (apostille routing $10.00 per order; certificate and apostille application delivered to the Secretary of State; apostille application and $10.00 fee payable to SOS required)",
+        "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?id=30301&dbid=0&repo=PUBLIC-DOCUMENTS"
+      ]
+    ],
+    "summary": "Idaho apostilles and authentications are issued by the Idaho Secretary of State, Notary and Apostille Division, in Boise, for $10.00 per document, by mail or in person by appointment only. Mailed requests go to PO Box 83720, Boise ID 83720-0080 (450 N 4th Street for overnight mail) with the request form. The office does not publish a processing time in days; it says mailed requests are processed daily as received and returned by first-class mail.",
+    "seo_description": "Idaho apostille from the Secretary of State: $10 per document, by mail or by appointment in Boise. Requests are processed daily as received.",
+    "last_reviewed": "2026-12-23"
   }
 ]
