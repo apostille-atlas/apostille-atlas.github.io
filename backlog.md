@@ -73,7 +73,7 @@ Reordered 2026-10-26: pages for people likely to need a paid service (cost, turn
 - [x] state: Hawaii [needs official data: Hawaii Secretary of State or equivalent apostille office]
 - [x] state: New Hampshire (2026-12-26: /states/new-hampshire/; NH Secretary of State Apostilles and Certificates page (live site 403, read via search index of 2026-12-21 and Internet Archive copy of 2025-07-03), Apostille/Certification Request Form, Contact Us, Notary Public and Justice of the Peace Manual (Feb 2022); RSA 5:10 and RSA 5-C:98 (General Court); DVRA Request for Certificates, Vital Records FAQs and certificate application; $10 per document, cash or check to State of New Hampshire; expedited $25 per 10 for 10+ documents requiring same day service; mail or in person Mon-Fri 8:00-4:15 at State House Room 204, 107 North Main Street, Concord; no processing time published; every document must be notarized by a NH notary or justice of the peace; vital records need original notarized copy from clerk or DVRA; Contact Us hours 8:00-4:30 and ZIP+4 03301-4989 noted; Q144-Q146, backlog)
 - [x] state: Maine [needs official data: Maine Secretary of State or equivalent apostille office]
-- [ ] state: Montana [needs official data: Montana Secretary of State or equivalent apostille office]
+- [x] state: Montana [needs official data: Montana Secretary of State or equivalent apostille office]
 - [ ] state: Rhode Island [needs official data: Rhode Island Secretary of State or equivalent apostille office]
 - [ ] state: Delaware [needs official data: Delaware Secretary of State or equivalent apostille office]
 - [ ] state: South Dakota [needs official data: South Dakota Secretary of State or equivalent apostille office]
