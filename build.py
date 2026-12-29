@@ -32,8 +32,8 @@ def aff_box(slug, office, fee, src, federal=False):
                 f'<li>{alink(AUSA_FED, "apostille-usa", slug, "Apostille USA")}: lists its federal apostille service at $199 + shipping &amp; handling '
                 f'(<a href="{AUSA_SRC}" rel="noopener">its pricing</a>).</li>')
     else:
-        opts = (f'<li>{alink(AUSA_ORIG, "apostille-usa", slug, "Apostille USA")}: lists $199 + shipping &amp; handling for its 72-hour service and '
-                f'$299 + shipping &amp; handling for its 24-hour service (<a href="{AUSA_SRC}" rel="noopener">its pricing</a>).</li>')
+        opts = (f'<li>{alink(AUSA_ORIG, "apostille-usa", slug, "Apostille USA")}: as of December 28, 2026, its original-documents page lists $249 per document + shipping &amp; handling for its 10–15 business day service '
+                f'(<a href="https://apostille-usa.com/apostille-originals/" rel="noopener">its pricing</a>).</li>')
     return (f'<div class="aff aff-top"><strong>Don\'t want to do it yourself?</strong> {why} {diy}<ul>{opts}</ul>'
             f'<p class="meta">Compare options: <a href="/guides/apostille-services-compared/">DIY vs paid apostille services</a>. {DISC}</p></div>')
 AFF_URLS = {"apostille-usa-orig": AUSA_ORIG, "apostille-usa-fed": AUSA_FED, "fingerprints-apostilles": FA_URL}
