@@ -243,3 +243,5 @@ X note: two X searches (`search_posts_all`) returned mostly service-provider ads
 155. "How do I do an apostille or authentication on a document?" (official FAQ, Montana Secretary of State Notary Help Center; answer: notaries do not issue apostilles; the customer submits the notarized document to the Secretary of State; added 2026-12-28) — https://sosmt.gov/notary/help-center/
 
 - Montana state page (/states/montana/): the per-state set above, plus 150 (notarial certificate), 151 (vital records forwarded to the Secretary of State), 152 (foreign-language documents), 153 (removing an apostille), 154 (return shipping, answered in what_to_send), and 155 (notaries do not issue apostilles), answered in tips
+
+- Rhode Island state page (/states/rhode-island/): the per-state set above, plus 14 (city or town vital records), 16 (divorce decrees), 20 (diplomas), 21 (notarization rejections), 23 (remote notarization), 34 (apostille vs authentication), 42 (translations) and 87 (older records), answered in tips; 123 (self-addressed stamped envelope) and 137 (international mailing), answered in what_to_send

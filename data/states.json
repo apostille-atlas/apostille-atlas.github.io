@@ -2756,5 +2756,96 @@
     "summary": "The Montana Secretary of State's Notary & Certifications Division issues apostilles and authentications for $10 per document/notarization. Normal processing takes 3\u20135 business days from receipt; mail documents to PO Box 202801, Helena, or use the Helena street address for FedEx or UPS. Pre-checked documents can be dropped off in Helena, and same-day service requires an advance appointment after a pre-check.",
     "seo_description": "Montana apostille from the Secretary of State: $10 per document, 3\u20135 business days by mail, drop-off or same-day appointments in Helena.",
     "last_reviewed": "2026-12-28"
+  },
+  {
+    "slug": "rhode-island",
+    "name": "Rhode Island",
+    "abbr": "RI",
+    "authority": "Rhode Island Department of State, Business Services Division/Apostille",
+    "fee": 5,
+    "fee_note": "$5 per document. The order form lists the fee as $5.00 per apostille/legalization. The Department of State's apostille pages do not say whether this fee is refundable.",
+    "mail": true,
+    "walk_in": true,
+    "mail_time": "Documents submitted for legalization are processed within 3\u20135 business days of receipt. By default, all orders are returned by USPS first class mail. You can check whether your request was processed or returned for correction in the Department of State's submission lookup (https://business.sos.ri.gov/Apostille/SubmissionStatus), which covers requests submitted within the last 60 days; search by the name of the person to whom the apostille is being mailed.",
+    "walkin_time": "You can submit your documents, fee and form in person at 148 West River Street, Providence. The Department of State's apostille page lists contact hours of Monday\u2013Friday, 8:30am\u20134:30pm, free visitor parking, and says to use the bell tower entrance. It publishes one processing time, 3\u20135 business days of receipt, and does not describe same-day service or appointments for apostilles. The order form says completed documents will be mailed to the address listed on it.",
+    "payment": "Check or money order payable to RI Department of State. The submission page says do not send cash by mail; the order form says do not send cash. If you cannot pay by check or money order, contact the Department of State at notaries@sos.ri.gov for further instructions. Vital records ordered from the Department of Health are paid separately to the General Treasurer, State of Rhode Island.",
+    "addresses": [
+      "Mail or in person: RI Department of State, Business Services Division/Apostille, 148 West River Street, Providence, RI 02904 (the order form gives ZIP code 02904-2615)",
+      "Vital records: RI Department of Health, Center for Vital Records, Simpson Hall, 6 Harrington Rd., Cranston, RI 02920"
+    ],
+    "phone": "(401) 222-3040; email corporations@sos.ri.gov (order form); apostille pre-clearance and instructions: notaries@sos.ri.gov",
+    "what_to_send": [
+      "A completed Apostille/Legalization Order Form (https://docs.sos.ri.gov/documents/BusinessServices/Apostille-Order-Form.pdf). Enter the foreign country where the document will be used and the number of documents, and complete every contact section (name, phone number and email) and the mailing address.",
+      "The document, issued by a Rhode Island official or certified by a Rhode Island notary public, with an original signature and/or seal. If the document has multiple pages, staple all pages together.",
+      "A check or money order for $5 per document, payable to RI Department of State.",
+      "Optional: a self-addressed stamped envelope, which the form says is not required but will expedite the mailing process.",
+      "For expedited delivery or international mailing: a pre-paid shipping label from an international carrier such as DHL, FedEx or UPS. The form says you must enclose one for these deliveries. The office does not accept a label that asks the carrier to bill you later or a label that includes your credit card information."
+    ],
+    "tips": [
+      "Pre-clearance: if you are unsure whether your document is acceptable, you may email a scanned copy to notaries@sos.ri.gov for pre-clearance.",
+      "Birth, marriage and death certificates: these must be issued by the RI Department of Health's Center for Vital Records and signed by the State Registrar or Deputy State Registrar. The Department of State cannot apostille vital records issued by a city or town, and notaries are not permitted to notarize or copy certify vital records. If you are ordering a vital record, you can request that the Department of Health send it directly to the Department of State for legalization; contact notaries@sos.ri.gov for instructions.",
+      "Cost and timing of a vital record: the Department of Health charges $22 for the first copy in person and $25 for the first copy by mail or drop box, plus $18 for each extra copy purchased the same day. It lists 4\u20136 weeks to process mail requests; rush requests cost an extra $7 and are processed in 5\u20137 business days. These fees and times are separate from the apostille. Contact the Center for Vital Records at 401-222-2811.",
+      "Single status: a certificate of single status certifies that you are not legally married in Rhode Island. Order it from the Center for Vital Records with the Application for a Certified Single Marital Status Letter.",
+      "Older vital records: the Department of State's apostille instructions say birth and marriage certificates older than 100 years and death certificates older than 50 years must be issued by the RI State Archives (401-222-2353). The State Archives page differs slightly in its wording: it says it maintains open vital records transferred from the Department of Health for births and marriages more than 101 years old and deaths more than 51 years old, while also describing birth and marriage records less than 100 years old and death records less than 50 years old as closed records held by the Department of Health. The State Archives also says certified copies of pre-1853 municipal records should be requested from the city or town clerk of record. Because the Department of State says it cannot authenticate municipal clerks' signatures, ask the Department of State which record to order if your record is near these cutoffs or predates 1853.",
+      "Documents the office cannot legalize: public records issued by another state or country; documents without an original signature from a Rhode Island official or notary public (photocopies are not permitted); personal documents not properly notarized by a Rhode Island notary public; and documents issued by any branch or agency of the federal government, such as naturalization records and federal background checks. An apostille cannot be issued for use within the United States or its territories.",
+      "Notarization: personal documents such as powers of attorney, copies of passports, and wills must be properly notarized by a commissioned Rhode Island notary public. The notarial certificate must be in English and clearly indicate the notarial act performed, who appeared before the notary, and where and when the act was performed. The notary's signature must be legible and match the signature on record, and the certificate needs an inked Rhode Island notary stamp.",
+      "Common reasons for rejection: a missing, unclear or incomplete notarial certificate; a signer or notary signature that is not original, missing, incomplete or illegible; no proper inked notary stamp; notarization by someone who is not a commissioned Rhode Island notary or public official; the signer not being in the notary's presence; a notary copy certifying a public document available as a certified copy from an official source; and a remote or electronic notarization by a notary not authorized to perform it. If a notarized document is rejected for a notarial error, the holder is instructed to return to the notary.",
+      "Diplomas, transcripts and report cards: for URI, RIC and CCRI, submit the original record (not a photocopy) signed by an authorized official and bearing a school seal; the Department of State's Before You Begin page says these do not need to be notarized. Records from other schools and universities must be notarized by a Rhode Island notary: either the school official signs in the notary's presence, or the notary later copy certifies an original signed by an authorized school official. The department's separate page for schools says educational records can only be legalized through one of those two notarization methods and does not mention the URI, RIC and CCRI exception. A notary cannot notarize a print-out of an education record that does not contain an original signature.",
+      "Court records: divorce decrees, custody orders and other family documents must be issued by the RI Family Court Clerk's Office. Other court records must be certified by the court that issued them, and probate records by the probate court in the city or town where the probate action took place. Notaries cannot notarize or copy certify court records.",
+      "Criminal background checks: tell the Rhode Island Office of the Attorney General that your Bureau of Criminal Identification (BCI) record is for use overseas and must bear the Attorney General's signature and seal. The Department of State cannot legalize BCI records without that seal and signature. Notaries may not notarize state or federal background checks.",
+      "Translations: the Department of State does not translate documents. The translator must physically sign the translation in front of a Rhode Island notary (not the translator), attesting that it is accurate. The notarial certificate must be in English, and both signatures must be original; printouts and photocopies are not acceptable.",
+      "Burial transit permits: these are available only in digital format without a written signature. Print the permit and either attach an affidavit attesting to its authenticity and have a Rhode Island notary notarize the affidavit, or have a Rhode Island notary certify the copy. The funeral home licensee who signs the permit cannot perform the notarial act.",
+      "Non-Hague countries and conflicting official statements: the Department of State's verification page says Rhode Island uses the same certificate whether or not the destination country is a member of the 1961 Hague Convention, and that this certificate is valid in all countries. Its Before You Begin and submission pages instead say that documents for countries outside the Hague Convention require further legalization through the U.S. Department of State before being sent overseas. Check with the receiving authority abroad if you are sending a document to a non-Hague country.",
+      "Appearance and verification: the certificate is attached only to the signature page with a grommet; no ribbons or wax seals are used. An embossed state seal overlaps the certificate and part of the underlying document. You can verify that Rhode Island issued a certificate using its certificate number and date at https://business.sos.ri.gov/Apostille/ApostilleSearch."
+    ],
+    "sources": [
+      [
+        "Rhode Island Department of State: Get an Apostille, Submission Process (fee, address, submission, payment, processing time, return delivery) (fetched 2026-12-29)",
+        "https://www.sos.ri.gov/Divisions/NotaryPublic/Apostilles/GetApostille/SubmissionProcess"
+      ],
+      [
+        "Rhode Island Department of State: Get an Apostille, Before You Begin (accepted documents, document requirements, notarization, destination countries) (fetched 2026-12-29)",
+        "https://www.sos.ri.gov/Divisions/NotaryPublic/Apostilles/GetApostille/BeforeYouBegin"
+      ],
+      [
+        "Rhode Island Department of State: Apostille/Legalization Order Form, revised 07/2023 (fee, payment, what to include, mailing) (fetched 2026-12-29)",
+        "https://docs.sos.ri.gov/documents/BusinessServices/Apostille-Order-Form.pdf"
+      ],
+      [
+        "Rhode Island Department of State: Apostilles (overview, contact hours, parking) (fetched 2026-12-29)",
+        "https://www.sos.ri.gov/Divisions/NotaryPublic/Apostilles"
+      ],
+      [
+        "Rhode Island Department of State: Apostille Information for Notaries (reasons for rejection, education records, translations, vital records, background checks) (fetched 2026-12-29)",
+        "https://www.sos.ri.gov/Divisions/NotaryPublic/Apostilles/ResourcesForNotaries"
+      ],
+      [
+        "Rhode Island Department of State: Apostille Information for Schools and Universities (educational records) (fetched 2026-12-29)",
+        "https://www.sos.ri.gov/Divisions/NotaryPublic/Apostilles/ResourcesForSchoolsAndUniversities"
+      ],
+      [
+        "Rhode Island Department of State: Where's my Apostille (tracking) (fetched 2026-12-29)",
+        "https://business.sos.ri.gov/Apostille/SubmissionStatus"
+      ],
+      [
+        "Rhode Island Department of State: Verify the Issuance of an Apostille/Legalization (certificate appearance and verification) (fetched 2026-12-29)",
+        "https://business.sos.ri.gov/Apostille/ApostilleSearch"
+      ],
+      [
+        "Rhode Island Department of Health: Birth, Death, and Marriage Records (vital records and apostilles) (fetched 2026-12-29)",
+        "https://health.ri.gov/vital-records"
+      ],
+      [
+        "Rhode Island Department of Health: Requesting a Vital Record from the State (fees and processing times) (fetched 2026-12-29)",
+        "https://health.ri.gov/vital-records/how-order-ri-vital-record-state-office"
+      ],
+      [
+        "Rhode Island State Archives: State Vital Records (older vital records) (fetched 2026-12-29)",
+        "https://www.sos.ri.gov/divisions/state-archives/VitalRecords"
+      ]
+    ],
+    "summary": "The Rhode Island Department of State issues apostilles for $5 per document, and you can submit your request by mail or in person at 148 West River Street in Providence. Documents are processed within 3\u20135 business days of receipt. Vital records must come from the state Department of Health or, for older records, the State Archives; certificates issued by a city or town cannot be apostilled.",
+    "seo_description": "Rhode Island apostille from the Department of State: $5 per document, 3\u20135 business days, by mail or in person at 148 West River Street, Providence.",
+    "last_reviewed": "2026-12-29"
   }
 ]
