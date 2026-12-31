@@ -26,6 +26,9 @@ def aff_box(slug, office, fee, src, federal=False):
     why = "A paid service can be worth it if you are mailing from abroad, are up against a deadline, also need a translation, or don't have time to handle it."
     diy = (f'You don\'t need one: doing it yourself directly with the {e(office)} is cheaper, at the official ${fee} per document '
            f'(<a href="{src}" rel="noopener">official source</a>).')
+    if slug == 'delaware':
+        diy = (f'You don\'t need one: doing it yourself directly with the {e(office)} is cheaper, at the official ${fee} for all personal-use documents submitted together or ${fee} per commercial document '
+               f'(<a href="{src}" rel="noopener">official source</a>).')
     if federal:
         opts = (f'<li>{alink(FA_URL, "fingerprints-apostilles", slug, "Fingerprints &amp; Apostilles")}: handles FBI background check and other federal apostilles; '
                 f'its site lists $120 for the first document and $95 for each additional, with U.S. return shipping included (<a href="{FA_SRC}" rel="noopener">its pricing</a>).</li>'
@@ -47,18 +50,24 @@ def diy_table(states):
     return ('<table><thead><tr><th>Where the document is from</th><th>Office</th><th>Official fee per document (DIY)</th><th>In person</th>'
             f'<th>Extra paid with a ${LOWEST_SERVICE} service</th></tr></thead><tbody>{rows}</tbody></table>'
             '<p class="meta">Official fees from each state page (each cites its official source). Some states add fees, for example California charges a $6 in-person handling fee for each different official\'s signature, and Florida charges $20 for documents certified by a county Clerk of the Court. Your own postage is not included.</p>')
+
+def third_fee(s):
+    if s['slug'] == 'delaware':
+        return '$' + str(s['fee']) + ' personal / $' + str(s['fee'] * 3) + ' commercial'
+    return '$' + str(s['fee'] * 3)
+
 def cost_table(states):
     """Official government apostille fee per document, cheapest first, with each office's own fee details, straight from data/states.json (cited)."""
     cite = lambda s, f: " ".join(f'<a href="{e(u)}" rel="noopener" title="{e(t)}">[source]</a>' for t, u in srcs(s, f))
     order = sorted(states, key=lambda s: (s["fee"], s["name"]))
-    rows = "".join(f'<tr><td><a href="/states/{s["slug"]}/">{e(s["name"])}</a></td><td><strong>${s["fee"]}</strong></td><td>${s["fee"] * 3}</td>'
+    rows = "".join(f'<tr><td><a href="/states/{s["slug"]}/">{e(s["name"])}</a></td><td><strong>${s["fee"]}</strong></td><td>{third_fee(s)}</td>'
                    f'<td>{e(s["fee_note"])} {cite(s, "fee")}</td></tr>' for s in order)
     rows += ('<tr><td><a href="/guides/us-department-of-state/">Federal documents</a> (U.S. Department of State)</td><td><strong>$20</strong></td><td>$60</td>'
              '<td>$20 per document, for federal documents such as FBI background checks. '
              '<a href="https://travel.state.gov/en/replace-certify/authenticate-documents/request-services.html" rel="noopener">[source]</a></td></tr>')
     return ('<div style="overflow-x:auto"><table class="data"><thead><tr><th>Where the document is from</th><th>Official fee per document</th>'
             '<th>Fee for 3 documents</th><th>Fee details from the official page</th></tr></thead><tbody>' + rows + '</tbody></table></div>'
-            '<p class="meta">Government fees only, sorted from lowest to highest. "Fee for 3 documents" is simply three times the per-document fee, before any extra fees listed in the details. '
+            '<p class="meta">Government fees only, sorted from lowest to highest. "Fee for 3 documents" is simply three times the per-document fee, before any extra fees listed in the details. For Delaware, personal-use documents submitted together share one fee. '
             'Your postage, and the cost of getting a certified copy or a notarization first, are not included. The [source] link opens the official page each fee was copied from.</p>')
 def walkin_table(states):
     """In-person / same-day options per covered state, straight from data/states.json (walk_in, walkin_time, addresses), each cited."""
@@ -266,7 +275,7 @@ def state_body(s, states):
     have = {o["slug"]: o for o in states}
     near = [have[x] for x in NEIGHBORS.get(s["slug"], "").split() if x in have]
     pop = [have[x] for x in HIGH_DEMAND if x in have and x != s["slug"] and have[x] not in near]
-    card = lambda o: f'<a class="card" href="/states/{o["slug"]}/"><strong>{e(o["name"])} apostille</strong><small>${o["fee"]}/doc · {e(o["authority"].split(",")[0])}</small></a>'
+    card = lambda o: f'<a class="card" href="/states/{o["slug"]}/"><strong>{e(o["name"])} apostille</strong><small>${o["fee"]}{" for personal documents sent together" if o["slug"] == "delaware" else "/doc"} · {e(o["authority"].split(",")[0])}</small></a>'
     nearby = ""
     if near: nearby += f'<h2>Apostilles in states near {e(s["name"])}</h2><div class="cards">' + "".join(card(o) for o in near) + "</div>"
     if pop: nearby += '<h2>Most-requested state apostille offices</h2><div class="cards">' + "".join(card(o) for o in pop) + "</div>"
@@ -317,7 +326,7 @@ SRC_FOR = {"texas": {"fee": [3], "mail": [1], "walk": [1]},          # fee: Auth
            "kentucky": {"fee": [0, 1, 4], "mail": [0, 3], "walk": [0]},
            "district-of-columbia": {"fee": [0, 1, 6], "mail": [0, 1, 5], "walk": [0, 2, 5]},
            "alabama": {"fee": [0, 1], "mail": [1], "walk": [1, 2]},
-           "oklahoma": {"fee": [0, 4], "mail": [0, 1], "walk": [0, 1]}}  # fee/appointments: How to Submit; holiday notice: Authentications   # walk-in: Form 8003 (per data note); others: listed Ohio pages
+           "oklahoma": {"fee": [0, 4], "mail": [0, 1], "walk": [0, 1]}, "delaware": {"fee": [0, 3], "mail": [0, 2], "walk": [0, 2]}}  # fee/appointments: How to Submit; holiday notice: Authentications   # walk-in: Form 8003 (per data note); others: listed Ohio pages
 DATA_PATH = "/apostille-fees-by-state/"; CSV_NAME = "apostille-fees-by-state.csv"
 def srcs(s, field):
     idx = SRC_FOR.get(s["slug"], {}).get(field) or list(range(len(s["sources"])))
@@ -355,7 +364,7 @@ def data_page(states):
             '<li>Each value comes from the state\'s official apostille page, fee schedule, FAQ or request form, linked next to the value and on the state\'s own page.</li>'
             '<li>Where an office does not publish a figure, such as a mail processing time, the table says so instead of estimating one.</li>'
             '<li>"Last checked" is the date the state\'s values were last compared with the official source. Fees and times change, so confirm with the office before sending anything.</li>'
-            '<li>Fees are per document, in U.S. dollars, and exclude your own postage. Extra fees (adoption rates, in-person handling or expedite fees) are in the fee details.</li>'
+            '<li>Fees are per document, in U.S. dollars, and exclude your own postage. Delaware is an exception: personal-use documents submitted together cost $30 in total. Extra fees (adoption rates, in-person handling or expedite fees) are in the fee details.</li>'
             '<li>Only states we have fully checked are included. More are added over time.</li></ul>'
             '<p>Federal documents, such as FBI background checks, are not apostilled by any state: see the <a href="/guides/us-department-of-state/">U.S. Department of State guide</a>. '
             'To filter offices by fee or walk-in, use the <a href="/directory/">directory</a>. To compare doing it yourself with a paid service, see <a href="/guides/apostille-services-compared/">DIY vs paid apostille services</a>.</p>'
@@ -393,7 +402,7 @@ GUIDE_LINKS = [("Apostille FAQ", "/faq/"), ("State or federal: which office?", "
 def _most_searched(states):
     have = {x["slug"]: x for x in states}
     st = [have[x] for x in HIGH_DEMAND + ["washington", "virginia", "michigan", "arizona"] if x in have]
-    c = "".join(f'<a class="card" href="/states/{x["slug"]}/"><strong>{e(x["name"])} apostille</strong><small>${x["fee"]}/doc · {e(x["authority"].split(",")[0])}</small></a>' for x in st)
+    c = "".join(f'<a class="card" href="/states/{x["slug"]}/"><strong>{e(x["name"])} apostille</strong><small>${x["fee"]}{" for personal documents sent together" if x["slug"] == "delaware" else "/doc"} · {e(x["authority"].split(",")[0])}</small></a>' for x in st)
     c += "".join(f'<a class="card" href="{u}"><strong>{t}</strong><small>Guide</small></a>' for t, u in POPULAR_GUIDES[:2])
     return f'<h2>Most-searched guides</h2><div class="cards">{c}</div>'
 
@@ -432,7 +441,7 @@ def main():
         gbody = re.sub(r"<!--AFF:([a-z-]+):(.*?)-->", lambda mm: alink(AFF_URLS[mm.group(1)], mm.group(1).replace("-orig", ""), slug, mm.group(2)), gbody)
         have = {x["slug"]: x for x in states}
         popst = [have[x] for x in HIGH_DEMAND + ["washington", "virginia", "massachusetts"] if x in have]
-        gbody += ('<h2>Popular state apostille guides</h2><div class="cards">' + "".join(f'<a class="card" href="/states/{x["slug"]}/"><strong>{e(x["name"])} apostille</strong><small>${x["fee"]}/doc</small></a>' for x in popst) + '</div>'
+        gbody += ('<h2>Popular state apostille guides</h2><div class="cards">' + "".join(f'<a class="card" href="/states/{x["slug"]}/"><strong>{e(x["name"])} apostille</strong><small>${x["fee"]}{" for personal documents sent together" if x["slug"] == "delaware" else "/doc"}</small></a>' for x in popst) + '</div>'
                   + '<p class="meta">Related guides: ' + " · ".join(f'<a href="{u}">{t}</a>' for t, u in POPULAR_GUIDES if u != f"/guides/{slug}/") + '</p>')
         pub = meta.get("date_published") or meta.get("datePublished") or meta.get("published") or meta.get("date")
         if not pub:
@@ -440,7 +449,7 @@ def main():
         page(f'/guides/{slug}/', meta["title"], meta["description"], gbody, h1=meta["h1"], sources=meta["sources"],
              summary=meta.get("summary"), faqs=meta.get("faqs"), crumbs=[("Guides", "/guides/")], reviewed=meta.get("last_reviewed", LV), published=pub, related=rel)
     gcards = "".join(f'<a class="card" href="/guides/{sl}/"><span class="badge">{e(m["category"])}</span><br><strong>{e(m["h1"])}</strong></a>' for sl, m in guides)
-    scards = "".join(f'<a class="card" href="/states/{s["slug"]}/"><strong>{e(s["name"])}</strong><small>${s["fee"]}/doc · {e(s["authority"].split(",")[0])}</small></a>' for s in states)
+    scards = "".join(f'<a class="card" href="/states/{s["slug"]}/"><strong>{e(s["name"])}</strong><small>${s["fee"]}{" for personal documents sent together" if s["slug"] == "delaware" else "/doc"} · {e(s["authority"].split(",")[0])}</small></a>' for s in states)
     gcards = '<a class="card" href="/faq/"><span class="badge">FAQ</span><br><strong>Frequently asked apostille questions</strong></a>' + gcards
     # Hub lastmod / "Last updated": newest real content change, not a faked re-check of every source.
     content_dates = [s["last_reviewed"] for s in states if s.get("last_reviewed")]
@@ -544,7 +553,7 @@ function run(){o.textContent='$'+f.value;document.querySelectorAll('#tbl tbody t
             "\n\n## Guides\n" + "\n".join(L(f"/guides/{sl}/") for sl, m in guides) +
             "\n\n## Optional\n" + "\n".join(L(p) for p in ["/about/", "/disclosure/"]) + f"\n- [Fees and processing times data (CSV)]({SITE}/{CSV_NAME}): fees, processing times and in-person options by state, with source URLs per value\n")
     llms = llms.replace("\n\n## Optional\n", "\n\n## Key facts by state (official fee per document)\n" + "\n".join(
-        f'- {s["name"]}: {s["authority"]}; ${s["fee"]} per document; {"walk-in available" if s["walk_in"] else "by mail"}. Details: {SITE}/states/{s["slug"]}/' for s in states) +
+        f'- {s["name"]}: {s["authority"]}; ${s["fee"]} {"for all personal-use documents submitted together, or $30 per commercial document" if s["slug"] == "delaware" else "per document"}; {"in person by appointment only" if s["slug"] == "delaware" else "walk-in available" if s["walk_in"] else "by mail"}. Details: {SITE}/states/{s["slug"]}/' for s in states) +
         f"\n- Federal documents (FBI checks etc.): U.S. Department of State Office of Authentications; $20 per document; Form DS-4194. Details: {SITE}/guides/us-department-of-state/" +
         f"\n\n## Full text\n- [llms-full.txt]({SITE}/llms-full.txt): every page's short answer and FAQ answers in plain text\n\n## Optional\n", 1)
     (OUT / "llms.txt").write_text(llms)

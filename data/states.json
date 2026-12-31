@@ -2847,5 +2847,103 @@
     "summary": "The Rhode Island Department of State issues apostilles for $5 per document, and you can submit your request by mail or in person at 148 West River Street in Providence. Documents are processed within 3\u20135 business days of receipt. Vital records must come from the state Department of Health or, for older records, the State Archives; certificates issued by a city or town cannot be apostilled.",
     "seo_description": "Rhode Island apostille from the Department of State: $5 per document, 3\u20135 business days, by mail or in person at 148 West River Street, Providence.",
     "last_reviewed": "2026-12-29"
+  },
+  {
+    "slug": "delaware",
+    "name": "Delaware",
+    "abbr": "DE",
+    "authority": "Delaware Department of State, Division of Corporations",
+    "fee": 30,
+    "fee_note": "$30 total for all personal-use (non-commercial) documents submitted together, such as documents for adoption or dual citizenship. Commercial documents, meaning documents used for business transactions, cost $30 per document. The August 2026 fee schedule lists additional expedited fees for commercial apostilles of $50 for same-day service and $40 for 24-hour service; personal use is exempt from expedited fees. The Division's apostille pages do not say whether apostille fees are refundable.",
+    "mail": true,
+    "walk_in": true,
+    "mail_time": "Mailed requests are typically processed on the same business day they are received, not counting mail transit. Send a cover memo and your documents by regular mail or express mail to the Division's street address in Dover. Documents not picked up at the office are returned by regular first-class mail unless you include a prepaid Priority USPS, Federal Express or UPS envelope. The Division does not publish a specific standard processing time for non-expedited commercial apostilles; its general FAQ says regular processing varies with volume. Its apostille pages do not describe an online tracker for personal apostille requests.",
+    "walkin_time": "By appointment only. Call (302) 739-3077 to make an appointment to hand-deliver documents to the Division of Corporations at 401 Federal Street, Suite 4, Dover. The Division's personal-use apostille page says personal documents delivered in person are typically processed on the same business day; its FAQ says hand-delivered requests will be completed within 2 hours. The Division does not publish office hours specifically for apostille appointments. Its contact page says phone operators are available Monday through Friday, 8:00am to 4:30pm, excluding state holidays.",
+    "payment": "The Division's personal-use apostille page does not list payment methods. Its general instructions for certification and copy requests say payment must accompany the request and no request is processed until full payment is received. Checks must be payable to \"Delaware Secretary of State\" and drawn on a U.S. bank in U.S. funds. For credit cards (American Express, Discover, MasterCard and Visa), those instructions say you must use the online Document Filing and Certificate Request Service and that credit cards are not accepted for mail or walk-in orders. The University of Delaware Registrar describes payment differently for its students: a student paying by credit card is contacted by email with payment instructions, and U.S. cash is accepted if the student delivers the documents to the Secretary of State. Confirm your payment method with the Division at (302) 739-3073 if you are unsure.",
+    "addresses": [
+      "Mail, express mail or in person by appointment: Division of Corporations, John G. Townsend Bldg., 401 Federal Street, Suite 4, Dover, DE 19901",
+      "Delaware Office of Vital Statistics, central office: 805 River Road, Dover, DE 19901, James Williams State Service Center"
+    ],
+    "phone": "(302) 739-3073 (questions); (302) 739-3077 (in-person appointments)",
+    "what_to_send": [
+      "A document signed by a Delaware notary public or a Delaware public official. The Division's FAQ lists notarized documents, certified vital records from the State of Delaware, and official state documents such as background checks.",
+      "A cover memo clearly stating the purpose of the request (for example, adoption in a named country) and the country where the document will be used. The Division's general instructions also require the submitter's name, complete mailing address, and phone number, fax number and/or email address.",
+      "Payment for the fee. Submit all of your personal-use documents together so that one $30 fee covers them.",
+      "If the document is in a foreign language: an English translation. Both the foreign-language version and the English version must be notarized. The Division does not provide translation services.",
+      "Optional: a prepaid Priority USPS, Federal Express or UPS envelope for return delivery. Without one, documents that are not picked up from the office are sent by regular first-class mail.",
+      "The Division's personal-use apostille page asks for a cover memo and does not list a separate required apostille form."
+    ],
+    "tips": [
+      "Remote and electronic notarization: the Division does not accept documents that are notarized remotely or electronically for an apostille. It does not provide notarial services. If the destination requires proof of the notary's appointment, the Secretary of State can sign a Notary Good Standing certificate; check with the destination before requesting one.",
+      "Vital records and other public records: publicly recorded documents must be official copies from the issuing Delaware state or county official, and these documents are never notarized.",
+      "Ordering vital records: the Office of Vital Statistics takes orders in person, by mail or online, and its general information line is 302-255-9040. Its in-person offices are in Newark, Dover and Georgetown. Divorce records are obtained from the county where the divorce was granted.",
+      "Older vital records: Delaware.gov says the Office of Vital Statistics holds birth records newer than 72 years, death records newer than 40 years and marriage certificates newer than 50 years. Older certified copies are requested from the Delaware Public Archives at (302) 744-5000. The years printed in that guide are inconsistent in places, so call to confirm which office holds a record near those ages. The Office of Vital Statistics holds birth records for all adoptees.",
+      "Corporate documents: each document filed with the Secretary of State must be certified separately. Documents certified together under a one-cover certification are not accepted for an apostille.",
+      "Expedited commercial requests: the Division's undated apostille expedited-fee sheet also lists a $500 additional fee for 2-hour commercial service. It says documents for the same entity are charged one expedited fee, while multiple entities are charged separately, and orders for different entities should be submitted under separate cover. No expedited fees are charged for private use.",
+      "Diplomas and transcripts: the University of Delaware Registrar can notarize a UD transcript or paper diploma or prepare an apostille request. The request must originate from the student. The Registrar says preparing these documents takes 5\u201310 business days, which is separate from the state's processing time.",
+      "Apostille or authentication: Delaware issues an apostille for countries in the Hague Convention and an authentication for other countries. Depending on the country, an authentication may also need to be sent to the U.S. Department of State for further authentication; check with the destination.",
+      "Documents Delaware will not apostille: out-of-state documents, including documents notarized by out-of-state notaries; federal documents signed and sealed by a federal agency or federal court; photocopied documents; documents issued by a foreign country; and documents for use within the United States (with an exception for U.S. territories and possessions). The Division also reserves the right to refuse certain documents, including purported \"sovereign\" citizenship documents and documents without legal force.",
+      "Different mailing addresses: the Division's apostille instructions direct both mail and express mail to 401 Federal Street, Suite 4, Dover, DE 19901. Its general contact page lists that street address for express mail and a different address, PO Box 898, Dover, DE 19903, for regular mail.",
+      "Return shipping: the Division's general expedited-services page says returns by Federal Express or UPS need an account number on the request, whereas the personal-use apostille page describes providing a prepaid envelope. The Division says no requests can be returned by fax or email. Its apostille pages do not describe separate rules for returning documents to an address outside the United States.",
+      "Online validation: the Division's online certificate validation is only for certificates issued on Delaware business entities, and only for 1 year from the date of issue."
+    ],
+    "sources": [
+      [
+        "Delaware Division of Corporations: Submitting Non-Commercial Documents for Apostille or Authentication (fee, address, mail, appointments, processing time, return delivery) (fetched 2026-12-30)",
+        "https://corp.delaware.gov/submitting-non-commercial-documents-for-apostille-or-authentication/"
+      ],
+      [
+        "Delaware Division of Corporations: Certifications, Apostilles and Authentication of Documents (accepted and rejected documents, notarization, translations) (fetched 2026-12-30)",
+        "https://corp.delaware.gov/apost_info/"
+      ],
+      [
+        "Delaware Division of Corporations: Frequently Asked Questions (personal-use and adoption apostilles) (fetched 2026-12-30)",
+        "https://corp.delaware.gov/faqs/"
+      ],
+      [
+        "Delaware Division of Corporations: Corporate Fee Schedule, August 2026 (apostille, authentication and expedited fees) (fetched 2026-12-30)",
+        "https://corpfiles.delaware.gov/Fee_Schedule/AugustFee2026.pdf"
+      ],
+      [
+        "Delaware Division of Corporations: Submitting a Request (cover memo and payment) (fetched 2026-12-30)",
+        "https://corp.delaware.gov/regguide/"
+      ],
+      [
+        "Delaware Division of Corporations: Apostilles/authentications Expedited Fees (undated) (fetched 2026-12-30)",
+        "https://corpfiles.delaware.gov/ApostilleInfo.pdf"
+      ],
+      [
+        "Delaware Division of Corporations: Contact Information (mail addresses and operator hours) (fetched 2026-12-30)",
+        "https://corp.delaware.gov/contact/"
+      ],
+      [
+        "Delaware Division of Corporations: Expedited Services (return delivery) (fetched 2026-12-30)",
+        "https://corp.delaware.gov/expserv/"
+      ],
+      [
+        "Delaware Division of Corporations: Validate a Certificate (fetched 2026-12-30)",
+        "https://corp.delaware.gov/authver/"
+      ],
+      [
+        "Delaware.gov: Certificates guide (vital records and divorce records) (fetched 2026-12-30)",
+        "https://delaware.gov/guides/certificates/"
+      ],
+      [
+        "Delaware DHSS: Office of Vital Statistics (ordering vital records) (fetched 2026-12-30)",
+        "https://dhss.delaware.gov/dph/ss/vitalstats/"
+      ],
+      [
+        "Delaware Notary Public: Frequently Asked Questions (foreign-language documents) (fetched 2026-12-30)",
+        "https://notary.delaware.gov/faqs/"
+      ],
+      [
+        "University of Delaware Registrar: Apostille & Notary Services (transcripts, diplomas and payment) (fetched 2026-12-30)",
+        "https://www.udel.edu/academics/registrar/students/student-records/apostille-notary-services/"
+      ]
+    ],
+    "summary": "The Delaware Division of Corporations issues apostilles for $30 total when personal-use documents are submitted together, or $30 per document for commercial use. Personal documents are typically processed on the same business day, whether sent by mail to 401 Federal Street, Suite 4, in Dover or hand-delivered there by appointment. Only documents signed by a Delaware notary or Delaware public official qualify, and remote or electronic notarizations are not accepted.",
+    "seo_description": "Delaware apostille from the Division of Corporations: $30 for personal documents sent together, typically same-day, by mail or by appointment in Dover.",
+    "seo_lede": "How to get an apostille on a Delaware document: which office issues it, the official fee ($30 for all personal-use documents submitted together, or $30 per commercial document), how long it takes, and what to send. Every fact comes from the official sources listed at the bottom.",
+    "last_reviewed": "2026-12-30"
   }
 ]

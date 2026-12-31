@@ -75,7 +75,7 @@ Reordered 2026-10-26: pages for people likely to need a paid service (cost, turn
 - [x] state: Maine [needs official data: Maine Secretary of State or equivalent apostille office]
 - [x] state: Montana [needs official data: Montana Secretary of State or equivalent apostille office]
 - [x] state: Rhode Island [needs official data: Rhode Island Secretary of State or equivalent apostille office]
-- [ ] state: Delaware [needs official data: Delaware Secretary of State or equivalent apostille office]
+- [x] state: Delaware [needs official data: Delaware Secretary of State or equivalent apostille office]
 - [ ] state: South Dakota [needs official data: South Dakota Secretary of State or equivalent apostille office]
 - [ ] state: North Dakota [needs official data: North Dakota Secretary of State or equivalent apostille office]
 - [ ] state: Alaska [needs official data: Alaska Secretary of State or equivalent apostille office]
