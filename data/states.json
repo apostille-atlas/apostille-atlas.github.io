@@ -2945,5 +2945,102 @@
     "seo_description": "Delaware apostille from the Division of Corporations: $30 for personal documents sent together, typically same-day, by mail or by appointment in Dover.",
     "seo_lede": "How to get an apostille on a Delaware document: which office issues it, the official fee ($30 for all personal-use documents submitted together, or $30 per commercial document), how long it takes, and what to send. Every fact comes from the official sources listed at the bottom.",
     "last_reviewed": "2026-12-30"
+  },
+  {
+    "slug": "south-dakota",
+    "name": "South Dakota",
+    "abbr": "SD",
+    "authority": "South Dakota Secretary of State",
+    "fee": 25,
+    "fee_note": "$25 per document. The Secretary of State's filing fees page also lists a $250 flat fee for requests for 10 or more certificates, attestations and impressions of the great seal, while the apostille page and request form describe the fee only as $25 per document. For expedited appointments, the apostille page says an expedited fee of $50 may be added to the processing fee; its list of what to bring to an appointment asks for the $25 per document plus the $50 expedite fee. Confirm the total with the office before sending 11 or more documents or attending an expedited appointment. The Secretary of State's apostille pages do not say whether apostille fees are refundable.",
+    "mail": true,
+    "walk_in": true,
+    "mail_time": "Mailed requests are processed within 2 business days from the date the office receives them, not counting mail transit. For mailed requests, all original documents must be mailed; the office cannot process documents sent by email or fax. The office recommends a trackable mailing method and says it is not responsible for documents lost in the mail. It cannot accept or send documents via DHL. Without a prepaid return envelope or label, documents are returned by standard USPS mail to a U.S. address, which is not trackable. The apostille pages do not describe an online tracker.",
+    "walkin_time": "Drop-off and pick-up services are available Monday through Friday, 9:00 AM to 4:00 PM, at 500 East Capitol Avenue, Suite 112, on the first floor of the Capitol Building in Pierre. Dropped-off documents are handled in the order received, and most orders are completed within 1\u20132 business days. The office calls when the documents are ready and mails them if you cannot pick them up. Expedited appointments are offered Monday through Friday, 9:00 AM to 4:00 PM, for up to 10 documents per request. The office will try to process them while you wait, but it may take longer. Appointments are limited and must be made before arrival by emailing apostille@state.sd.us or calling (605) 773-5008; the office does not accept walk-ins for expedited appointments. Late arrivals may have to drop off their documents for later processing.",
+    "payment": "Cash, check or money order, or credit/debit card. The apostille page says to make checks or money orders payable to \"Secretary of State\" and that it accepts all major credit cards; it adds that all checks and/or credit cards must be written on a U.S. bank. The request form names the payee as \"SD Secretary of State\", requires checks and money orders from a U.S. bank, and lists only MasterCard, Visa and Discover for credit/debit cards. The card section of the form requires the cardholder's signature.",
+    "addresses": [
+      "Mail: South Dakota Secretary of State, Attn: Apostille Office, 500 E. Capitol Ave., Pierre, SD 57501",
+      "Drop-off, pick-up and expedited appointments: South Dakota Secretary of State, 500 East Capitol Avenue, Suite 112 (First Floor of the Capitol Building), Pierre, SD 57501",
+      "South Dakota Department of Health Vital Records (separate office for ordering vital records): 221 West Capitol Ave, Pierre, SD 57501"
+    ],
+    "phone": "(605) 773-5008; apostille@state.sd.us",
+    "what_to_send": [
+      "The original document or a true certified copy. All seals and signatures must be originals. State and local documents, such as birth, marriage and death certificates, divorce decrees, judgments and official business documents filed with the Secretary of State, must be originals or certified documents with the raised and/or stamped seal of the court or department of vital records.",
+      "For other documents, such as affidavits, agreements, passport copies, diplomas, adoption home studies, income verification, powers of attorney and transcripts: a document properly certified and notarized by a South Dakota notary public. If there is no notary block, the Secretary of State provides a sample certified copy template, in which the signer swears before a notary that the attached document is a true, exact, complete and unaltered copy of the original.",
+      "The completed Apostille/Authentication Request Form, printed or typed; the form warns that illegible forms may be returned. Include the foreign country where the documents will be used, because the office cannot certify documents without it. \"USA\" is not a valid destination. Also include the type of documents, a daytime phone number or email address, and the return address.",
+      "Payment of the processing fee.",
+      "A prepaid, self-addressed envelope or label if you want to track the documents or have them returned by a different method. A prepaid, self-addressed envelope is required for return to a foreign address. The mail instructions list a prepaid return envelope or label among the items to include, but the same instructions say that if none is included, the office returns documents by standard USPS mail, which applies only to U.S. addresses. Do not use DHL."
+    ],
+    "tips": [
+      "Birth certificates, marriage certificates, death certificates, divorce decrees and court documents cannot be certified by a notary public as true copies. They must be certified by the issuing agency.",
+      "Ordering vital records: request a certified copy from any county Register of Deeds or the South Dakota Department of Health Vital Records office at 221 West Capitol Avenue, Pierre, SD 57501, (605) 773-4961. The Department of Health says divorce certificates can only be obtained from the State Office, and tribal marriage and divorce records only directly from the tribe. The official pages do not say that Vital Records forwards records to the Secretary of State for an apostille.",
+      "Certified versus informational copies: the Department of Health issues both. A standard certified copy is printed on security paper with a raised seal and the signature of the issuing agent; applicants must meet eligibility requirements. An informational copy is on plain paper, marked for informational purposes only, without a raised seal or the issuing agent's signature. The apostille office requires a raised and/or stamped seal on vital records.",
+      "Vital records cost and ordering: a certified or informational copy of a birth, death, marriage or divorce record costs $15, separate from the apostille fee. Phone and internet requests have an additional $11.50 expedite fee. Mailed applications must be signed before a notary or accompanied by a clear copy of a photo ID, with alternatives if neither is available. Vital Records says processing times may vary by location.",
+      "Notarization checklist: the Secretary of State lists the original signature of the person executing the document, witnessed by the notary; the full date of that signature; the notary's original signature; a legible imprint of an approved notary seal; and the words \"My Commission Expires\" with the full expiration date. Those words may not be inside the border of the seal.",
+      "Remote and electronic notarization: South Dakota allows remote online notarization, and the notary must be physically in South Dakota even if the signer is elsewhere. South Dakota notaries can only notarize within South Dakota. The apostille page does not specifically say whether electronically notarized documents receive apostilles; it requires original seals and signatures and says emailed or faxed documents cannot be processed. Ask the Apostille Office before submitting an electronic notarization.",
+      "Apostille or authentication: the July 2025 notary handbook says apostilles are for countries participating in the Hague Convention of 1961, and countries that are not members receive a differently formatted authentication document.",
+      "Documents South Dakota will not authenticate: documents issued by other states or the federal government. The office only processes documents for foreign countries.",
+      "Other document types: the Secretary of State lists corporate documents such as bylaws and articles of incorporation, powers of attorney, patent applications, trademarks, diplomas, transcripts, letters relating to degrees, marital status documents, references, job certifications, home studies and adoption papers.",
+      "Different contact numbers: the apostille page, the request form and the Secretary of State's contact page give (605) 773-5008 for apostilles. The July 2025 notary handbook gives (605) 773-3537 for apostille questions; the contact page lists that number under General Services Administration. Both the handbook and the request form give apostille@state.sd.us.",
+      "Translations: the Secretary of State's apostille page and request form do not publish a rule for foreign-language documents or translations. Ask the Apostille Office before submitting one."
+    ],
+    "sources": [
+      [
+        "South Dakota Secretary of State: Apostilles & Authentications (documents, fees, mail, drop-off, appointments, return delivery) (fetched 2026-12-31)",
+        "https://sdsos.gov/general-services/apostilles-authentications.aspx"
+      ],
+      [
+        "South Dakota Secretary of State: Apostille / Certificate of Authentication Request Form (fetched 2026-12-31)",
+        "https://sdsos.gov/docs/ApostilleAuthenticationRequestForm.pdf"
+      ],
+      [
+        "South Dakota Secretary of State: Filing Fees (apostille and authentication fees) (fetched 2026-12-31)",
+        "https://sdsos.gov/general-information/filing-fees.aspx"
+      ],
+      [
+        "South Dakota Secretary of State: Components of a Complete Notarization (fetched 2026-12-31)",
+        "https://sdsos.gov/general-services/notary-public/complete-notarization.aspx"
+      ],
+      [
+        "South Dakota Secretary of State: Sample Certified Copy Template (fetched 2026-12-31)",
+        "https://sdsos.gov/general-services/notary-public/docs/Apostille%20Notarization%20(Fillable).pdf"
+      ],
+      [
+        "South Dakota Secretary of State: Notary Public Handbook, July 2025, p. 25 (apostilles and authentications) (fetched 2026-12-31)",
+        "https://sdsos.gov/general-services/notary-public/docs/SDNotaryPublicHandbook.pdf"
+      ],
+      [
+        "South Dakota Secretary of State: Contact Us (fetched 2026-12-31)",
+        "https://sdsos.gov/contacts/default.aspx"
+      ],
+      [
+        "South Dakota Secretary of State: Notary Public FAQs (fetched 2026-12-31)",
+        "https://sdsos.gov/general-services/notary-public/notaryfaqs.aspx"
+      ],
+      [
+        "South Dakota Secretary of State: Remote Electronic Notarization (fetched 2026-12-31)",
+        "https://sdsos.gov/general-services/notary-public/enotary.aspx"
+      ],
+      [
+        "South Dakota Department of Health: Vital Records (fetched 2026-12-31)",
+        "https://doh.sd.gov/licensing-and-records/vital-records/"
+      ],
+      [
+        "South Dakota Department of Health: Order Vital Records (fetched 2026-12-31)",
+        "https://doh.sd.gov/licensing-and-records/vital-records/order-vital-records/"
+      ],
+      [
+        "South Dakota Department of Health: Vital Records Fees (fetched 2026-12-31)",
+        "https://doh.sd.gov/licensing-and-records/vital-records/order-vital-records/vital-records-fees/"
+      ],
+      [
+        "South Dakota Department of Health: Vital Records Eligibility & Identification (fetched 2026-12-31)",
+        "https://doh.sd.gov/licensing-and-records/vital-records/order-vital-records/eligibility-identification/"
+      ]
+    ],
+    "summary": "The South Dakota Secretary of State in Pierre issues apostilles for $25 per document. Mailed requests are processed within 2 business days of receipt, and most drop-off orders are completed within 1\u20132 business days; expedited appointments are also available. Documents must be certified South Dakota records or notarized by a South Dakota notary public, and every request needs the apostille request form.",
+    "seo_description": "South Dakota apostille from the Secretary of State: $25 per document, mail processed within 2 business days, or drop off in Pierre.",
+    "seo_lede": "How to get an apostille on a South Dakota document: which office issues it, the official fee ($25 per document), how long it takes, and what to send. Every fact comes from the official sources listed at the bottom.",
+    "last_reviewed": "2026-12-31"
   }
 ]

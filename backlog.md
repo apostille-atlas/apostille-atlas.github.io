@@ -76,11 +76,21 @@ Reordered 2026-10-26: pages for people likely to need a paid service (cost, turn
 - [x] state: Montana [needs official data: Montana Secretary of State or equivalent apostille office]
 - [x] state: Rhode Island [needs official data: Rhode Island Secretary of State or equivalent apostille office]
 - [x] state: Delaware [needs official data: Delaware Secretary of State or equivalent apostille office]
-- [ ] state: South Dakota [needs official data: South Dakota Secretary of State or equivalent apostille office]
+- [x] state: South Dakota [needs official data: South Dakota Secretary of State or equivalent apostille office]
 - [ ] state: North Dakota [needs official data: North Dakota Secretary of State or equivalent apostille office]
 - [ ] state: Alaska [needs official data: Alaska Secretary of State or equivalent apostille office]
 - [ ] state: Vermont [needs official data: Vermont Secretary of State or equivalent apostille office]
 - [ ] state: Wyoming [needs official data: Wyoming Secretary of State or equivalent apostille office]
+- [ ] state: Puerto Rico [needs official data: Puerto Rico Department of State apostille office]
+- [ ] state: Guam [needs official data: Guam Department of Administration apostille office + HCCH]
+- [ ] state: U.S. Virgin Islands [needs official data: U.S. Virgin Islands government apostille offices + HCCH + U.S. Department of State]
+- [ ] state: American Samoa [needs official data: Secretary of American Samoa + Attorney General of American Samoa + HCCH]
+- [ ] state: Northern Mariana Islands [needs official data: Northern Mariana Islands Attorney General + Commonwealth Judiciary + HCCH]
+- [ ] country: South Korea [needs official data: South Korean embassy and consulate visa and teaching requirements + HCCH]
+- [ ] country: Germany [needs official data: German embassy and consulates passport, citizenship and education requirements + HCCH]
+- [ ] guide: Passport copy apostille [needs official data: state apostille offices' notarized passport copy rules + U.S. Department of State]
+- [ ] country: Colombia [needs official data: Colombian consulates document requirements + Colombian foreign ministry + HCCH]
+- [ ] guide: State and local police background check apostille [needs official data: state police and state apostille offices' background check certification rules]
 
 ## Later
 - [ ] (Puerto Rico / territories notes, then urgent how-to guides in the style of the same-day/walk-in guide, which Bing rewards (user agreed 2026-12-15), e.g. expedited/rush, deadline and from-abroad intent, then new country and document guides chosen from Search Console/Bing queries and research/questions.md)

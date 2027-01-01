@@ -326,7 +326,7 @@ SRC_FOR = {"texas": {"fee": [3], "mail": [1], "walk": [1]},          # fee: Auth
            "kentucky": {"fee": [0, 1, 4], "mail": [0, 3], "walk": [0]},
            "district-of-columbia": {"fee": [0, 1, 6], "mail": [0, 1, 5], "walk": [0, 2, 5]},
            "alabama": {"fee": [0, 1], "mail": [1], "walk": [1, 2]},
-           "oklahoma": {"fee": [0, 4], "mail": [0, 1], "walk": [0, 1]}, "delaware": {"fee": [0, 3], "mail": [0, 2], "walk": [0, 2]}}  # fee/appointments: How to Submit; holiday notice: Authentications   # walk-in: Form 8003 (per data note); others: listed Ohio pages
+           "oklahoma": {"fee": [0, 4], "mail": [0, 1], "walk": [0, 1]}, "delaware": {"fee": [0, 3], "mail": [0, 2], "walk": [0, 2]}, "south-dakota": {"fee": [0, 1, 2], "mail": [0], "walk": [0]}}  # fee/appointments: How to Submit; holiday notice: Authentications   # walk-in: Form 8003 (per data note); others: listed Ohio pages
 DATA_PATH = "/apostille-fees-by-state/"; CSV_NAME = "apostille-fees-by-state.csv"
 def srcs(s, field):
     idx = SRC_FOR.get(s["slug"], {}).get(field) or list(range(len(s["sources"])))
