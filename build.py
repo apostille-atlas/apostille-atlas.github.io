@@ -29,6 +29,9 @@ def aff_box(slug, office, fee, src, federal=False):
     if slug == 'delaware':
         diy = (f'You don\'t need one: doing it yourself directly with the {e(office)} is cheaper, at the official ${fee} for all personal-use documents submitted together or ${fee} per commercial document '
                f'(<a href="{src}" rel="noopener">official source</a>).')
+    if slug == 'north-dakota':
+        diy = (f"You don't need one: doing it yourself directly with the {e(office)} is cheaper, at the official " + '$' + f"{fee} per authentication plus $5 per record search "
+               f'(<a href="{src}" rel="noopener">official source</a>).')
     if federal:
         opts = (f'<li>{alink(FA_URL, "fingerprints-apostilles", slug, "Fingerprints &amp; Apostilles")}: handles FBI background check and other federal apostilles; '
                 f'its site lists $120 for the first document and $95 for each additional, with U.S. return shipping included (<a href="{FA_SRC}" rel="noopener">its pricing</a>).</li>'
@@ -326,7 +329,7 @@ SRC_FOR = {"texas": {"fee": [3], "mail": [1], "walk": [1]},          # fee: Auth
            "kentucky": {"fee": [0, 1, 4], "mail": [0, 3], "walk": [0]},
            "district-of-columbia": {"fee": [0, 1, 6], "mail": [0, 1, 5], "walk": [0, 2, 5]},
            "alabama": {"fee": [0, 1], "mail": [1], "walk": [1, 2]},
-           "oklahoma": {"fee": [0, 4], "mail": [0, 1], "walk": [0, 1]}, "delaware": {"fee": [0, 3], "mail": [0, 2], "walk": [0, 2]}, "south-dakota": {"fee": [0, 1, 2], "mail": [0], "walk": [0]}}  # fee/appointments: How to Submit; holiday notice: Authentications   # walk-in: Form 8003 (per data note); others: listed Ohio pages
+           "oklahoma": {"fee": [0, 4], "mail": [0, 1], "walk": [0, 1]}, "delaware": {"fee": [0, 3], "mail": [0, 2], "walk": [0, 2]}, "south-dakota": {"fee": [0, 1, 2], "mail": [0], "walk": [0]}, "north-dakota": {"fee": [0, 2], "mail": [0], "walk": [0, 1]}}  # fee/appointments: How to Submit; holiday notice: Authentications   # walk-in: Form 8003 (per data note); others: listed Ohio pages
 DATA_PATH = "/apostille-fees-by-state/"; CSV_NAME = "apostille-fees-by-state.csv"
 def srcs(s, field):
     idx = SRC_FOR.get(s["slug"], {}).get(field) or list(range(len(s["sources"])))

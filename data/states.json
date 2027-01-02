@@ -508,7 +508,7 @@
       ]
     ],
     "summary": "Michigan apostilles are issued by the Department of State's Office of the Great Seal for $1 per document, by mail to 7064 Crowner Drive, Lansing, or in person by appointment in Lansing or at eight select Secretary of State offices. The request form says to allow 4 to 6 weeks after receipt, and expedited service is not available.",
-    "last_reviewed": "2026-11-07"
+    "last_reviewed": "2027-01-01"
   },
   {
     "slug": "washington",
@@ -545,7 +545,7 @@
     "sources": [
       [
         "WA SOS: Apostilles Services & Information",
-        "https://www.sos.wa.gov/corporations-charities/apostilles-program"
+        "https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page"
       ],
       [
         "WA SOS: Apostille Frequently Asked Questions",
@@ -563,7 +563,7 @@
     "summary": "Washington apostilles are issued by the Secretary of State's Corporations & Charities Division for $15 per document, by mail or in person the same day in Tumwater or Cheney (extra $150 same-day fee). The office says standard processing typically takes 7 to 10 business days and expedited processing 2 to 3 business days (extra $100 per 10 documents).",
     "seo_title": "Washington Apostille: $15 Fee, Same-Day or 7-10 Day Mail",
     "seo_description": "Washington apostille from the Secretary of State: $15 per document. Same-day in Tumwater or Cheney (+$150); standard mail is typically 7-10 business days.",
-    "last_reviewed": "2026-11-08"
+    "last_reviewed": "2027-01-01"
   },
   {
     "slug": "virginia",
@@ -615,7 +615,7 @@
       ]
     ],
     "summary": "Virginia apostilles come from the Secretary of the Commonwealth's Authentication Division in Richmond for $10 per document ($5 for each additional document signed by the same official on the same date for the same country). Mail them in or book a Monday-to-Thursday appointment, where most are done the same day; mail usually takes 7 to 10 business days, but the office currently warns of about 4 weeks for the holiday season.",
-    "last_reviewed": "2026-11-15"
+    "last_reviewed": "2027-01-01"
   },
   {
     "slug": "massachusetts",
@@ -3042,5 +3042,78 @@
     "seo_description": "South Dakota apostille from the Secretary of State: $25 per document, mail processed within 2 business days, or drop off in Pierre.",
     "seo_lede": "How to get an apostille on a South Dakota document: which office issues it, the official fee ($25 per document), how long it takes, and what to send. Every fact comes from the official sources listed at the bottom.",
     "last_reviewed": "2026-12-31"
+  },
+  {
+    "slug": "north-dakota",
+    "name": "North Dakota",
+    "abbr": "ND",
+    "authority": "North Dakota Secretary of State",
+    "fee": 10,
+    "fee_note": "$10 per authentication plus $5 per record search. A record search fee is charged for each unique notary signature to be authenticated. The Secretary of State's examples: two documents notarized by two different notaries cost $10 in record search fees; two documents notarized by the same notary cost $5 in record search fees. The apostille page does not say whether a record search fee also applies to certified copies of official documents with no notary, or whether apostille fees are refundable.",
+    "mail": true,
+    "walk_in": true,
+    "mail_time": "Requests are usually processed within 3 business days if all required information and payment are satisfactory. The authentication is returned by USPS first-class mail. For expedited return service, such as overnight or priority delivery, include a prepaid and pre-addressed shipping label. The apostille page does not describe an online status tracker.",
+    "walkin_time": "You can book an in-person meeting with the Licensing and Notary team through the Secretary of State's online booking service. The office also says you are welcome to call (701) 328-2900 or stop by during business hours, and it encourages visitors to make an appointment by calling the Notary Unit at that number. The apostille page does not list specific business hours or say whether documents brought in person are processed the same day.",
+    "payment": "Submit payment with the original documents. The Secretary of State's apostille page does not list accepted payment methods or the name to make a payment payable to; confirm these with the Notary Unit at (701) 328-2900 or sosnotary@nd.gov before sending. If you order a birth or death record through Vital Records and request an apostille there, the Secretary of State contacts you by phone or email to confirm the request and collect its fees.",
+    "addresses": [
+      "Submit documents: North Dakota Office of the Secretary of State, 600 East Boulevard Avenue, Dept 108, Bismarck, ND 58505-0500",
+      "In person: North Dakota Secretary of State, 600 E. Boulevard Ave., Dept 108, Bismarck, ND 58505"
+    ],
+    "phone": "(701) 328-2900; sosnotary@nd.gov",
+    "what_to_send": [
+      "Original documents. First obtain a certified copy of an official document from the appropriate North Dakota entity, or have the document notarized by a North Dakota notary public.",
+      "A letter specifying the country where the document will be used.",
+      "Payment of $10 per authentication plus $5 per record search.",
+      "For school records such as diplomas and transcripts: an original acknowledgment page listing the attached copies, signed before a notary public by the principal or a person with the same authority. Staple the acknowledgment to the copies. The Secretary of State's examples of school documents are a copy of a transcript; a copy of the school's certificate, such as a diploma; and an official letter signed by the principal or equivalent person, with an official school seal, the student's full name, and a statement that the student has met all the school's requirements.",
+      "For school records, a cover letter to the Office of the Secretary of State clearly stating the destination country, the name and contact information of a person to contact with questions, and specific instructions on where to mail the authentication. Include the same $10 per authentication and $5 per record search.",
+      "Optional: a prepaid and pre-addressed shipping label if you want expedited return service."
+    ],
+    "tips": [
+      "Optional pre-review: the Secretary of State recommends sending your documents and contact information by email to sosnotary@nd.gov for review before mailing the originals, to make sure the authentication requirements are met and the final authentication can be processed as quickly as possible.",
+      "Which documents North Dakota authenticates: the Secretary of State is authorized to authenticate documents for use in a foreign country if they have been notarized by a North Dakota notary public or are a certified copy of an official North Dakota document. Examples include business documents, birth, marriage and death certificates, powers of attorney, probate wills, judgments, divorce decrees, diplomas, school transcripts and overseas adoption documents.",
+      "Birth and death records through Vital Records: North Dakota Health and Human Services describes a two-part process involving two agencies. First order a certified copy from Vital Records. If ordering through its secure web app, write in the comments that you need an apostille and name the foreign country; if mailing the paper request form, write the same information at the bottom of the form. Vital Records then informs the Secretary of State, which contacts you to confirm the request and collect its fees. The completed order is returned using the return shipping option selected on the birth or death request.",
+      "Vital Records does not publish a separate processing time for the combined birth or death record and apostille process, and its apostille page describes this coordinated process only for birth and death records.",
+      "Ordering a birth record: each certified copy costs $15.00. The apostille is handled by the Secretary of State, which collects its own fees. Vital Records usually mails copies 3 to 5 business days after receiving the request, not counting return mail. Only the person named on the record (if at least 16) or the mother or father named on it may request a certified copy, unless the requester provides other legal authorization or meets the rules for requesting a deceased person's record.",
+      "Apostille or certification: North Dakota issues an apostille for countries that are party to the Hague Apostille Convention of 1961 and a certification for all other countries. Countries outside the Convention may require additional authentication beyond the Secretary of State's certification.",
+      "What the authentication covers: it certifies the authenticity of the signature, the capacity of the person who signed, and the identity of the seal or stamp, if appropriate. It does not certify the content of the document.",
+      "Getting a document notarized: the document must be complete with no blank spaces, and a document in a foreign language must have an English translation attached for notarization. If the notary does not personally know you, you need identification that matches the name on the document, or a credible witness. You choose the type of notarial certificate; the notary should not select it for you. The notary then completes the certificate, signs and places a clear impression of the notary stamp. Notaries may charge up to $5 per notarial act, plus separate travel or technology fees agreed in advance.",
+      "Remote and electronic notarization: North Dakota allows electronic and remote notarization. If an electronic document was notarized electronically or remotely, the notary may certify that a tangible copy is an accurate copy of the electronic document. The apostille page asks for original documents and does not specifically say whether electronic or remotely notarized documents can receive an apostille; ask the Secretary of State before submitting one.",
+      "Different email addresses: the Secretary of State's apostille page gives sosnotary@nd.gov for reviewing documents before submission. The Health and Human Services apostille page gives sosaccnot@nd.gov for apostille and certification questions.",
+      "Unpublished details: the apostille page does not publish an expedited processing option or fee, or rules for returning documents to addresses outside the United States. Contact the office if either applies to you."
+    ],
+    "sources": [
+      [
+        "North Dakota Secretary of State: Apostille and Certification (documents, fees, address, processing, visits, return delivery, school records) (fetched 2027-01-01)",
+        "https://www.sos.nd.gov/notary-apostille/apostille-and-certification"
+      ],
+      [
+        "North Dakota Secretary of State: Contact (office address and phone) (fetched 2027-01-01)",
+        "https://www.sos.nd.gov/contact"
+      ],
+      [
+        "North Dakota Century Code chapter 54-09, section 54-09-04 (certificate and search fees) (fetched 2027-01-01)",
+        "https://ndlegis.gov/cencode/t54c09.pdf"
+      ],
+      [
+        "North Dakota Health and Human Services: Apostille (birth and death records) (fetched 2027-01-01)",
+        "https://www.hhs.nd.gov/vital/apostille"
+      ],
+      [
+        "North Dakota Health and Human Services: Certified Copies of Birth Records (eligibility, fee, processing) (fetched 2027-01-01)",
+        "https://www.hhs.nd.gov/vital/birth"
+      ],
+      [
+        "North Dakota Secretary of State: How to Get Something Notarized (fetched 2027-01-01)",
+        "https://www.sos.nd.gov/notary-apostille/how-get-something-notarized"
+      ],
+      [
+        "North Dakota Secretary of State: Electronic and Remote Notarization Options (fetched 2027-01-01)",
+        "https://www.sos.nd.gov/notary-apostille/how-get-something-notarized/electronic-and-remote-notarization-options"
+      ]
+    ],
+    "summary": "The North Dakota Secretary of State in Bismarck issues apostilles for $10 per authentication plus $5 per record search, and requests are usually processed within 3 business days when all information and payment are satisfactory. Submit certified North Dakota documents or documents notarized by a North Dakota notary, with a letter naming the destination country; the office also offers in-person meetings.",
+    "seo_description": "North Dakota apostille from the Secretary of State: $10 per authentication plus $5 per record search, usually processed within 3 business days.",
+    "seo_lede": "How to get an apostille on a North Dakota document: which office issues it, the official fee ($10 per authentication plus $5 per record search), how long it takes, and what to send. Every fact comes from the official sources listed at the bottom.",
+    "last_reviewed": "2027-01-01"
   }
 ]
